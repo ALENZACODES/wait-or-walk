@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795868649,
- "checkedAt": 1795902115,
- "feedTimestamp": 1795868649,
+ "fetchedAt": 1795903633,
+ "checkedAt": 1795903633,
+ "feedTimestamp": 1795903633,
  "alerts": [
   {
    "id": "81223",
@@ -28,6 +28,18 @@
    "description": "",
    "start": 1795798686,
    "end": 1796360340
+  },
+  {
+   "id": "81316",
+   "lines": [
+    "YU"
+   ],
+   "cause": "TECHNICAL_PROBLEM",
+   "effect": "NO_SERVICE",
+   "header": "Line 1 Yonge-University: No service between Bloor-Yonge and Union stations due to the power being shut off at track level at College station. Thank you for your patience.",
+   "description": "",
+   "start": 1795903170,
+   "end": 0
   }
  ]
 }

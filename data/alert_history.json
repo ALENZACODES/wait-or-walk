@@ -663,7 +663,7 @@
   },
   "81224": {
    "firstSeen": 1795800122,
-   "lastSeen": 1795868649,
+   "lastSeen": 1795903633,
    "header": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, November 30 to Thursday, December 3, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -717,7 +717,7 @@
   },
   "81223": {
    "firstSeen": 1795861036,
-   "lastSeen": 1795868649,
+   "lastSeen": 1795903633,
    "header": "Line 2 Bloor-Danforth: There is no subway service between Warden and Kennedy stations due to planned track work. Shuttle buses are running.",
    "lines": [
     "BD"
@@ -735,6 +735,16 @@
    "cause": "POLICE_ACTIVITY",
    "effect": "NO_SERVICE",
    "goneBy": 1795868649
+  },
+  "81316": {
+   "firstSeen": 1795903633,
+   "lastSeen": 1795903633,
+   "header": "Line 1 Yonge-University: No service between Bloor-Yonge and Union stations due to the power being shut off at track level at College station. Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "TECHNICAL_PROBLEM",
+   "effect": "NO_SERVICE"
   }
  }
 }
