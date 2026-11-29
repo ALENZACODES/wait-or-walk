@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795957684,
- "checkedAt": 1795957684,
- "feedTimestamp": 1795957684,
+ "fetchedAt": 1795959205,
+ "checkedAt": 1795959205,
+ "feedTimestamp": 1795959205,
  "alerts": [
   {
    "id": "71415",
@@ -118,6 +118,24 @@
    "station": "York University",
    "kind": "escalator",
    "header": "York University: Escalator 12S3E out of service from Line 1 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81361",
+   "station": "Dundas West",
+   "kind": "elevator",
+   "header": "Dundas West: Elevator 8B2L out of service between concourse and Line 2 westbound platform due to a technical problem."
+  },
+  {
+   "id": "81362",
+   "station": "Leslie",
+   "kind": "escalator",
+   "header": "Leslie: Escalator 59P1E out of service from concourse to bus platform due to a technical problem."
+  },
+  {
+   "id": "81363",
+   "station": "Finch",
+   "kind": "elevator",
+   "header": "Finch: Elevator 22Y4L out of service between Passenger Pick-up and Drop-off entrance and fares concourse due to a technical problem."
   }
  ]
 }
