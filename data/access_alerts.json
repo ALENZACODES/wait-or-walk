@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795975946,
- "checkedAt": 1795975946,
- "feedTimestamp": 1795975947,
+ "fetchedAt": 1795977467,
+ "checkedAt": 1795977467,
+ "feedTimestamp": 1795977467,
  "alerts": [
   {
    "id": "71415",
@@ -154,6 +154,18 @@
    "station": "Bessarion",
    "kind": "escalator",
    "header": "Bessarion: Escalator 57P3E out of service from concourse to Line 4 platform while we perform maintenance."
+  },
+  {
+   "id": "81369",
+   "station": "Yorkdale",
+   "kind": "escalator",
+   "header": "Yorkdale: Escalator 7S3E out of service from Yorkdale Service Rd entrance to Line 1 Centre platform while we perform maintenance."
+  },
+  {
+   "id": "81370",
+   "station": "Yorkdale",
+   "kind": "escalator",
+   "header": "Yorkdale: Escalator 7S4E out of service from Line 1 Centre platform to Yorkdale Service Rd entrance while we perform maintenance."
   }
  ]
 }
