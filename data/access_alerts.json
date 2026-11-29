@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795914272,
- "checkedAt": 1795920356,
- "feedTimestamp": 1795914272,
+ "fetchedAt": 1795924178,
+ "checkedAt": 1795924178,
+ "feedTimestamp": 1795924178,
  "alerts": [
   {
    "id": "71415",
@@ -130,6 +130,24 @@
    "station": "Leslie",
    "kind": "escalator",
    "header": "Leslie: Escalator 59P3E out of service from Line 4 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81332",
+   "station": "Bloor-Yonge",
+   "kind": "escalator",
+   "header": "Bloor-Yonge: Escalator 3D2E out of service from Line 1 Vaughan via Union platform to north concourse while we perform maintenance."
+  },
+  {
+   "id": "81333",
+   "station": "Greenwood",
+   "kind": "escalator",
+   "header": "Greenwood: Escalator 10D3E out of service from Line 2 Kipling platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81335",
+   "station": "Don Mills",
+   "kind": "escalator",
+   "header": "Don Mills: Escalator 61P1E out of service from concourse to Sheppard Ave E north side entrance while we perform maintenance."
   }
  ]
 }
