@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795954640,
- "checkedAt": 1795954640,
- "feedTimestamp": 1795954640,
+ "fetchedAt": 1795956162,
+ "checkedAt": 1795956162,
+ "feedTimestamp": 1795956163,
  "alerts": [
   {
    "id": "71415",
@@ -90,16 +90,16 @@
    "header": "Cedarvale: Escalator 4S3E out of service from Line 1 Vaughan platform to Eglinton Ave W entrance while we perform maintenance."
   },
   {
-   "id": "81347",
-   "station": "Wilson",
-   "kind": "elevator",
-   "header": "Wilson: Elevator 8S3L out of service between concourse, lower bus platform and upper bus platform while we perform maintenance."
-  },
-  {
    "id": "81353",
    "station": "Eglinton",
    "kind": "escalator",
    "header": "Eglinton: Escalator 4 out of service between LRT platform and LRT lower concourse while we perform maintenance."
+  },
+  {
+   "id": "81355",
+   "station": "Lawrence",
+   "kind": "escalator",
+   "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse due to a technical problem."
   }
  ]
 }
