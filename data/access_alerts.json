@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795977467,
- "checkedAt": 1795980510,
- "feedTimestamp": 1795977467,
+ "fetchedAt": 1795982034,
+ "checkedAt": 1795982034,
+ "feedTimestamp": 1795982035,
  "alerts": [
   {
    "id": "71415",
@@ -54,46 +54,10 @@
    "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse while we perform maintenance. Escalator is expected to be back in service November 29, 2026."
   },
   {
-   "id": "81312",
-   "station": "Dundas West",
-   "kind": "escalator",
-   "header": "Dundas West: Escalator 8B1E out of service from Line 2 Kipling platform to concourse due to a technical problem."
-  },
-  {
-   "id": "81333",
-   "station": "Greenwood",
-   "kind": "escalator",
-   "header": "Greenwood: Escalator 10D3E out of service from Line 2 Kipling platform to concourse while we perform maintenance."
-  },
-  {
-   "id": "81335",
-   "station": "Don Mills",
-   "kind": "escalator",
-   "header": "Don Mills: Escalator 61P1E out of service from concourse to Sheppard Ave E north side entrance while we perform maintenance."
-  },
-  {
-   "id": "81340",
-   "station": "Union",
-   "kind": "escalator",
-   "header": "Union: Escalator 7Y2E out of service from concourse to Line 1 Vaughan platform while we perform maintenance."
-  },
-  {
-   "id": "81341",
-   "station": "Union",
-   "kind": "escalator",
-   "header": "Union: Escalator 7Y3E out of service from concourse to Line 1 Finch platform due to a technical problem."
-  },
-  {
    "id": "81343",
    "station": "Cedarvale",
    "kind": "escalator",
    "header": "Cedarvale: Escalator 4S3E out of service from Line 1 Vaughan platform to Eglinton Ave W entrance while we perform maintenance."
-  },
-  {
-   "id": "81355",
-   "station": "Lawrence",
-   "kind": "escalator",
-   "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse due to a technical problem."
   },
   {
    "id": "81357",
@@ -114,34 +78,10 @@
    "header": "York University: Escalator 12S3E out of service from Line 1 platform to concourse while we perform maintenance."
   },
   {
-   "id": "81362",
-   "station": "Leslie",
-   "kind": "escalator",
-   "header": "Leslie: Escalator 59P1E out of service from concourse to bus platform due to a technical problem."
-  },
-  {
    "id": "81363",
    "station": "Finch",
    "kind": "elevator",
    "header": "Finch: Elevator 22Y4L out of service between Passenger Pick-up and Drop-off entrance and fares concourse due to a technical problem."
-  },
-  {
-   "id": "81364",
-   "station": "Bay",
-   "kind": "escalator",
-   "header": "Bay: Escalator 2D1E out of service from east concourse to Line 2 platform due to a technical problem."
-  },
-  {
-   "id": "81365",
-   "station": "Bay",
-   "kind": "escalator",
-   "header": "Bay: Escalator 2D4E out of service from west concourse to Bay St west side entrance while we perform maintenance."
-  },
-  {
-   "id": "81366",
-   "station": "St George",
-   "kind": "escalator",
-   "header": "St George: Escalator 1B2E out of service from Line 1 platform to St George St entrance while we perform maintenance."
   },
   {
    "id": "81367",
