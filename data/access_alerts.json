@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795942420,
- "checkedAt": 1795942420,
- "feedTimestamp": 1795942420,
+ "fetchedAt": 1795943941,
+ "checkedAt": 1795943941,
+ "feedTimestamp": 1795943941,
  "alerts": [
   {
    "id": "71415",
@@ -46,18 +46,6 @@
    "station": "Kipling",
    "kind": "escalator",
    "header": "Kipling: Escalator 16B3E out of service from Line 2 platform to bus platform while we perform maintenance. Escalator is expected to be back in service February 19, 2027."
-  },
-  {
-   "id": "81128",
-   "station": "Finch West",
-   "kind": "escalator",
-   "header": "Finch West: Escalator 2 out of service between street and concourse due to a technical problem."
-  },
-  {
-   "id": "81129",
-   "station": "Finch West",
-   "kind": "escalator",
-   "header": "Finch West: Escalator 3 out of service between concourse and line 6 platform due to a technical problem."
   },
   {
    "id": "81246",
