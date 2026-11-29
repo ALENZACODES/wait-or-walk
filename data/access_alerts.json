@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1795956162,
- "checkedAt": 1795956402,
- "feedTimestamp": 1795956163,
+ "fetchedAt": 1795957684,
+ "checkedAt": 1795957684,
+ "feedTimestamp": 1795957684,
  "alerts": [
   {
    "id": "71415",
@@ -100,6 +100,24 @@
    "station": "Lawrence",
    "kind": "escalator",
    "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse due to a technical problem."
+  },
+  {
+   "id": "81357",
+   "station": "Sheppard West",
+   "kind": "escalator",
+   "header": "Sheppard West: Escalator 9S2E out of service from concourse to Line 1 platform while we perform maintenance."
+  },
+  {
+   "id": "81358",
+   "station": "Finch West",
+   "kind": "escalator",
+   "header": "Finch West: Escalator 4 out of service between concourse and line 6 platform due to a technical problem."
+  },
+  {
+   "id": "81359",
+   "station": "York University",
+   "kind": "escalator",
+   "header": "York University: Escalator 12S3E out of service from Line 1 platform to concourse while we perform maintenance."
   }
  ]
 }
