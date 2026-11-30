@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796058161,
- "checkedAt": 1796058161,
- "feedTimestamp": 1796058161,
+ "fetchedAt": 1796059682,
+ "checkedAt": 1796059682,
+ "feedTimestamp": 1796059683,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,12 @@
    "station": "Wellesley",
    "kind": "escalator",
    "header": "Wellesley: Escalator 12Y2E out of service from Line 1 Finch platform to Wellesley St entrance due to a technical problem."
+  },
+  {
+   "id": "81428",
+   "station": "Keelesdale",
+   "kind": "elevator",
+   "header": "Keelesdale: Elevator ELV01-A out of service between concourse and Line 5 centre platform due to a technical problem."
   }
  ]
 }
