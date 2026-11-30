@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796004852,
- "checkedAt": 1796004852,
- "feedTimestamp": 1796004852,
+ "fetchedAt": 1796006375,
+ "checkedAt": 1796006375,
+ "feedTimestamp": 1796006376,
  "alerts": [
   {
    "id": "71415",
@@ -66,28 +66,10 @@
    "header": "Fairbank: Escalator 4 out of service between concourse and below grade level while we perform maintenance. Escalator is expected to be back in service November 30, 2026."
   },
   {
-   "id": "81343",
-   "station": "Cedarvale",
-   "kind": "escalator",
-   "header": "Cedarvale: Escalator 4S3E out of service from Line 1 Vaughan platform to Eglinton Ave W entrance while we perform maintenance."
-  },
-  {
-   "id": "81357",
-   "station": "Sheppard West",
-   "kind": "escalator",
-   "header": "Sheppard West: Escalator 9S2E out of service from concourse to Line 1 platform while we perform maintenance."
-  },
-  {
    "id": "81358",
    "station": "Finch West",
    "kind": "escalator",
    "header": "Finch West: Escalator 4 out of service between concourse and line 6 platform due to a technical problem."
-  },
-  {
-   "id": "81359",
-   "station": "York University",
-   "kind": "escalator",
-   "header": "York University: Escalator 12S3E out of service from Line 1 platform to concourse while we perform maintenance."
   },
   {
    "id": "81367",
@@ -108,28 +90,10 @@
    "header": "Yorkdale: Escalator 7S3E out of service from Yorkdale Service Rd entrance to Line 1 Centre platform while we perform maintenance."
   },
   {
-   "id": "81370",
-   "station": "Yorkdale",
-   "kind": "escalator",
-   "header": "Yorkdale: Escalator 7S4E out of service from Line 1 Centre platform to Yorkdale Service Rd entrance while we perform maintenance."
-  },
-  {
-   "id": "81372",
-   "station": "Finch",
-   "kind": "escalator",
-   "header": "Finch: Escalator 22Y4E out of service from Line 1 platform to Fares concourse due to a technical problem."
-  },
-  {
    "id": "81377",
    "station": "Lawrence West",
    "kind": "escalator",
    "header": "Lawrence West: Escalator 6S2E out of service from Line 1 platform to Lawrence Ave W south side entrance while we perform maintenance."
-  },
-  {
-   "id": "81386",
-   "station": "St George",
-   "kind": "escalator",
-   "header": "St George: Escalator 1B4E out of service from Line 2 platform to Line 1 platform while we perform maintenance."
   },
   {
    "id": "81387",
