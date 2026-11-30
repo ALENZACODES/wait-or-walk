@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796076451,
- "checkedAt": 1796076451,
- "feedTimestamp": 1796076451,
+ "fetchedAt": 1796077971,
+ "checkedAt": 1796077971,
+ "feedTimestamp": 1796077971,
  "alerts": [
   {
    "id": "81224",
@@ -16,18 +16,6 @@
    "description": "",
    "start": 1795798686,
    "end": 1796360340
-  },
-  {
-   "id": "81440",
-   "lines": [
-    "BD"
-   ],
-   "cause": "OTHER_CAUSE",
-   "effect": "NO_SERVICE",
-   "header": "Line 2 Bloor-Danforth: No service between Ossington and St George stations due to a trespasser at track level Shuttle buses are on the way. Thank you for your patience.",
-   "description": "",
-   "start": 1796074945,
-   "end": 0
   }
  ]
 }
