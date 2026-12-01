@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796099322,
- "checkedAt": 1796102376,
- "feedTimestamp": 1796099323,
+ "fetchedAt": 1796103897,
+ "checkedAt": 1796103897,
+ "feedTimestamp": 1796103897,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,12 @@
    "station": "Don Mills",
    "kind": "escalator",
    "header": "Don Mills: Escalator 61P4E out of service from Line 4 platform to concourse due to a technical problem."
+  },
+  {
+   "id": "81461",
+   "station": "Union",
+   "kind": "escalator",
+   "header": "Union: Escalator 7Y1E out of service from Line 1 Vaughan platform to concourse while we perform maintenance."
   }
  ]
 }
