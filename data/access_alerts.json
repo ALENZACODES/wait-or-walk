@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796149669,
- "checkedAt": 1796149669,
- "feedTimestamp": 1796149670,
+ "fetchedAt": 1796151195,
+ "checkedAt": 1796151195,
+ "feedTimestamp": 1796151196,
  "alerts": [
   {
    "id": "71415",
@@ -60,16 +60,10 @@
    "header": "Spadina: Escalator 2B2E out of service from Line 2 Kennedy platform to south concourse while we perform maintenance."
   },
   {
-   "id": "81454",
-   "station": "Highway 407",
-   "kind": "escalator",
-   "header": "Highway 407: Escalator 14S8E out of service from concourse to Parking Lot entrance due to a technical problem."
-  },
-  {
    "id": "81463",
    "station": "Vaughan Metropolitan Centre",
    "kind": "escalator",
-   "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse due to a technical problem."
+   "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 2, 2026."
   },
   {
    "id": "81473",
@@ -106,12 +100,6 @@
    "station": "Bessarion",
    "kind": "escalator",
    "header": "Bessarion: Escalator 57P2E out of service from Sheppard Ave E south side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
-   "id": "81486",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S4E out of service from north concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
   },
   {
    "id": "81488",
