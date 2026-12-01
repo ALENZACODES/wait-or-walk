@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796097800,
- "checkedAt": 1796097800,
- "feedTimestamp": 1796097800,
+ "fetchedAt": 1796099322,
+ "checkedAt": 1796099322,
+ "feedTimestamp": 1796099323,
  "alerts": [
   {
    "id": "71415",
@@ -88,6 +88,12 @@
    "station": "Highway 407",
    "kind": "escalator",
    "header": "Highway 407: Escalator 14S8E out of service from concourse to Parking Lot entrance due to a technical problem."
+  },
+  {
+   "id": "81459",
+   "station": "Don Mills",
+   "kind": "escalator",
+   "header": "Don Mills: Escalator 61P4E out of service from Line 4 platform to concourse due to a technical problem."
   }
  ]
 }
