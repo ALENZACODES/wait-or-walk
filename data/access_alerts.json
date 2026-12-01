@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796151195,
- "checkedAt": 1796154244,
- "feedTimestamp": 1796151196,
+ "fetchedAt": 1796155770,
+ "checkedAt": 1796155770,
+ "feedTimestamp": 1796155770,
  "alerts": [
   {
    "id": "71415",
@@ -72,34 +72,16 @@
    "header": "North York Centre: Escalator 23Y3E out of service from Line 1 Vaughan via Union platform to concourse while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
   },
   {
-   "id": "81474",
-   "station": "North York Centre",
-   "kind": "escalator",
-   "header": "North York Centre: Escalator 23Y2E out of service from concourse to Line 1 Vaughan via Union platform while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
    "id": "81477",
    "station": "Lawrence",
    "kind": "escalator",
    "header": "Lawrence: Escalator 19Y6E out of service from Line 1 platform to bus platform while we perform an inspection. Escalator is expected to be back in service December 1, 2026."
   },
   {
-   "id": "81478",
-   "station": "Lawrence",
-   "kind": "escalator",
-   "header": "Lawrence: Escalator 19Y7E out of service from north concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
    "id": "81482",
    "station": "Bessarion",
    "kind": "escalator",
    "header": "Bessarion: Escalator 57P1E out of service from concourse to Sheppard Ave E south side entrance while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
-   "id": "81483",
-   "station": "Bessarion",
-   "kind": "escalator",
-   "header": "Bessarion: Escalator 57P2E out of service from Sheppard Ave E south side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
   },
   {
    "id": "81488",
@@ -114,16 +96,16 @@
    "header": "Wilson: Escalator 8S7E out of service from lower bus platform to underpass (to bus platform) while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
   },
   {
-   "id": "81491",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 10 out of service between LRT upper concourse and TTC subway concourse (at BMO) while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
    "id": "81495",
    "station": "Greenwood",
    "kind": "escalator",
    "header": "Greenwood: Escalator 10D3E out of service from Line 2 Kipling platform to concourse due to a technical problem."
+  },
+  {
+   "id": "81513",
+   "station": "Yorkdale",
+   "kind": "escalator",
+   "header": "Yorkdale: Escalator 7S4E out of service from Line 1 Centre platform to Yorkdale Service Rd entrance due to an investigation."
   }
  ]
 }
