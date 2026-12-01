@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796104938,
- "checkedAt": 1796108473,
- "feedTimestamp": 1796104939,
+ "fetchedAt": 1796109992,
+ "checkedAt": 1796109992,
+ "feedTimestamp": 1796109993,
  "alerts": [
   {
    "id": "71415",
@@ -100,6 +100,12 @@
    "station": "Union",
    "kind": "escalator",
    "header": "Union: Escalator 7Y1E out of service from Line 1 Vaughan platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81463",
+   "station": "Vaughan Metropolitan Centre",
+   "kind": "escalator",
+   "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse due to a technical problem."
   }
  ]
 }
