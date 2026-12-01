@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796087125,
- "checkedAt": 1796087125,
- "feedTimestamp": 1796087126,
+ "fetchedAt": 1796088650,
+ "checkedAt": 1796088650,
+ "feedTimestamp": 1796088651,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,12 @@
    "station": "St George",
    "kind": "escalator",
    "header": "St George: Escalator 1B4E out of service from Line 2 platform to Line 1 platform while we perform maintenance."
+  },
+  {
+   "id": "81450",
+   "station": "Bay",
+   "kind": "escalator",
+   "header": "Bay: Escalator 2D4E out of service from west concourse to Bay St west side entrance while we perform maintenance."
   }
  ]
 }
