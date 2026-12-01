@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796114575,
- "checkedAt": 1796164944,
- "feedTimestamp": 1796114575,
+ "fetchedAt": 1796166467,
+ "checkedAt": 1796166467,
+ "feedTimestamp": 1796166467,
  "alerts": [
   {
    "id": "81224",
@@ -16,6 +16,18 @@
    "description": "",
    "start": 1795798686,
    "end": 1796360340
+  },
+  {
+   "id": "81538",
+   "lines": [
+    "YU"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE",
+   "header": "Line 1 Yonge-University: Trains are not stopping at Wilson station due to a TPS investigation. Thank you for your patience.",
+   "description": "",
+   "start": 1796165837,
+   "end": 0
   }
  ]
 }
