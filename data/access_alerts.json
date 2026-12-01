@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796126766,
- "checkedAt": 1796126766,
- "feedTimestamp": 1796126767,
+ "fetchedAt": 1796128293,
+ "checkedAt": 1796128293,
+ "feedTimestamp": 1796128293,
  "alerts": [
   {
    "id": "71415",
@@ -94,12 +94,6 @@
    "station": "Vaughan Metropolitan Centre",
    "kind": "escalator",
    "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse due to a technical problem."
-  },
-  {
-   "id": "81468",
-   "station": "Mount Dennis",
-   "kind": "escalator",
-   "header": "Mount Dennis: Escalator 5 out of service between Kodak lower level and bus terminal while we perform maintenance."
   },
   {
    "id": "81471",
