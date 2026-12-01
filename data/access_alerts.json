@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796103897,
- "checkedAt": 1796103897,
- "feedTimestamp": 1796103897,
+ "fetchedAt": 1796104938,
+ "checkedAt": 1796104938,
+ "feedTimestamp": 1796104939,
  "alerts": [
   {
    "id": "71415",
@@ -60,10 +60,10 @@
    "header": "Leaside: Elevator ELV03-C out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 1, 2026."
   },
   {
-   "id": "81443",
+   "id": "81444",
    "station": "Fairbank",
    "kind": "escalator",
-   "header": "Fairbank: Escalator 4 out of service between concourse and below grade level while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
+   "header": "Fairbank: Escalator 5 out of service between below grade level and grade (main entrance) while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
   },
   {
    "id": "81447",
