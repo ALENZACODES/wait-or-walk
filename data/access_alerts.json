@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796096278,
- "checkedAt": 1796096278,
- "feedTimestamp": 1796096278,
+ "fetchedAt": 1796097800,
+ "checkedAt": 1796097800,
+ "feedTimestamp": 1796097800,
  "alerts": [
   {
    "id": "71415",
@@ -54,24 +54,6 @@
    "header": "Finch West: Escalator 4 out of service between concourse and line 6 platform due to a technical problem."
   },
   {
-   "id": "81427",
-   "station": "Wellesley",
-   "kind": "escalator",
-   "header": "Wellesley: Escalator 12Y2E out of service from Line 1 Finch platform to Wellesley St entrance due to a technical problem."
-  },
-  {
-   "id": "81434",
-   "station": "Kipling",
-   "kind": "escalator",
-   "header": "Kipling: Escalator 16B1E out of service from Line 2 platform to bus platform while we perform maintenance."
-  },
-  {
-   "id": "81436",
-   "station": "Greenwood",
-   "kind": "escalator",
-   "header": "Greenwood: Escalator 10D3E out of service from Line 2 Kipling platform to concourse due to an investigation."
-  },
-  {
    "id": "81442",
    "station": "Leaside",
    "kind": "elevator",
@@ -82,12 +64,6 @@
    "station": "Fairbank",
    "kind": "escalator",
    "header": "Fairbank: Escalator 4 out of service between concourse and below grade level while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
-   "id": "81445",
-   "station": "Sheppard West",
-   "kind": "escalator",
-   "header": "Sheppard West: Escalator 9S2E out of service from concourse to Line 1 platform while we perform maintenance."
   },
   {
    "id": "81447",
@@ -102,28 +78,16 @@
    "header": "Finch West: Elevator 11S1L out of service between concourse and Line 1 centre platform while we perform maintenance."
   },
   {
-   "id": "81449",
-   "station": "St George",
-   "kind": "escalator",
-   "header": "St George: Escalator 1B4E out of service from Line 2 platform to Line 1 platform while we perform maintenance."
-  },
-  {
-   "id": "81450",
-   "station": "Bay",
-   "kind": "escalator",
-   "header": "Bay: Escalator 2D4E out of service from west concourse to Bay St west side entrance while we perform maintenance."
-  },
-  {
-   "id": "81451",
-   "station": "Vaughan Metropolitan Centre",
-   "kind": "escalator",
-   "header": "Vaughan Metropolitan Centre: Escalator 15S3E out of service from concourse to Line 1 platform while we perform maintenance."
-  },
-  {
    "id": "81453",
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse due to a technical problem."
+  },
+  {
+   "id": "81454",
+   "station": "Highway 407",
+   "kind": "escalator",
+   "header": "Highway 407: Escalator 14S8E out of service from concourse to Parking Lot entrance due to a technical problem."
   }
  ]
 }
