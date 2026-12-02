@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796232026,
- "checkedAt": 1796235083,
- "feedTimestamp": 1796232026,
+ "fetchedAt": 1796236610,
+ "checkedAt": 1796236610,
+ "feedTimestamp": 1796236611,
  "alerts": [
   {
    "id": "71415",
@@ -100,6 +100,18 @@
    "station": "Dundas West",
    "kind": "escalator",
    "header": "Dundas West: Escalator 8B1E out of service from Line 2 Kipling platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81596",
+   "station": "Forest Hill",
+   "kind": "escalator",
+   "header": "Forest Hill: Escalator 2 out of service between platform and upper concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
+  },
+  {
+   "id": "81597",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 11 out of service between LRT upper concourse and TTC subway concourse (at BMO) while we perform maintenance. Escalator is expected to be back in service December 2, 2026."
   }
  ]
 }
