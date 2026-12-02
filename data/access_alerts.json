@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796210665,
- "checkedAt": 1796210665,
- "feedTimestamp": 1796210665,
+ "fetchedAt": 1796212188,
+ "checkedAt": 1796212188,
+ "feedTimestamp": 1796212188,
  "alerts": [
   {
    "id": "71415",
@@ -106,6 +106,18 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse while we perform maintenance."
+  },
+  {
+   "id": "81577",
+   "station": "Finch West",
+   "kind": "escalator",
+   "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform due to a technical problem."
+  },
+  {
+   "id": "81578",
+   "station": "Donlands",
+   "kind": "elevator",
+   "header": "Donlands: Elevator 9D1L out of service between Donlands Ave entrance, concourse and Line 2 eastbound platform while we perform maintenance."
   }
  ]
 }
