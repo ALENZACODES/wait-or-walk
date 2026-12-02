@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796181702,
- "checkedAt": 1796183223,
- "feedTimestamp": 1796181703,
+ "fetchedAt": 1796184747,
+ "checkedAt": 1796184747,
+ "feedTimestamp": 1796184747,
  "alerts": [
   {
    "id": "71415",
@@ -66,24 +66,6 @@
    "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 2, 2026."
   },
   {
-   "id": "81473",
-   "station": "North York Centre",
-   "kind": "escalator",
-   "header": "North York Centre: Escalator 23Y3E out of service from Line 1 Vaughan via Union platform to concourse while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
-   "id": "81477",
-   "station": "Lawrence",
-   "kind": "escalator",
-   "header": "Lawrence: Escalator 19Y6E out of service from Line 1 platform to bus platform while we perform an inspection. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
-   "id": "81482",
-   "station": "Bessarion",
-   "kind": "escalator",
-   "header": "Bessarion: Escalator 57P1E out of service from concourse to Sheppard Ave E south side entrance while we perform maintenance. Escalator is expected to be back in service December 1, 2026."
-  },
-  {
    "id": "81495",
    "station": "Greenwood",
    "kind": "escalator",
@@ -120,12 +102,6 @@
    "header": "Wellesley: Escalator 12Y2E out of service from Line 1 Finch platform to Wellesley St entrance while we perform maintenance."
   },
   {
-   "id": "81560",
-   "station": "Donlands",
-   "kind": "escalator",
-   "header": "Donlands: Escalator 9D3E out of service from concourse to Donlands Ave entrance while we perform maintenance."
-  },
-  {
    "id": "81562",
    "station": "Greenwood",
    "kind": "elevator",
@@ -136,12 +112,6 @@
    "station": "Davisville",
    "kind": "elevator",
    "header": "Davisville: Elevator 17Y1L out of service between Davisville Ave south side entrance and concourse due to a technical problem."
-  },
-  {
-   "id": "81565",
-   "station": "Finch",
-   "kind": "escalator",
-   "header": "Finch: Escalator 22Y3E out of service from Fares concourse to Line 1 platform while we perform maintenance."
   }
  ]
 }
