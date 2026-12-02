@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796221350,
- "checkedAt": 1796222870,
- "feedTimestamp": 1796221350,
+ "fetchedAt": 1796224395,
+ "checkedAt": 1796224395,
+ "feedTimestamp": 1796224397,
  "alerts": [
   {
    "id": "71415",
@@ -66,18 +66,6 @@
    "header": "Wellesley: Escalator 12Y2E out of service from Line 1 Finch platform to Wellesley St entrance while we perform maintenance."
   },
   {
-   "id": "81562",
-   "station": "Greenwood",
-   "kind": "elevator",
-   "header": "Greenwood: Elevator 10D1L out of service Street to Concourse to Line 2 Kennedy Platform while we perform maintenance."
-  },
-  {
-   "id": "81568",
-   "station": "Davisville",
-   "kind": "elevator",
-   "header": "Davisville: Elevator 17Y1L out of service between Davisville Ave south side entrance and concourse due to a technical problem."
-  },
-  {
    "id": "81569",
    "station": "Don Mills",
    "kind": "escalator",
@@ -106,12 +94,6 @@
    "station": "Finch West",
    "kind": "escalator",
    "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform due to a technical problem."
-  },
-  {
-   "id": "81578",
-   "station": "Donlands",
-   "kind": "elevator",
-   "header": "Donlands: Elevator 9D1L out of service between Donlands Ave entrance, concourse and Line 2 eastbound platform while we perform maintenance."
   },
   {
    "id": "81581",
