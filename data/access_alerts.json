@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796241197,
- "checkedAt": 1796241197,
- "feedTimestamp": 1796241198,
+ "fetchedAt": 1796242724,
+ "checkedAt": 1796242724,
+ "feedTimestamp": 1796242724,
  "alerts": [
   {
    "id": "71415",
@@ -54,58 +54,10 @@
    "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 2, 2026."
   },
   {
-   "id": "81557",
-   "station": "Wellesley",
-   "kind": "escalator",
-   "header": "Wellesley: Escalator 12Y2E out of service from Line 1 Finch platform to Wellesley St entrance while we perform maintenance."
-  },
-  {
-   "id": "81569",
-   "station": "Don Mills",
-   "kind": "escalator",
-   "header": "Don Mills: Escalator 61P4E out of service from Line 4 platform to concourse while we perform maintenance."
-  },
-  {
-   "id": "81572",
-   "station": "Bessarion",
-   "kind": "escalator",
-   "header": "Bessarion: Escalator 57P1E out of service from concourse to Sheppard Ave E south side entrance due to a technical problem."
-  },
-  {
-   "id": "81575",
-   "station": "Bay",
-   "kind": "escalator",
-   "header": "Bay: Escalator 2D4E out of service from west concourse to Bay St west side entrance while we perform maintenance."
-  },
-  {
-   "id": "81576",
-   "station": "King",
-   "kind": "escalator",
-   "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse while we perform maintenance."
-  },
-  {
-   "id": "81577",
-   "station": "Finch West",
-   "kind": "escalator",
-   "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform due to a technical problem."
-  },
-  {
-   "id": "81581",
-   "station": "Dundas West",
-   "kind": "escalator",
-   "header": "Dundas West: Escalator 8B1E out of service from Line 2 Kipling platform to concourse while we perform maintenance."
-  },
-  {
    "id": "81596",
    "station": "Forest Hill",
    "kind": "escalator",
    "header": "Forest Hill: Escalator 2 out of service between platform and upper concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
-  },
-  {
-   "id": "81599",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 11 out of service between LRT upper concourse and TTC subway concourse (at BMO) while we perform maintenance. Escalator is expected to be back in service December 2, 2026."
   }
  ]
 }
