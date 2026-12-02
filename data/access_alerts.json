@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796198468,
- "checkedAt": 1796206099,
- "feedTimestamp": 1796198468,
+ "fetchedAt": 1796207623,
+ "checkedAt": 1796207623,
+ "feedTimestamp": 1796207623,
  "alerts": [
   {
    "id": "71415",
@@ -60,12 +60,6 @@
    "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 2, 2026."
   },
   {
-   "id": "81527",
-   "station": "Leaside",
-   "kind": "elevator",
-   "header": "Leaside: Elevator ELV03-C out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 2, 2026."
-  },
-  {
    "id": "81557",
    "station": "Wellesley",
    "kind": "escalator",
@@ -88,6 +82,12 @@
    "station": "Don Mills",
    "kind": "escalator",
    "header": "Don Mills: Escalator 61P4E out of service from Line 4 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81572",
+   "station": "Bessarion",
+   "kind": "escalator",
+   "header": "Bessarion: Escalator 57P1E out of service from concourse to Sheppard Ave E south side entrance due to a technical problem."
   }
  ]
 }
