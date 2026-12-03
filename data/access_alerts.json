@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796337349,
- "checkedAt": 1796337349,
- "feedTimestamp": 1796337349,
+ "fetchedAt": 1796338872,
+ "checkedAt": 1796338872,
+ "feedTimestamp": 1796338872,
  "alerts": [
   {
    "id": "71415",
@@ -90,16 +90,16 @@
    "header": "Sheppard West: Escalator 9S6E out of service from Sheppard Ave E south side entrance to concourse due to a technical problem."
   },
   {
-   "id": "81677",
-   "station": "Chester",
-   "kind": "escalator",
-   "header": "Chester: Escalator 7D2E out of service from Line 2 Kipling platform to Chester Ave west side entrance while we perform maintenance."
-  },
-  {
    "id": "81681",
    "station": "Pioneer Village",
    "kind": "escalator",
    "header": "Pioneer Village: Escalator 13S2E out of service from Steeles Ave W north side entrance to north concourse while we perform maintenance."
+  },
+  {
+   "id": "81683",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 7 out of service between LRT lower concourse and LRT upper concourse while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
   }
  ]
 }
