@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796308321,
- "checkedAt": 1796308321,
- "feedTimestamp": 1796308321,
+ "fetchedAt": 1796309844,
+ "checkedAt": 1796309844,
+ "feedTimestamp": 1796309844,
  "alerts": [
   {
    "id": "71415",
@@ -130,6 +130,12 @@
    "station": "Donlands",
    "kind": "elevator",
    "header": "Donlands: Elevator 9D1L out of service between Donlands Ave entrance, concourse and Line 2 eastbound platform while we perform maintenance."
+  },
+  {
+   "id": "81659",
+   "station": "Spadina",
+   "kind": "elevator",
+   "header": "Spadina: Elevator 2B1L out of service between Spadina Rd east side entrance and concourse while we perform maintenance."
   }
  ]
 }
