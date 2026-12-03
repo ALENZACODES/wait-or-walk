@@ -663,7 +663,7 @@
   },
   "81224": {
    "firstSeen": 1795800122,
-   "lastSeen": 1796257989,
+   "lastSeen": 1796259513,
    "header": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, November 30 to Thursday, December 3, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -811,6 +811,17 @@
     "BD"
    ],
    "cause": "TECHNICAL_PROBLEM",
+   "effect": "NO_SERVICE",
+   "goneBy": 1796259513
+  },
+  "81621": {
+   "firstSeen": 1796259513,
+   "lastSeen": 1796259513,
+   "header": "Line 1 Yonge-University: Trains are not stopping at TMU station due to a security incident. Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "POLICE_ACTIVITY",
    "effect": "NO_SERVICE"
   }
  }
