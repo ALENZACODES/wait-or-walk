@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796256842,
- "checkedAt": 1796256842,
- "feedTimestamp": 1796256843,
+ "fetchedAt": 1796257989,
+ "checkedAt": 1796257989,
+ "feedTimestamp": 1796257990,
  "alerts": [
   {
    "id": "71415",
@@ -82,12 +82,6 @@
    "station": "Royal York",
    "kind": "elevator",
    "header": "Royal York: Elevator 14B2L out of service between west concourse and Line 2 westbound platform while we perform maintenance."
-  },
-  {
-   "id": "81616",
-   "station": "Leaside",
-   "kind": "escalator",
-   "header": "Leaside: Escalator 1 out of service between platform and concourse due to a technical problem."
   },
   {
    "id": "81618",

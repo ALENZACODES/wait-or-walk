@@ -663,7 +663,7 @@
   },
   "81224": {
    "firstSeen": 1795800122,
-   "lastSeen": 1796201527,
+   "lastSeen": 1796257989,
    "header": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, November 30 to Thursday, December 3, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -802,6 +802,16 @@
    "cause": "MAINTENANCE",
    "effect": "NO_SERVICE",
    "goneBy": 1796201527
+  },
+  "81620": {
+   "firstSeen": 1796257989,
+   "lastSeen": 1796257989,
+   "header": "Line 2 Bloor-Danforth: No service between Kipling and Islington stations while we fix a signal problem at Kipling station. Thank you for your patience.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "TECHNICAL_PROBLEM",
+   "effect": "NO_SERVICE"
   }
  }
 }
