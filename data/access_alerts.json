@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796332780,
- "checkedAt": 1796335827,
- "feedTimestamp": 1796332780,
+ "fetchedAt": 1796337349,
+ "checkedAt": 1796337349,
+ "feedTimestamp": 1796337349,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,12 @@
    "station": "Chester",
    "kind": "escalator",
    "header": "Chester: Escalator 7D2E out of service from Line 2 Kipling platform to Chester Ave west side entrance while we perform maintenance."
+  },
+  {
+   "id": "81681",
+   "station": "Pioneer Village",
+   "kind": "escalator",
+   "header": "Pioneer Village: Escalator 13S2E out of service from Steeles Ave W north side entrance to north concourse while we perform maintenance."
   }
  ]
 }
