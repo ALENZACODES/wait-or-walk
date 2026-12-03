@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796267142,
- "checkedAt": 1796270188,
- "feedTimestamp": 1796267143,
+ "fetchedAt": 1796271711,
+ "checkedAt": 1796271711,
+ "feedTimestamp": 1796271711,
  "alerts": [
   {
    "id": "71415",
@@ -66,24 +66,6 @@
    "header": "Leaside: Elevator ELV03-C out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 3, 2026."
   },
   {
-   "id": "81605",
-   "station": "Wilson",
-   "kind": "escalator",
-   "header": "Wilson: Escalator 8S5E out of service from underpass (to bus platform) to Wilson Ave north side entrance and concourse due to an investigation."
-  },
-  {
-   "id": "81612",
-   "station": "Don Mills",
-   "kind": "escalator",
-   "header": "Don Mills: Escalator 61P5E out of service from concourse to Line 4 platform while we perform maintenance."
-  },
-  {
-   "id": "81613",
-   "station": "Kipling",
-   "kind": "escalator",
-   "header": "Kipling: Escalator 16B5E out of service from concourse to Line 2 platform due to an investigation."
-  },
-  {
    "id": "81615",
    "station": "Royal York",
    "kind": "elevator",
@@ -100,12 +82,6 @@
    "station": "Leslie",
    "kind": "escalator",
    "header": "Leslie: Escalator 59P1E out of service from concourse to bus platform while we perform maintenance."
-  },
-  {
-   "id": "81625",
-   "station": "Bloor-Yonge",
-   "kind": "escalator",
-   "header": "Bloor-Yonge: Escalator 3D9E out of service from Line 1 Finch platform to south concourse while we perform maintenance."
   }
  ]
 }
