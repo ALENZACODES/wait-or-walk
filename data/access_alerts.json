@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796305275,
- "checkedAt": 1796305275,
- "feedTimestamp": 1796305275,
+ "fetchedAt": 1796306799,
+ "checkedAt": 1796306799,
+ "feedTimestamp": 1796306799,
  "alerts": [
   {
    "id": "71415",
@@ -106,6 +106,18 @@
    "station": "St Andrew",
    "kind": "elevator",
    "header": "St Andrew: Elevator 6Y2L out of service between concourse and Line 1 centre platform while we perform maintenance."
+  },
+  {
+   "id": "81655",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 12 out of service between LRT upper concourse and TTC subway concourse (N-E connection corridor) while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
+  },
+  {
+   "id": "81657",
+   "station": "Donlands",
+   "kind": "elevator",
+   "header": "Donlands: Elevator 9D1L out of service between Donlands Ave entrance, concourse and Line 2 eastbound platform while we perform maintenance."
   }
  ]
 }
