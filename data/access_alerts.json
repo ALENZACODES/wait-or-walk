@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796312909,
- "checkedAt": 1796312909,
- "feedTimestamp": 1796312910,
+ "fetchedAt": 1796314434,
+ "checkedAt": 1796314434,
+ "feedTimestamp": 1796314435,
  "alerts": [
   {
    "id": "71415",
@@ -60,12 +60,6 @@
    "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse while we perform maintenance."
   },
   {
-   "id": "81631",
-   "station": "Vaughan Metropolitan Centre",
-   "kind": "escalator",
-   "header": "Vaughan Metropolitan Centre: Escalator 15S1E out of service from Millway Ave west side entrance to concourse due to an investigation."
-  },
-  {
    "id": "81636",
    "station": "Bloor-Yonge",
    "kind": "escalator",
@@ -84,12 +78,6 @@
    "header": "High Park: Escalator 10B4E out of service from Line 2 Kennedy platform to east concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
   },
   {
-   "id": "81641",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S3E out of service from Line 1 platform to north concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
-  },
-  {
    "id": "81642",
    "station": "Pioneer Village",
    "kind": "escalator",
@@ -100,12 +88,6 @@
    "station": "Downsview Park",
    "kind": "escalator",
    "header": "Downsview Park: Escalator 10S1E out of service from Line 1 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
-  },
-  {
-   "id": "81644",
-   "station": "Downsview Park",
-   "kind": "escalator",
-   "header": "Downsview Park: Escalator 10S2E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
   },
   {
    "id": "81645",
@@ -120,10 +102,22 @@
    "header": "Bayview: Escalator 55P3E out of service from Line 4 platform to west concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
   },
   {
+   "id": "81650",
+   "station": "Bayview",
+   "kind": "escalator",
+   "header": "Bayview: Escalator 55P4E out of service from west concourse to Line 4 platform while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
+  },
+  {
    "id": "81651",
    "station": "Lawrence",
    "kind": "escalator",
    "header": "Lawrence: Escalator 19Y1E out of service from south concourse to Yonge St west side entrance while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
+  },
+  {
+   "id": "81652",
+   "station": "Lawrence",
+   "kind": "escalator",
+   "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
   },
   {
    "id": "81654",
@@ -136,12 +130,6 @@
    "station": "Eglinton",
    "kind": "escalator",
    "header": "Eglinton: Escalator 12 out of service between LRT upper concourse and TTC subway concourse (N-E connection corridor) while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
-  },
-  {
-   "id": "81659",
-   "station": "Spadina",
-   "kind": "elevator",
-   "header": "Spadina: Elevator 2B1L out of service between Spadina Rd east side entrance and concourse while we perform maintenance."
   },
   {
    "id": "81660",
