@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796306799,
- "checkedAt": 1796306799,
- "feedTimestamp": 1796306799,
+ "fetchedAt": 1796308321,
+ "checkedAt": 1796308321,
+ "feedTimestamp": 1796308321,
  "alerts": [
   {
    "id": "71415",
@@ -70,6 +70,18 @@
    "station": "Bloor-Yonge",
    "kind": "escalator",
    "header": "Bloor-Yonge: Escalator 3D10E out of service from Line 1 Vaughan via Union platform to south concourse while we perform maintenance."
+  },
+  {
+   "id": "81638",
+   "station": "Royal York",
+   "kind": "escalator",
+   "header": "Royal York: Escalator 14B2E out of service from east concourse to Grenview Blvd entrance while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
+  },
+  {
+   "id": "81639",
+   "station": "High Park",
+   "kind": "escalator",
+   "header": "High Park: Escalator 10B4E out of service from Line 2 Kennedy platform to east concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
   },
   {
    "id": "81641",
