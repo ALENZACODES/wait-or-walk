@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796320568,
- "checkedAt": 1796320568,
- "feedTimestamp": 1796320568,
+ "fetchedAt": 1796322097,
+ "checkedAt": 1796322097,
+ "feedTimestamp": 1796322098,
  "alerts": [
   {
    "id": "71415",
@@ -154,6 +154,12 @@
    "station": "Keelesdale",
    "kind": "escalator",
    "header": "Keelesdale: Escalator 2 out of service between platform and concourse due to a technical problem."
+  },
+  {
+   "id": "81668",
+   "station": "Dufferin",
+   "kind": "elevator",
+   "header": "Dufferin: Elevator 6B3L out of service between concourse and Line 2 westbound platform while we perform maintenance."
   }
  ]
 }
