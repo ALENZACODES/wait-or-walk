@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796271711,
- "checkedAt": 1796273234,
- "feedTimestamp": 1796271711,
+ "fetchedAt": 1796274766,
+ "checkedAt": 1796274766,
+ "feedTimestamp": 1796274766,
  "alerts": [
   {
    "id": "71415",
@@ -48,12 +48,6 @@
    "header": "Kipling: Escalator 16B3E out of service from Line 2 platform to bus platform while we perform maintenance. Escalator is expected to be back in service February 19, 2027."
   },
   {
-   "id": "81596",
-   "station": "Forest Hill",
-   "kind": "escalator",
-   "header": "Forest Hill: Escalator 2 out of service between platform and upper concourse while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
-  },
-  {
    "id": "81601",
    "station": "Fairbank",
    "kind": "escalator",
@@ -82,6 +76,12 @@
    "station": "Leslie",
    "kind": "escalator",
    "header": "Leslie: Escalator 59P1E out of service from concourse to bus platform while we perform maintenance."
+  },
+  {
+   "id": "81627",
+   "station": "King",
+   "kind": "escalator",
+   "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse while we perform maintenance."
   }
  ]
 }
