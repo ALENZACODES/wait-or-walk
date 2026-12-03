@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796303747,
- "checkedAt": 1796303747,
- "feedTimestamp": 1796303748,
+ "fetchedAt": 1796305275,
+ "checkedAt": 1796305275,
+ "feedTimestamp": 1796305275,
  "alerts": [
   {
    "id": "71415",
@@ -100,6 +100,12 @@
    "station": "Lawrence",
    "kind": "escalator",
    "header": "Lawrence: Escalator 19Y1E out of service from south concourse to Yonge St west side entrance while we perform maintenance. Escalator is expected to be back in service December 3, 2026."
+  },
+  {
+   "id": "81654",
+   "station": "St Andrew",
+   "kind": "elevator",
+   "header": "St Andrew: Elevator 6Y2L out of service between concourse and Line 1 centre platform while we perform maintenance."
   }
  ]
 }
