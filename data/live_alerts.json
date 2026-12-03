@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796280866,
- "checkedAt": 1796280866,
- "feedTimestamp": 1796280867,
+ "fetchedAt": 1796282396,
+ "checkedAt": 1796282396,
+ "feedTimestamp": 1796282396,
  "alerts": [
   {
    "id": "81224",
@@ -34,10 +34,10 @@
    "lines": [
     "SHP"
    ],
-   "cause": "OTHER_CAUSE",
-   "effect": "SIGNIFICANT_DELAYS",
-   "header": "Line 4 Sheppard: Delays westbound at Leslie station due to an operational issue Thank you for your patience.",
-   "description": "",
+   "cause": "ACCIDENT",
+   "effect": "NO_SERVICE",
+   "header": "Line 4 Sheppard: No service between Don Mills and Sheppard-Yonge stations due to an injury at track level at Leslie station. Thank you for your patience.",
+   "description": "Shuttle buses will operate between Sheppard-Yonge and Don Mills Station.",
    "start": 1796280754,
    "end": 0
   }
