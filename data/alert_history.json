@@ -869,6 +869,16 @@
    "cause": "MEDICAL_EMERGENCY",
    "effect": "SIGNIFICANT_DELAYS",
    "goneBy": 1796426096
+  },
+  "81773": {
+   "firstSeen": 1796427622,
+   "lastSeen": 1796427622,
+   "header": "Line 1 Yonge-University: Starting Friday, December 4 at 11:59 p.m., there will be no subway service between College and Osgoode stations this weekend due to planned track work. Shuttle buses will operate.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE"
   }
  }
 }

@@ -1,8 +1,21 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796426096,
- "checkedAt": 1796426096,
- "feedTimestamp": 1796426096,
- "alerts": []
+ "fetchedAt": 1796427622,
+ "checkedAt": 1796427622,
+ "feedTimestamp": 1796427622,
+ "alerts": [
+  {
+   "id": "81773",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE",
+   "header": "Line 1 Yonge-University: Starting Friday, December 4 at 11:59 p.m., there will be no subway service between College and Osgoode stations this weekend due to planned track work. Shuttle buses will operate.",
+   "description": "",
+   "start": 1796427610,
+   "end": 1796446740
+  }
+ ]
 }
