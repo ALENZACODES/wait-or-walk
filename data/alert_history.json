@@ -867,7 +867,8 @@
     "BD"
    ],
    "cause": "MEDICAL_EMERGENCY",
-   "effect": "SIGNIFICANT_DELAYS"
+   "effect": "SIGNIFICANT_DELAYS",
+   "goneBy": 1796426096
   }
  }
 }
