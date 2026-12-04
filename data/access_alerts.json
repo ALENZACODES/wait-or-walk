@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796400187,
- "checkedAt": 1796403234,
- "feedTimestamp": 1796400188,
+ "fetchedAt": 1796404757,
+ "checkedAt": 1796404757,
+ "feedTimestamp": 1796404757,
  "alerts": [
   {
    "id": "71415",
@@ -112,6 +112,12 @@
    "station": "Pape",
    "kind": "escalator",
    "header": "Pape: Escalator 8D2E out of service from Line 2 Kennedy platform to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
+  },
+  {
+   "id": "81746",
+   "station": "Laird",
+   "kind": "escalator",
+   "header": "Laird: Escalator 2 out of service between platform and concourse due to a technical problem."
   }
  ]
 }
