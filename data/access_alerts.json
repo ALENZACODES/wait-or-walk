@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796397127,
- "checkedAt": 1796397127,
- "feedTimestamp": 1796397127,
+ "fetchedAt": 1796398667,
+ "checkedAt": 1796398667,
+ "feedTimestamp": 1796398667,
  "alerts": [
   {
    "id": "71415",
@@ -96,10 +96,22 @@
    "header": "York University: Escalator 12S1E out of service from Line 1 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
   },
   {
+   "id": "81729",
+   "station": "York University",
+   "kind": "escalator",
+   "header": "York University: Escalator 12S4E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
+  },
+  {
    "id": "81730",
    "station": "Downsview Park",
    "kind": "escalator",
    "header": "Downsview Park: Escalator 10S5E out of service from GO entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
+  },
+  {
+   "id": "81731",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S6E out of service from concourse to GO entrance while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
   },
   {
    "id": "81732",
