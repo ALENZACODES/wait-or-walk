@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796380368,
- "checkedAt": 1796380368,
- "feedTimestamp": 1796380369,
+ "fetchedAt": 1796381893,
+ "checkedAt": 1796381893,
+ "feedTimestamp": 1796381893,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,30 @@
    "station": "St Patrick",
    "kind": "escalator",
    "header": "St Patrick: Escalator 4Y2E out of service from Line 1 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81715",
+   "station": "York Mills",
+   "kind": "escalator",
+   "header": "York Mills: Escalator 20Y6E out of service from bus platform to concourse due to a technical problem."
+  },
+  {
+   "id": "81716",
+   "station": "Eglinton",
+   "kind": "elevator",
+   "header": "Eglinton: Elevator 18Y1L out of service between Yonge St west side entrance and Line 1 centre platform while we perform maintenance."
+  },
+  {
+   "id": "81717",
+   "station": "Bessarion",
+   "kind": "escalator",
+   "header": "Bessarion: Escalator 57P4E out of service from Line 4 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81718",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 10 out of service between LRT upper concourse and TTC subway concourse (at BMO) due to a technical problem."
   }
  ]
 }
