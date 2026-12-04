@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796398667,
- "checkedAt": 1796398667,
- "feedTimestamp": 1796398667,
+ "fetchedAt": 1796400187,
+ "checkedAt": 1796400187,
+ "feedTimestamp": 1796400188,
  "alerts": [
   {
    "id": "71415",
@@ -90,22 +90,10 @@
    "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse due to a technical problem."
   },
   {
-   "id": "81728",
-   "station": "York University",
-   "kind": "escalator",
-   "header": "York University: Escalator 12S1E out of service from Line 1 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
-  },
-  {
    "id": "81729",
    "station": "York University",
    "kind": "escalator",
    "header": "York University: Escalator 12S4E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
-  },
-  {
-   "id": "81730",
-   "station": "Downsview Park",
-   "kind": "escalator",
-   "header": "Downsview Park: Escalator 10S5E out of service from GO entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
   },
   {
    "id": "81731",
@@ -118,6 +106,12 @@
    "station": "Sheppard West",
    "kind": "escalator",
    "header": "Sheppard West: Escalator 9S2E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
+  },
+  {
+   "id": "81741",
+   "station": "Pape",
+   "kind": "escalator",
+   "header": "Pape: Escalator 8D2E out of service from Line 2 Kennedy platform to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
   }
  ]
 }
