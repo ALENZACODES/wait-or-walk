@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796391032,
- "checkedAt": 1796394076,
- "feedTimestamp": 1796391033,
+ "fetchedAt": 1796395602,
+ "checkedAt": 1796395602,
+ "feedTimestamp": 1796395603,
  "alerts": [
   {
    "id": "71415",
@@ -66,18 +66,6 @@
    "header": "Union: Escalator 7Y2E out of service from concourse to Line 1 Vaughan platform while we perform maintenance."
   },
   {
-   "id": "81701",
-   "station": "Highway 407",
-   "kind": "escalator",
-   "header": "Highway 407: Escalator 14S6E out of service from concourse to bus platform while we perform maintenance."
-  },
-  {
-   "id": "81704",
-   "station": "St Patrick",
-   "kind": "escalator",
-   "header": "St Patrick: Escalator 4Y2E out of service from Line 1 platform to concourse while we perform maintenance."
-  },
-  {
    "id": "81715",
    "station": "York Mills",
    "kind": "escalator",
@@ -112,6 +100,24 @@
    "station": "Kipling",
    "kind": "elevator",
    "header": "Kipling: Elevator 16B3L out of service between concourse and west passenger pick-up and drop-off entrance while we perform maintenance."
+  },
+  {
+   "id": "81728",
+   "station": "York University",
+   "kind": "escalator",
+   "header": "York University: Escalator 12S1E out of service from Line 1 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
+  },
+  {
+   "id": "81730",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S5E out of service from GO entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
+  },
+  {
+   "id": "81732",
+   "station": "Sheppard West",
+   "kind": "escalator",
+   "header": "Sheppard West: Escalator 9S2E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
   }
  ]
 }
