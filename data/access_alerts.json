@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796351406,
- "checkedAt": 1796352928,
- "feedTimestamp": 1796351407,
+ "fetchedAt": 1796354450,
+ "checkedAt": 1796354450,
+ "feedTimestamp": 1796354451,
  "alerts": [
   {
    "id": "71415",
@@ -78,18 +78,6 @@
    "header": "Dufferin: Elevator 6B3L out of service between concourse and Line 2 westbound platform while we perform maintenance."
   },
   {
-   "id": "81674",
-   "station": "St Clair West",
-   "kind": "escalator",
-   "header": "St Clair West: Escalator 3S4E out of service from St Clair Ave W north side entrance to bus and Streetcar platform while we perform maintenance."
-  },
-  {
-   "id": "81676",
-   "station": "Sheppard West",
-   "kind": "escalator",
-   "header": "Sheppard West: Escalator 9S6E out of service from Sheppard Ave E south side entrance to concourse due to a technical problem."
-  },
-  {
    "id": "81681",
    "station": "Pioneer Village",
    "kind": "escalator",
@@ -130,6 +118,12 @@
    "station": "Spadina",
    "kind": "escalator",
    "header": "Spadina: Escalator 2B2E out of service from Line 2 Kennedy platform to south concourse while we perform maintenance."
+  },
+  {
+   "id": "81700",
+   "station": "Union",
+   "kind": "escalator",
+   "header": "Union: Escalator 7Y2E out of service from concourse to Line 1 Vaughan platform while we perform maintenance."
   }
  ]
 }
