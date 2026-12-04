@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796383414,
- "checkedAt": 1796384935,
- "feedTimestamp": 1796383415,
+ "fetchedAt": 1796386459,
+ "checkedAt": 1796386459,
+ "feedTimestamp": 1796386460,
  "alerts": [
   {
    "id": "71415",
@@ -130,6 +130,12 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse due to a technical problem."
+  },
+  {
+   "id": "81721",
+   "station": "Kipling",
+   "kind": "elevator",
+   "header": "Kipling: Elevator 16B3L out of service between concourse and west passenger pick-up and drop-off entrance while we perform maintenance."
   }
  ]
 }
