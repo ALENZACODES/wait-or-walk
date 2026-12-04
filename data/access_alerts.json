@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796349884,
- "checkedAt": 1796349884,
- "feedTimestamp": 1796349885,
+ "fetchedAt": 1796351406,
+ "checkedAt": 1796351406,
+ "feedTimestamp": 1796351407,
  "alerts": [
   {
    "id": "71415",
@@ -124,6 +124,12 @@
    "station": "Main Street",
    "kind": "escalator",
    "header": "Main Street: Escalator 13D3E out of service from Line 2 Kennedy platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81698",
+   "station": "Spadina",
+   "kind": "escalator",
+   "header": "Spadina: Escalator 2B2E out of service from Line 2 Kennedy platform to south concourse while we perform maintenance."
   }
  ]
 }
