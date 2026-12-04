@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796415423,
- "checkedAt": 1796415423,
- "feedTimestamp": 1796415423,
+ "fetchedAt": 1796416941,
+ "checkedAt": 1796416941,
+ "feedTimestamp": 1796416942,
  "alerts": [
   {
    "id": "71415",
@@ -60,18 +60,6 @@
    "header": "Eglinton: Escalator 10 out of service between LRT upper concourse and TTC subway concourse (at BMO) due to a technical problem."
   },
   {
-   "id": "81729",
-   "station": "York University",
-   "kind": "escalator",
-   "header": "York University: Escalator 12S4E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
-  },
-  {
-   "id": "81731",
-   "station": "Downsview Park",
-   "kind": "escalator",
-   "header": "Downsview Park: Escalator 10S6E out of service from concourse to GO entrance while we perform maintenance. Escalator is expected to be back in service December 4, 2026."
-  },
-  {
    "id": "81741",
    "station": "Pape",
    "kind": "escalator",
@@ -82,6 +70,12 @@
    "station": "Laird",
    "kind": "escalator",
    "header": "Laird: Escalator 2 out of service between platform and concourse due to a technical problem."
+  },
+  {
+   "id": "81750",
+   "station": "Main Street",
+   "kind": "escalator",
+   "header": "Main Street: Escalator 13D1E out of service from concourse to Main St entrance while we perform maintenance. Escalator is expected to be back in service December 6, 2026."
   }
  ]
 }
