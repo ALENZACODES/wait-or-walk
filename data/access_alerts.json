@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796386459,
- "checkedAt": 1796386459,
- "feedTimestamp": 1796386460,
+ "fetchedAt": 1796387982,
+ "checkedAt": 1796387982,
+ "feedTimestamp": 1796387982,
  "alerts": [
   {
    "id": "71415",
@@ -22,18 +22,6 @@
    "station": "Spadina",
    "kind": "escalator",
    "header": "Spadina: Escalator 2B3E out of service from Line 2 Kipling platform to south concourse while we perform maintenance. Escalator is expected to be back in service February 27, 2027."
-  },
-  {
-   "id": "76445",
-   "station": "Coxwell",
-   "kind": "escalator",
-   "header": "Coxwell: Escalator 11D3E out of service from Line 2 Kipling platform to concourse while we perform maintenance. Escalator is expected to be back in service December 31, 2026."
-  },
-  {
-   "id": "77197",
-   "station": "Kennedy",
-   "kind": "escalator",
-   "header": "Kennedy: Escalator 16D2E out of service from Line 2 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 11, 2026."
   },
   {
    "id": "80325",
