@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796368179,
- "checkedAt": 1796368179,
- "feedTimestamp": 1796368180,
+ "fetchedAt": 1796369706,
+ "checkedAt": 1796369706,
+ "feedTimestamp": 1796369706,
  "alerts": [
   {
    "id": "71415",
@@ -124,6 +124,12 @@
    "station": "Woodbine",
    "kind": "escalator",
    "header": "Woodbine: Escalator 12D3E out of service from Line 2 Kipling platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81712",
+   "station": "Wilson",
+   "kind": "escalator",
+   "header": "Wilson: Escalator 8S6E out of service from Wilson Ave north side entrance and concourse to underpass (to bus platform) while we perform maintenance."
   }
  ]
 }
