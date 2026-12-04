@@ -858,6 +858,16 @@
    "cause": "MAINTENANCE",
    "effect": "NO_SERVICE",
    "goneBy": 1796374279
+  },
+  "81769": {
+   "firstSeen": 1796424571,
+   "lastSeen": 1796424571,
+   "header": "Line 2 Bloor-Danforth: Delays eastbound at Runnymede station due to an emergency alarm on board a train Thank you for your patience.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "SIGNIFICANT_DELAYS"
   }
  }
 }

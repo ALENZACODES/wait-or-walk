@@ -1,8 +1,21 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796374279,
- "checkedAt": 1796423047,
- "feedTimestamp": 1796374280,
- "alerts": []
+ "fetchedAt": 1796424571,
+ "checkedAt": 1796424571,
+ "feedTimestamp": 1796424571,
+ "alerts": [
+  {
+   "id": "81769",
+   "lines": [
+    "BD"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "SIGNIFICANT_DELAYS",
+   "header": "Line 2 Bloor-Danforth: Delays eastbound at Runnymede station due to an emergency alarm on board a train Thank you for your patience.",
+   "description": "",
+   "start": 1796424487,
+   "end": 0
+  }
+ ]
 }
