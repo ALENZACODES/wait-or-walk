@@ -878,7 +878,18 @@
     "YU"
    ],
    "cause": "MAINTENANCE",
-   "effect": "REDUCED_SERVICE"
+   "effect": "REDUCED_SERVICE",
+   "goneBy": 1796447396
+  },
+  "81774": {
+   "firstSeen": 1796447396,
+   "lastSeen": 1796447396,
+   "header": "Line 1 Yonge-University: There is no subway service between College and Osgoode stations due to planned track work. Shuttle buses are running.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "NO_SERVICE"
   }
  }
 }
