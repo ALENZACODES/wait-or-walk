@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796506738,
- "checkedAt": 1796509782,
- "feedTimestamp": 1796506739,
+ "fetchedAt": 1796511315,
+ "checkedAt": 1796511315,
+ "feedTimestamp": 1796511316,
  "alerts": [
   {
    "id": "71415",
@@ -112,6 +112,12 @@
    "station": "Cedarvale",
    "kind": "escalator",
    "header": "Cedarvale: Escalator 4S4E out of service from Eglinton Ave W entrance to Line 1 Vaughan platform due to a technical problem."
+  },
+  {
+   "id": "81834",
+   "station": "North York Centre",
+   "kind": "escalator",
+   "header": "North York Centre: Escalator 23Y2E out of service from concourse to Line 1 Vaughan via Union platform while we perform maintenance."
   }
  ]
 }
