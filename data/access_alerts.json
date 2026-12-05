@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796448920,
- "checkedAt": 1796448920,
- "feedTimestamp": 1796448921,
+ "fetchedAt": 1796450443,
+ "checkedAt": 1796450443,
+ "feedTimestamp": 1796450443,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,12 @@
    "station": "Finch West",
    "kind": "escalator",
    "header": "Finch West: Escalator 11S4E out of service from Line 1 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81794",
+   "station": "College",
+   "kind": "elevator",
+   "header": "College: Elevator 11Y1L out of service between concourse and Line 1 Finch (Northbound) platform while we perform maintenance."
   }
  ]
 }
