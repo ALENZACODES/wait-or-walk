@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796485424,
- "checkedAt": 1796485424,
- "feedTimestamp": 1796485425,
+ "fetchedAt": 1796486944,
+ "checkedAt": 1796486944,
+ "feedTimestamp": 1796486944,
  "alerts": [
   {
    "id": "71415",
@@ -178,6 +178,18 @@
    "station": "Eglinton",
    "kind": "escalator",
    "header": "Eglinton: Escalator 6 out of service between LRT lower concourse and LRT upper concourse due to a technical problem."
+  },
+  {
+   "id": "81825",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 11 out of service between LRT upper concourse and TTC subway concourse (at BMO) due to a technical problem."
+  },
+  {
+   "id": "81826",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 18 out of service between main entrance, grade and subway concourse connection level due to a technical problem."
   }
  ]
 }
