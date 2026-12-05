@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796486944,
- "checkedAt": 1796486944,
- "feedTimestamp": 1796486944,
+ "fetchedAt": 1796488465,
+ "checkedAt": 1796488465,
+ "feedTimestamp": 1796488465,
  "alerts": [
   {
    "id": "71415",
@@ -90,18 +90,6 @@
    "header": "Finch West: Escalator 11S4E out of service from Line 1 platform to concourse while we perform maintenance."
   },
   {
-   "id": "81795",
-   "station": "Forest Hill",
-   "kind": "escalator",
-   "header": "Forest Hill: Escalator 2 out of service between platform and upper concourse while we perform maintenance."
-  },
-  {
-   "id": "81805",
-   "station": "Laird",
-   "kind": "escalator",
-   "header": "Laird: Escalator 4 out of service between concourse and service level (landing) while we perform maintenance."
-  },
-  {
    "id": "81807",
    "station": "Don Mills",
    "kind": "escalator",
@@ -120,76 +108,16 @@
    "header": "Laird: Elevator ELV01-A out of service between concourse and Line 5 centre platform while we perform maintenance."
   },
   {
-   "id": "81815",
-   "station": "Chaplin",
-   "kind": "elevator",
-   "header": "Chaplin: Elevator ELV01-A out of service between concourse and Line 5 centre platform due to a technical problem."
-  },
-  {
-   "id": "81816",
-   "station": "Chaplin",
-   "kind": "elevator",
-   "header": "Chaplin: Elevator ELV02-B out of service between Eglinton Avenue north side entrance and concourse due to a technical problem."
-  },
-  {
-   "id": "81817",
-   "station": "Eglinton",
-   "kind": "elevator",
-   "header": "Eglinton: Elevator ELV01-A out of service between Line 5 platform and Line 5 upper concourse west side due to a technical problem."
-  },
-  {
-   "id": "81818",
-   "station": "Eglinton",
-   "kind": "elevator",
-   "header": "Eglinton: Elevator ELV02-B out of service between Line 5 platform, Line 5 concourse, and Line 1 platform due to a technical problem."
-  },
-  {
-   "id": "81819",
-   "station": "Eglinton",
-   "kind": "elevator",
-   "header": "Eglinton: Elevator ELV04-D out of service between Line 5 upper concourse west side and Yonge-Eglinton Centre due to a technical problem."
-  },
-  {
-   "id": "81820",
-   "station": "Eglinton",
-   "kind": "elevator",
-   "header": "Eglinton: Elevator ELV05-E out of service between Line 5 upper concourse west side, Line 1 concourse, and grade (main entrance) due to a technical problem."
-  },
-  {
-   "id": "81821",
-   "station": "Eglinton",
+   "id": "81827",
+   "station": "Avenue",
    "kind": "escalator",
-   "header": "Eglinton: Escalator 1 out of service between LRT platform and LRT lower concourse due to a technical problem."
+   "header": "Avenue: Escalator 1 out of service between platform and lower concourse due to a technical problem."
   },
   {
-   "id": "81822",
-   "station": "Eglinton",
+   "id": "81828",
+   "station": "Osgoode",
    "kind": "escalator",
-   "header": "Eglinton: Escalator 2 out of service between LRT platform and LRT lower concourse due to a technical problem."
-  },
-  {
-   "id": "81823",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 5 out of service between LRT lower concourse and LRT upper concourse due to a technical problem."
-  },
-  {
-   "id": "81824",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 6 out of service between LRT lower concourse and LRT upper concourse due to a technical problem."
-  },
-  {
-   "id": "81825",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 11 out of service between LRT upper concourse and TTC subway concourse (at BMO) due to a technical problem."
-  },
-  {
-   "id": "81826",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 18 out of service between main entrance, grade and subway concourse connection level due to a technical problem."
+   "header": "Osgoode: Escalator 5Y1E out of service from Line 1 platform to concourse due to a technical problem."
   }
  ]
 }
