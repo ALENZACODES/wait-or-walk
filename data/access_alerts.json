@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796587473,
- "checkedAt": 1796593567,
- "feedTimestamp": 1796587473,
+ "fetchedAt": 1796595091,
+ "checkedAt": 1796595091,
+ "feedTimestamp": 1796595092,
  "alerts": [
   {
    "id": "71415",
@@ -88,6 +88,12 @@
    "station": "Dundas West",
    "kind": "elevator",
    "header": "Dundas West: Elevator 8B1L out of service between Dundas St W entrance and bus platform, concourse and Line 2 eastbound platform while we perform maintenance."
+  },
+  {
+   "id": "81880",
+   "station": "Bloor-Yonge",
+   "kind": "elevator",
+   "header": "Bloor-Yonge: Elevator 3D1L out of service between Line 1 northbound platform and Line 2 centre platform while we perform maintenance."
   }
  ]
 }
