@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796480863,
- "checkedAt": 1796521977,
- "feedTimestamp": 1796480863,
+ "fetchedAt": 1796523497,
+ "checkedAt": 1796523497,
+ "feedTimestamp": 1796523497,
  "alerts": [
   {
    "id": "81774",
@@ -16,6 +16,18 @@
    "description": "",
    "start": 1796446740,
    "end": 1796632200
+  },
+  {
+   "id": "81847",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "SIGNIFICANT_DELAYS",
+   "header": "Line 1 Yonge-University: Delays between St George and Osgoode stations due to a medical emergency at St Patrick station. Thank you for your patience.",
+   "description": "",
+   "start": 1796522990,
+   "end": 0
   }
  ]
 }

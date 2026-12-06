@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796521904,
- "checkedAt": 1796521977,
- "feedTimestamp": 1796521904,
+ "fetchedAt": 1796523497,
+ "checkedAt": 1796523497,
+ "feedTimestamp": 1796523497,
  "alerts": [
   {
    "id": "71415",
@@ -130,6 +130,18 @@
    "station": "Keelesdale",
    "kind": "escalator",
    "header": "Keelesdale: Escalator 2 out of service between platform and concourse due to a technical problem."
+  },
+  {
+   "id": "81846",
+   "station": "Kennedy",
+   "kind": "elevator",
+   "header": "Kennedy: Elevator 16D2L out of service between concourse and Line 2 centre platform due to a technical problem."
+  },
+  {
+   "id": "81848",
+   "station": "Avenue",
+   "kind": "escalator",
+   "header": "Avenue: Escalator 9 out of service between mezzanine level and grade (main entrance) due to a technical problem."
   }
  ]
 }

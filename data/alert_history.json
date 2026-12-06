@@ -883,7 +883,7 @@
   },
   "81774": {
    "firstSeen": 1796447396,
-   "lastSeen": 1796480863,
+   "lastSeen": 1796523497,
    "header": "Line 1 Yonge-University: There is no subway service between College and Osgoode stations due to planned track work. Shuttle buses are running.",
    "lines": [
     "YU"
@@ -901,6 +901,16 @@
    "cause": "MEDICAL_EMERGENCY",
    "effect": "SIGNIFICANT_DELAYS",
    "goneBy": 1796480863
+  },
+  "81847": {
+   "firstSeen": 1796523497,
+   "lastSeen": 1796523497,
+   "header": "Line 1 Yonge-University: Delays between St George and Osgoode stations due to a medical emergency at St Patrick station. Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "SIGNIFICANT_DELAYS"
   }
  }
 }
