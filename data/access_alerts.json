@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796544839,
- "checkedAt": 1796560063,
- "feedTimestamp": 1796544839,
+ "fetchedAt": 1796561585,
+ "checkedAt": 1796561585,
+ "feedTimestamp": 1796561585,
  "alerts": [
   {
    "id": "71415",
@@ -70,12 +70,6 @@
    "station": "St Andrew",
    "kind": "elevator",
    "header": "St Andrew: Elevator 6Y2L out of service between concourse and Line 1 centre platform while we perform maintenance."
-  },
-  {
-   "id": "81848",
-   "station": "Avenue",
-   "kind": "escalator",
-   "header": "Avenue: Escalator 9 out of service between mezzanine level and grade (main entrance) due to a technical problem."
   },
   {
    "id": "81853",
