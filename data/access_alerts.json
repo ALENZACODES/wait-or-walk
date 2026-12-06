@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796540265,
- "checkedAt": 1796543308,
- "feedTimestamp": 1796540266,
+ "fetchedAt": 1796544839,
+ "checkedAt": 1796544839,
+ "feedTimestamp": 1796544839,
  "alerts": [
   {
    "id": "71415",
@@ -54,22 +54,10 @@
    "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse while we perform maintenance."
   },
   {
-   "id": "81718",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 10 out of service between LRT upper concourse and TTC subway concourse (at BMO) due to a technical problem."
-  },
-  {
    "id": "81741",
    "station": "Pape",
    "kind": "escalator",
    "header": "Pape: Escalator 8D2E out of service from Line 2 Kennedy platform to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
-  },
-  {
-   "id": "81746",
-   "station": "Laird",
-   "kind": "escalator",
-   "header": "Laird: Escalator 2 out of service between platform and concourse due to a technical problem."
   },
   {
    "id": "81750",
@@ -78,22 +66,10 @@
    "header": "Main Street: Escalator 13D1E out of service from concourse to Main St entrance while we perform maintenance. Escalator is expected to be back in service December 6, 2026."
   },
   {
-   "id": "81814",
-   "station": "Laird",
-   "kind": "elevator",
-   "header": "Laird: Elevator ELV01-A out of service between concourse and Line 5 centre platform while we perform maintenance."
-  },
-  {
    "id": "81836",
    "station": "St Andrew",
    "kind": "elevator",
    "header": "St Andrew: Elevator 6Y2L out of service between concourse and Line 1 centre platform while we perform maintenance."
-  },
-  {
-   "id": "81845",
-   "station": "Keelesdale",
-   "kind": "escalator",
-   "header": "Keelesdale: Escalator 2 out of service between platform and concourse due to a technical problem."
   },
   {
    "id": "81848",
