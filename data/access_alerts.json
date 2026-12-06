@@ -2,7 +2,7 @@
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
  "fetchedAt": 1796544839,
- "checkedAt": 1796558537,
+ "checkedAt": 1796560063,
  "feedTimestamp": 1796544839,
  "alerts": [
   {
