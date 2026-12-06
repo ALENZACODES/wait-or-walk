@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796514358,
- "checkedAt": 1796520458,
- "feedTimestamp": 1796514358,
+ "fetchedAt": 1796521904,
+ "checkedAt": 1796521904,
+ "feedTimestamp": 1796521904,
  "alerts": [
   {
    "id": "71415",
@@ -124,6 +124,12 @@
    "station": "Finch",
    "kind": "escalator",
    "header": "Finch: Escalator 22Y5E out of service from Fares concourse to bus concourse due to a technical problem."
+  },
+  {
+   "id": "81845",
+   "station": "Keelesdale",
+   "kind": "escalator",
+   "header": "Keelesdale: Escalator 2 out of service between platform and concourse due to a technical problem."
   }
  ]
 }
