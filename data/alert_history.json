@@ -883,7 +883,7 @@
   },
   "81774": {
    "firstSeen": 1796447396,
-   "lastSeen": 1796525017,
+   "lastSeen": 1796570720,
    "header": "Line 1 Yonge-University: There is no subway service between College and Osgoode stations due to planned track work. Shuttle buses are running.",
    "lines": [
     "YU"
@@ -912,6 +912,26 @@
    "cause": "MEDICAL_EMERGENCY",
    "effect": "SIGNIFICANT_DELAYS",
    "goneBy": 1796525017
+  },
+  "81864": {
+   "firstSeen": 1796570720,
+   "lastSeen": 1796570720,
+   "header": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, December 7 to Thursday, December 10, due to planned track work. Shuttle buses will operate.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE"
+  },
+  "81870": {
+   "firstSeen": 1796570720,
+   "lastSeen": 1796570720,
+   "header": "Line 1 Yonge-University: There will be no subway service between College and Osgoode stations, starting 11:59 p.m., on Friday, December 11, due to planned track work. Shuttle buses will operate.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE"
   }
  }
 }
