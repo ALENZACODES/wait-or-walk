@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796605539,
- "checkedAt": 1796607264,
- "feedTimestamp": 1796605540,
+ "fetchedAt": 1796608784,
+ "checkedAt": 1796608784,
+ "feedTimestamp": 1796608785,
  "alerts": [
   {
    "id": "71415",
@@ -88,6 +88,12 @@
    "station": "Don Mills",
    "kind": "escalator",
    "header": "Don Mills: Escalator 61P4E out of service from Line 4 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "81896",
+   "station": "Pape",
+   "kind": "elevator",
+   "header": "Pape: Elevator 8D1L out of service between Pape Ave entrance, concourse and Line 2 westbound platform while we perform maintenance."
   }
  ]
 }
