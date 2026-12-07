@@ -916,7 +916,7 @@
   },
   "81864": {
    "firstSeen": 1796570720,
-   "lastSeen": 1796652997,
+   "lastSeen": 1796686995,
    "header": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, December 7 to Thursday, December 10, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -926,7 +926,7 @@
   },
   "81870": {
    "firstSeen": 1796570720,
-   "lastSeen": 1796652997,
+   "lastSeen": 1796686995,
    "header": "Line 1 Yonge-University: There will be no subway service between College and Osgoode stations, starting 11:59 p.m., on Friday, December 11, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -966,6 +966,16 @@
    "cause": "MEDICAL_EMERGENCY",
    "effect": "SIGNIFICANT_DELAYS",
    "goneBy": 1796652997
+  },
+  "81962": {
+   "firstSeen": 1796686995,
+   "lastSeen": 1796686995,
+   "header": "Line 2 Bloor-Danforth: No service between Woodbine and Warden stations due to a security incident at Victoria Park station. Thank you for your patience.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE"
   }
  }
 }
