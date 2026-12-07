@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796624020,
- "checkedAt": 1796639271,
- "feedTimestamp": 1796624021,
+ "fetchedAt": 1796640792,
+ "checkedAt": 1796640792,
+ "feedTimestamp": 1796640792,
  "alerts": [
   {
    "id": "71415",
@@ -100,6 +100,18 @@
    "station": "Fairbank",
    "kind": "elevator",
    "header": "Fairbank: Elevator ELV01-A out of service between concourse and Line 5 centre platform due to a technical problem."
+  },
+  {
+   "id": "81912",
+   "station": "Don Mills",
+   "kind": "escalator",
+   "header": "Don Mills: Escalator 61P1E out of service from concourse to Sheppard Ave E north side entrance due to a technical problem."
+  },
+  {
+   "id": "81913",
+   "station": "Don Mills",
+   "kind": "escalator",
+   "header": "Don Mills: Escalator 61P5E out of service from concourse to Line 4 platform due to a technical problem."
   }
  ]
 }
