@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796613353,
- "checkedAt": 1796614877,
- "feedTimestamp": 1796613354,
+ "fetchedAt": 1796616399,
+ "checkedAt": 1796616399,
+ "feedTimestamp": 1796616399,
  "alerts": [
   {
    "id": "71415",
@@ -60,22 +60,10 @@
    "header": "Pape: Escalator 8D2E out of service from Line 2 Kennedy platform to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
   },
   {
-   "id": "81750",
-   "station": "Main Street",
-   "kind": "escalator",
-   "header": "Main Street: Escalator 13D1E out of service from concourse to Main St entrance while we perform maintenance. Escalator is expected to be back in service December 6, 2026."
-  },
-  {
    "id": "81836",
    "station": "St Andrew",
    "kind": "elevator",
    "header": "St Andrew: Elevator 6Y2L out of service between concourse and Line 1 centre platform while we perform maintenance."
-  },
-  {
-   "id": "81873",
-   "station": "Cedarvale",
-   "kind": "escalator",
-   "header": "Cedarvale: Escalator 4S4E out of service from Eglinton Ave W entrance to Line 1 Vaughan platform due to a technical problem."
   },
   {
    "id": "81877",
