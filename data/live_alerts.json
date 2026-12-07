@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796613353,
- "checkedAt": 1796613353,
- "feedTimestamp": 1796613354,
+ "fetchedAt": 1796614877,
+ "checkedAt": 1796614877,
+ "feedTimestamp": 1796614877,
  "alerts": [
   {
    "id": "81774",
@@ -40,18 +40,6 @@
    "description": "",
    "start": 1796570661,
    "end": 1797051540
-  },
-  {
-   "id": "81903",
-   "lines": [
-    "YU"
-   ],
-   "cause": "MEDICAL_EMERGENCY",
-   "effect": "NO_SERVICE",
-   "header": "Line 1 Yonge-University: No service between Bloor-Yonge and Osgoode stations due to a medical emergency at Bloor-Yonge station. Thank you for your patience.",
-   "description": "",
-   "start": 1796612903,
-   "end": 0
   }
  ]
 }
