@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796726502,
- "checkedAt": 1796728445,
- "feedTimestamp": 1796726503,
+ "fetchedAt": 1796729966,
+ "checkedAt": 1796729966,
+ "feedTimestamp": 1796729967,
  "alerts": [
   {
    "id": "71415",
@@ -106,6 +106,12 @@
    "station": "Sheppard West",
    "kind": "escalator",
    "header": "Sheppard West: Escalator 9S4E out of service from concourse to bus platform due to a technical problem."
+  },
+  {
+   "id": "81991",
+   "station": "Finch West",
+   "kind": "escalator",
+   "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform due to a technical problem."
   }
  ]
 }
