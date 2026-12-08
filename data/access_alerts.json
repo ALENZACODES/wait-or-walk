@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796754384,
- "checkedAt": 1796755920,
- "feedTimestamp": 1796754385,
+ "fetchedAt": 1796757457,
+ "checkedAt": 1796757457,
+ "feedTimestamp": 1796757458,
  "alerts": [
   {
    "id": "71415",
@@ -40,12 +40,6 @@
    "station": "Kennedy",
    "kind": "escalator",
    "header": "Kennedy: Escalator 16D3E out of service from bus platform to Line 2 platform while we perform maintenance. Escalator is expected to be back in service March 26, 2027."
-  },
-  {
-   "id": "81668",
-   "station": "Dufferin",
-   "kind": "elevator",
-   "header": "Dufferin: Elevator 6B3L out of service between concourse and Line 2 westbound platform while we perform maintenance."
   },
   {
    "id": "81741",
