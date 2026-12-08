@@ -2,7 +2,7 @@
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
  "fetchedAt": 1796719289,
- "checkedAt": 1796751299,
+ "checkedAt": 1796752849,
  "feedTimestamp": 1796719289,
  "alerts": [
   {
