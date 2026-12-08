@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796751299,
- "checkedAt": 1796752849,
- "feedTimestamp": 1796751299,
+ "fetchedAt": 1796754384,
+ "checkedAt": 1796754384,
+ "feedTimestamp": 1796754385,
  "alerts": [
   {
    "id": "71415",
@@ -154,12 +154,6 @@
    "station": "Oakwood",
    "kind": "escalator",
    "header": "Oakwood: Escalator 4 out of service between concourse and mid-level while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
-  },
-  {
-   "id": "82032",
-   "station": "Castle Frank",
-   "kind": "elevator",
-   "header": "Castle Frank: Elevator 5D1L out of service between Castle Frank Rd entrance and Line 2 Kipling (westbound) platform due to a technical problem."
   }
  ]
 }
