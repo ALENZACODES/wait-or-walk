@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796708623,
- "checkedAt": 1796725381,
- "feedTimestamp": 1796708624,
+ "fetchedAt": 1796726502,
+ "checkedAt": 1796726502,
+ "feedTimestamp": 1796726503,
  "alerts": [
   {
    "id": "71415",
@@ -64,12 +64,6 @@
    "station": "Mount Dennis",
    "kind": "elevator",
    "header": "Mount Dennis: Elevator ELV03-C out of service between Line 5 concourse and grade (PPUDO entrance) while we perform maintenance. Elevator is expected to be back in service December 8, 2026."
-  },
-  {
-   "id": "81931",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 14 out of service between LRT upper concourse and TTC subway platform while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
   },
   {
    "id": "81939",
