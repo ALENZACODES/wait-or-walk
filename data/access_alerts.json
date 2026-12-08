@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796760514,
- "checkedAt": 1796760514,
- "feedTimestamp": 1796760514,
+ "fetchedAt": 1796762048,
+ "checkedAt": 1796762048,
+ "feedTimestamp": 1796762048,
  "alerts": [
   {
    "id": "71415",
@@ -42,12 +42,6 @@
    "header": "Kennedy: Escalator 16D3E out of service from bus platform to Line 2 platform while we perform maintenance. Escalator is expected to be back in service March 26, 2027."
   },
   {
-   "id": "81877",
-   "station": "York University",
-   "kind": "escalator",
-   "header": "York University: Escalator 12S3E out of service from Line 1 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
-  },
-  {
    "id": "81929",
    "station": "Mount Dennis",
    "kind": "elevator",
@@ -72,22 +66,10 @@
    "header": "York Mills: Escalator 20Y8E out of service from concourse to Yonge St east side entrance while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
   },
   {
-   "id": "81999",
-   "station": "Greenwood",
+   "id": "82038",
+   "station": "Pape",
    "kind": "escalator",
-   "header": "Greenwood: Escalator 10D3E out of service from Line 2 Kipling platform to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
-  },
-  {
-   "id": "82011",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S2E out of service from Steeles Ave W north side entrance to north concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
-  },
-  {
-   "id": "82015",
-   "station": "Glencairn",
-   "kind": "escalator",
-   "header": "Glencairn: Escalator 5S4E out of service from Glencairn Ave north side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
+   "header": "Pape: Escalator 8D2E out of service from Line 2 Kennedy platform to concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
   }
  ]
 }
