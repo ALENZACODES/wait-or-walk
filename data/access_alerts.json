@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796768136,
- "checkedAt": 1796771185,
- "feedTimestamp": 1796768136,
+ "fetchedAt": 1796772709,
+ "checkedAt": 1796772709,
+ "feedTimestamp": 1796772710,
  "alerts": [
   {
    "id": "71415",
@@ -106,6 +106,12 @@
    "station": "Kennedy",
    "kind": "elevator",
    "header": "Kennedy: Elevator 16D1L out of service between Transway Cresent entrance and bus platform B and concourse while we perform maintenance."
+  },
+  {
+   "id": "82054",
+   "station": "Forest Hill",
+   "kind": "escalator",
+   "header": "Forest Hill: Escalator 1 out of service between platform and upper concourse while we perform maintenance."
   }
  ]
 }
