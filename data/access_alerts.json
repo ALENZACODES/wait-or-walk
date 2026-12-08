@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796740630,
- "checkedAt": 1796742152,
- "feedTimestamp": 1796740631,
+ "fetchedAt": 1796743682,
+ "checkedAt": 1796743682,
+ "feedTimestamp": 1796743682,
  "alerts": [
   {
    "id": "71415",
@@ -148,6 +148,12 @@
    "station": "Runnymede",
    "kind": "escalator",
    "header": "Runnymede: Escalator 11B3E out of service from Line 2 Kipling platform to concourse while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
+  },
+  {
+   "id": "82008",
+   "station": "Osgoode",
+   "kind": "escalator",
+   "header": "Osgoode: Escalator 5Y1E out of service from Line 1 platform to concourse due to a technical problem."
   }
  ]
 }
