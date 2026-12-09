@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796839920,
- "checkedAt": 1796843339,
- "feedTimestamp": 1796839921,
+ "fetchedAt": 1796844512,
+ "checkedAt": 1796844512,
+ "feedTimestamp": 1796844512,
  "alerts": [
   {
    "id": "71415",
@@ -196,6 +196,12 @@
    "station": "Bloor-Yonge",
    "kind": "escalator",
    "header": "Bloor-Yonge: Escalator 3D2E out of service from Line 1 Vaughan via Union platform to north concourse due to a technical problem."
+  },
+  {
+   "id": "82127",
+   "station": "Bay",
+   "kind": "elevator",
+   "header": "Bay: Elevator out of service between street and concourse while we perform maintenance."
   }
  ]
 }
