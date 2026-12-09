@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796780322,
- "checkedAt": 1796780322,
- "feedTimestamp": 1796780322,
+ "fetchedAt": 1796781843,
+ "checkedAt": 1796781843,
+ "feedTimestamp": 1796781843,
  "alerts": [
   {
    "id": "71415",
@@ -66,16 +66,22 @@
    "header": "York Mills: Escalator 20Y8E out of service from concourse to Yonge St east side entrance while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
   },
   {
+   "id": "82023",
+   "station": "Leaside",
+   "kind": "elevator",
+   "header": "Leaside: Elevator ELV02-B out of service between Eglinton Avenue north side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82026",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 14 out of service between LRT upper concourse and TTC subway platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
    "id": "82038",
    "station": "Pape",
    "kind": "escalator",
    "header": "Pape: Escalator 8D2E out of service from Line 2 Kennedy platform to concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
-  },
-  {
-   "id": "82041",
-   "station": "Union",
-   "kind": "elevator",
-   "header": "Union: Elevator 7Y1L out of service between concourse and Line 1 Vaughan platform while we perform maintenance."
   },
   {
    "id": "82046",
@@ -106,12 +112,6 @@
    "station": "Kennedy",
    "kind": "elevator",
    "header": "Kennedy: Elevator 16D1L out of service between Transway Cresent entrance and bus platform B and concourse while we perform maintenance."
-  },
-  {
-   "id": "82054",
-   "station": "Forest Hill",
-   "kind": "escalator",
-   "header": "Forest Hill: Escalator 1 out of service between platform and upper concourse while we perform maintenance."
   },
   {
    "id": "82055",
