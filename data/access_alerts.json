@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796781843,
- "checkedAt": 1796784891,
- "feedTimestamp": 1796781843,
+ "fetchedAt": 1796786418,
+ "checkedAt": 1796786418,
+ "feedTimestamp": 1796786418,
  "alerts": [
   {
    "id": "71415",
@@ -124,6 +124,12 @@
    "station": "St George",
    "kind": "escalator",
    "header": "St George: Escalator 1B4E out of service from Line 2 platform to Line 1 platform due to a technical problem."
+  },
+  {
+   "id": "82086",
+   "station": "Victoria Park",
+   "kind": "elevator",
+   "header": "Victoria Park: Elevator 14D3L out of service between concourse and Line 2 eastbound platform due to a technical problem."
   }
  ]
 }
