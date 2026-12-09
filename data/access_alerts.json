@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796823003,
- "checkedAt": 1796823003,
- "feedTimestamp": 1796823003,
+ "fetchedAt": 1796824527,
+ "checkedAt": 1796824527,
+ "feedTimestamp": 1796824527,
  "alerts": [
   {
    "id": "71415",
@@ -40,18 +40,6 @@
    "station": "Kennedy",
    "kind": "escalator",
    "header": "Kennedy: Escalator 16D3E out of service from bus platform to Line 2 platform while we perform maintenance. Escalator is expected to be back in service March 26, 2027."
-  },
-  {
-   "id": "81929",
-   "station": "Mount Dennis",
-   "kind": "elevator",
-   "header": "Mount Dennis: Elevator ELV03-C out of service between Line 5 concourse and grade (PPUDO entrance) while we perform maintenance. Elevator is expected to be back in service December 9, 2026."
-  },
-  {
-   "id": "81939",
-   "station": "Cedarvale",
-   "kind": "escalator",
-   "header": "Cedarvale: Escalator 4 out of service between platform and lower concourse due to a technical problem."
   },
   {
    "id": "81973",
@@ -108,12 +96,6 @@
    "header": "Don Mills: Escalator 61P3E out of service from concourse to bus platform due to a technical problem."
   },
   {
-   "id": "82051",
-   "station": "Kennedy",
-   "kind": "elevator",
-   "header": "Kennedy: Elevator 16D1L out of service between Transway Cresent entrance and bus platform B and concourse while we perform maintenance."
-  },
-  {
    "id": "82087",
    "station": "Leslie",
    "kind": "escalator",
@@ -124,12 +106,6 @@
    "station": "Bessarion",
    "kind": "escalator",
    "header": "Bessarion: Escalator 57P4E out of service from Line 4 platform to concourse due to a technical problem."
-  },
-  {
-   "id": "82089",
-   "station": "Laird",
-   "kind": "escalator",
-   "header": "Laird: Escalator 6 out of service between service level (landing) and grade level (main entrance) due to a technical problem."
   },
   {
    "id": "82094",
@@ -156,12 +132,6 @@
    "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
   },
   {
-   "id": "82101",
-   "station": "Fairbank",
-   "kind": "escalator",
-   "header": "Fairbank: Escalator 4 out of service between concourse and below grade level due to a technical problem."
-  },
-  {
    "id": "82102",
    "station": "Bloor-Yonge",
    "kind": "escalator",
@@ -178,6 +148,12 @@
    "station": "Old Mill",
    "kind": "escalator",
    "header": "Old Mill: Escalator 13B1E out of service from Line 2 Kipling platform to Old Mill Trail entrance due to construction. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82108",
+   "station": "Oakwood",
+   "kind": "escalator",
+   "header": "Oakwood: Escalator 5 out of service between mid-level and grade (main entrance) while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
   }
  ]
 }
