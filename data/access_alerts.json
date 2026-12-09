@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796819954,
- "checkedAt": 1796819954,
- "feedTimestamp": 1796819955,
+ "fetchedAt": 1796821479,
+ "checkedAt": 1796821479,
+ "feedTimestamp": 1796821479,
  "alerts": [
   {
    "id": "71415",
@@ -132,18 +132,6 @@
    "header": "Laird: Escalator 6 out of service between service level (landing) and grade level (main entrance) due to a technical problem."
   },
   {
-   "id": "82092",
-   "station": "Queen's Park",
-   "kind": "elevator",
-   "header": "Queen's Park: Elevator 3Y1L out of service between College St northeast entrance and concourse while we perform maintenance."
-  },
-  {
-   "id": "82093",
-   "station": "Queen's Park",
-   "kind": "elevator",
-   "header": "Queen's Park: Elevator 3Y1L out of service between College St northeast entrance and concourse while we perform maintenance."
-  },
-  {
    "id": "82094",
    "station": "Pioneer Village",
    "kind": "escalator",
@@ -153,19 +141,13 @@
    "id": "82096",
    "station": "Finch West",
    "kind": "escalator",
-   "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform due to a technical problem."
+   "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
   },
   {
    "id": "82098",
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem."
-  },
-  {
-   "id": "82099",
-   "station": "Avenue",
-   "kind": "escalator",
-   "header": "Avenue: Escalator 1 out of service between platform and lower concourse due to a technical problem."
   },
   {
    "id": "82100",
@@ -178,6 +160,12 @@
    "station": "Fairbank",
    "kind": "escalator",
    "header": "Fairbank: Escalator 4 out of service between concourse and below grade level due to a technical problem."
+  },
+  {
+   "id": "82102",
+   "station": "Bloor-Yonge",
+   "kind": "escalator",
+   "header": "Bloor-Yonge: Escalator 3D5E out of service from Line 1 Finch platform to Line 2 platform due to an investigation."
   }
  ]
 }
