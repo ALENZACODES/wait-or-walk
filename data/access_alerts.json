@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796813861,
- "checkedAt": 1796813861,
- "feedTimestamp": 1796813861,
+ "fetchedAt": 1796815384,
+ "checkedAt": 1796815384,
+ "feedTimestamp": 1796815384,
  "alerts": [
   {
    "id": "71415",
@@ -142,6 +142,18 @@
    "station": "Finch West",
    "kind": "escalator",
    "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform due to a technical problem."
+  },
+  {
+   "id": "82098",
+   "station": "King",
+   "kind": "escalator",
+   "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem."
+  },
+  {
+   "id": "82099",
+   "station": "Avenue",
+   "kind": "escalator",
+   "header": "Avenue: Escalator 1 out of service between platform and lower concourse due to a technical problem."
   }
  ]
 }
