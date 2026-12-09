@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796827574,
- "checkedAt": 1796829096,
- "feedTimestamp": 1796827575,
+ "fetchedAt": 1796830621,
+ "checkedAt": 1796830621,
+ "feedTimestamp": 1796830621,
  "alerts": [
   {
    "id": "71415",
@@ -54,10 +54,28 @@
    "header": "Pioneer Village: Escalator 13S6E out of service from Line 1 platform to lower south concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
   },
   {
+   "id": "82017",
+   "station": "Pioneer Village",
+   "kind": "escalator",
+   "header": "Pioneer Village: Escalator 13S9E out of service from upper south concourse to bus platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
    "id": "82018",
    "station": "Highway 407",
    "kind": "escalator",
    "header": "Highway 407: Escalator 14S5E out of service from bus platform to concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82019",
+   "station": "Highway 407",
+   "kind": "escalator",
+   "header": "Highway 407: Escalator 14S6E out of service from concourse to bus platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82021",
+   "station": "Finch West",
+   "kind": "escalator",
+   "header": "Finch West: Escalator 11S4E out of service from Line 1 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
   },
   {
    "id": "82022",
@@ -184,6 +202,12 @@
    "station": "Kennedy",
    "kind": "escalator",
    "header": "Kennedy: Escalator 1 out of service between platform and concourse due to a technical problem."
+  },
+  {
+   "id": "82121",
+   "station": "Union",
+   "kind": "elevator",
+   "header": "Union: Elevator 7Y1L out of service between concourse and Line 1 Vaughan platform while we perform maintenance."
   }
  ]
 }
