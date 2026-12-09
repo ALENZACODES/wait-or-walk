@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796786418,
- "checkedAt": 1796787939,
- "feedTimestamp": 1796786418,
+ "fetchedAt": 1796789467,
+ "checkedAt": 1796789467,
+ "feedTimestamp": 1796789468,
  "alerts": [
   {
    "id": "71415",
@@ -60,12 +60,6 @@
    "header": "Cedarvale: Escalator 4S2E out of service from Eglinton Ave W entrance to Line 1 Finch via Union platform due to an investigation."
   },
   {
-   "id": "81996",
-   "station": "York Mills",
-   "kind": "escalator",
-   "header": "York Mills: Escalator 20Y8E out of service from concourse to Yonge St east side entrance while we perform maintenance. Escalator is expected to be back in service December 8, 2026."
-  },
-  {
    "id": "82023",
    "station": "Leaside",
    "kind": "elevator",
@@ -114,22 +108,16 @@
    "header": "Kennedy: Elevator 16D1L out of service between Transway Cresent entrance and bus platform B and concourse while we perform maintenance."
   },
   {
-   "id": "82055",
-   "station": "St George",
-   "kind": "escalator",
-   "header": "St George: Escalator 1B2E out of service from Line 1 platform to St George St entrance due to a technical problem."
-  },
-  {
-   "id": "82058",
-   "station": "St George",
-   "kind": "escalator",
-   "header": "St George: Escalator 1B4E out of service from Line 2 platform to Line 1 platform due to a technical problem."
-  },
-  {
    "id": "82086",
    "station": "Victoria Park",
    "kind": "elevator",
    "header": "Victoria Park: Elevator 14D3L out of service between concourse and Line 2 eastbound platform due to a technical problem."
+  },
+  {
+   "id": "82087",
+   "station": "Leslie",
+   "kind": "escalator",
+   "header": "Leslie: Escalator 59P2E out of service from bus platform to concourse while we perform maintenance."
   }
  ]
 }
