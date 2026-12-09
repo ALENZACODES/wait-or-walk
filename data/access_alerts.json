@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796847564,
- "checkedAt": 1796847564,
- "feedTimestamp": 1796847564,
+ "fetchedAt": 1796849087,
+ "checkedAt": 1796849087,
+ "feedTimestamp": 1796849088,
  "alerts": [
   {
    "id": "71415",
@@ -48,30 +48,6 @@
    "header": "Cedarvale: Escalator 4S2E out of service from Eglinton Ave W entrance to Line 1 Finch via Union platform due to an investigation."
   },
   {
-   "id": "82017",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S9E out of service from upper south concourse to bus platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
-  },
-  {
-   "id": "82019",
-   "station": "Highway 407",
-   "kind": "escalator",
-   "header": "Highway 407: Escalator 14S6E out of service from concourse to bus platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
-  },
-  {
-   "id": "82021",
-   "station": "Finch West",
-   "kind": "escalator",
-   "header": "Finch West: Escalator 11S4E out of service from Line 1 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
-  },
-  {
-   "id": "82022",
-   "station": "Downsview Park",
-   "kind": "escalator",
-   "header": "Downsview Park: Escalator 10S2E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
-  },
-  {
    "id": "82046",
    "station": "Pioneer Village",
    "kind": "escalator",
@@ -96,22 +72,10 @@
    "header": "Pioneer Village: Escalator 13S7E out of service from lower south concourse to upper south concourse due to a technical problem."
   },
   {
-   "id": "82100",
-   "station": "Lawrence",
-   "kind": "escalator",
-   "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
-  },
-  {
    "id": "82106",
    "station": "Islington",
    "kind": "escalator",
    "header": "Islington: Escalator 15B2E out of service from concourse to Line 2 platform while we perform maintenance. Escalator is expected to be back in service December 23, 2026."
-  },
-  {
-   "id": "82107",
-   "station": "Old Mill",
-   "kind": "escalator",
-   "header": "Old Mill: Escalator 13B1E out of service from Line 2 Kipling platform to Old Mill Trail entrance due to construction. Escalator is expected to be back in service December 9, 2026."
   },
   {
    "id": "82117",
@@ -136,6 +100,12 @@
    "station": "Bloor-Yonge",
    "kind": "escalator",
    "header": "Bloor-Yonge: Escalator 3D3E out of service from Line 1 Vaughan via Union platform to Line 2 platform while we perform maintenance."
+  },
+  {
+   "id": "82133",
+   "station": "Spadina",
+   "kind": "escalator",
+   "header": "Spadina: Escalator 1S5E out of service from Line 1 Finch via Union platform to south concourse while we perform maintenance. Escalator is expected to be back in service April 2, 2027."
   }
  ]
 }
