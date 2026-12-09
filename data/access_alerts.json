@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796826050,
- "checkedAt": 1796826050,
- "feedTimestamp": 1796826051,
+ "fetchedAt": 1796827574,
+ "checkedAt": 1796827574,
+ "feedTimestamp": 1796827575,
  "alerts": [
   {
    "id": "71415",
@@ -184,12 +184,6 @@
    "station": "Kennedy",
    "kind": "escalator",
    "header": "Kennedy: Escalator 1 out of service between platform and concourse due to a technical problem."
-  },
-  {
-   "id": "82118",
-   "station": "Glencairn",
-   "kind": "elevator",
-   "header": "Glencairn: Elevator 5S2L out of service between concourse and Line 1 centre platform while we perform maintenance."
   }
  ]
 }
