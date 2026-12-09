@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796818432,
- "checkedAt": 1796818432,
- "feedTimestamp": 1796818432,
+ "fetchedAt": 1796819954,
+ "checkedAt": 1796819954,
+ "feedTimestamp": 1796819955,
  "alerts": [
   {
    "id": "71415",
@@ -166,6 +166,18 @@
    "station": "Avenue",
    "kind": "escalator",
    "header": "Avenue: Escalator 1 out of service between platform and lower concourse due to a technical problem."
+  },
+  {
+   "id": "82100",
+   "station": "Lawrence",
+   "kind": "escalator",
+   "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82101",
+   "station": "Fairbank",
+   "kind": "escalator",
+   "header": "Fairbank: Escalator 4 out of service between concourse and below grade level due to a technical problem."
   }
  ]
 }
