@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796824527,
- "checkedAt": 1796824527,
- "feedTimestamp": 1796824527,
+ "fetchedAt": 1796826050,
+ "checkedAt": 1796826050,
+ "feedTimestamp": 1796826051,
  "alerts": [
   {
    "id": "71415",
@@ -64,6 +64,18 @@
    "station": "Downsview Park",
    "kind": "escalator",
    "header": "Downsview Park: Escalator 10S2E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82036",
+   "station": "High Park",
+   "kind": "escalator",
+   "header": "High Park: Escalator 10B5E out of service from east concourse to Quebec Ave entrance while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82037",
+   "station": "Christie",
+   "kind": "escalator",
+   "header": "Christie: Escalator 4B3E out of service from concourse to Christie Ave entrance while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
   },
   {
    "id": "82038",
@@ -141,7 +153,7 @@
    "id": "82106",
    "station": "Islington",
    "kind": "escalator",
-   "header": "Islington: Escalator 15B3E out of service from Line 2 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 23, 2026."
+   "header": "Islington: Escalator 15B2E out of service from concourse to Line 2 platform while we perform maintenance. Escalator is expected to be back in service December 23, 2026."
   },
   {
    "id": "82107",
@@ -154,6 +166,30 @@
    "station": "Oakwood",
    "kind": "escalator",
    "header": "Oakwood: Escalator 5 out of service between mid-level and grade (main entrance) while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82112",
+   "station": "Woodbine",
+   "kind": "escalator",
+   "header": "Woodbine: Escalator 12D3E out of service from Line 2 Kipling platform to concourse while we perform maintenance. Escalator is expected to be back in service December 9, 2026."
+  },
+  {
+   "id": "82116",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 18Y2E out of service from Eglinton Ave south side entrance to concourse due to an investigation."
+  },
+  {
+   "id": "82117",
+   "station": "Kennedy",
+   "kind": "escalator",
+   "header": "Kennedy: Escalator 1 out of service between platform and concourse due to a technical problem."
+  },
+  {
+   "id": "82118",
+   "station": "Glencairn",
+   "kind": "elevator",
+   "header": "Glencairn: Elevator 5S2L out of service between concourse and Line 1 centre platform while we perform maintenance."
   }
  ]
 }
