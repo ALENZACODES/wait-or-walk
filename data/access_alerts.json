@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796907029,
- "checkedAt": 1796911598,
- "feedTimestamp": 1796907029,
+ "fetchedAt": 1796913122,
+ "checkedAt": 1796913122,
+ "feedTimestamp": 1796913122,
  "alerts": [
   {
    "id": "71415",
@@ -190,6 +190,18 @@
    "station": "Spadina",
    "kind": "escalator",
    "header": "Spadina: Escalator 2B5E out of service from Spadina Rd east side entrance to south concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
+  },
+  {
+   "id": "82186",
+   "station": "Lansdowne",
+   "kind": "escalator",
+   "header": "Lansdowne: Escalator 7B1E out of service from Line 2 Kipling platform to concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
+  },
+  {
+   "id": "82187",
+   "station": "Sherbourne",
+   "kind": "escalator",
+   "header": "Sherbourne: Escalator 4D2E out of service from Line 2 Kipling platform to concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
   }
  ]
 }
