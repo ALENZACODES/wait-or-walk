@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796905506,
- "checkedAt": 1796905506,
- "feedTimestamp": 1796905506,
+ "fetchedAt": 1796907029,
+ "checkedAt": 1796907029,
+ "feedTimestamp": 1796907029,
  "alerts": [
   {
    "id": "71415",
@@ -69,7 +69,7 @@
    "id": "82106",
    "station": "Islington",
    "kind": "escalator",
-   "header": "Islington: Escalator 15B2E out of service from concourse to Line 2 platform while we perform maintenance. Escalator is expected to be back in service December 23, 2026."
+   "header": "Islington: Escalator 15B2E out of service from concourse to Line 2 platform due to construction. Escalator is expected to be back in service December 23, 2026."
   },
   {
    "id": "82127",
@@ -172,6 +172,24 @@
    "station": "Finch West",
    "kind": "escalator",
    "header": "Finch West: Escalator 3 out of service between concourse and line 6 platform while we perform maintenance."
+  },
+  {
+   "id": "82180",
+   "station": "Don Mills",
+   "kind": "escalator",
+   "header": "Don Mills: Escalator 61P1E out of service from concourse to Sheppard Ave E north side entrance while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
+  },
+  {
+   "id": "82182",
+   "station": "Lawrence",
+   "kind": "escalator",
+   "header": "Lawrence: Escalator 19Y4E out of service from bus platform to south concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
+  },
+  {
+   "id": "82185",
+   "station": "Spadina",
+   "kind": "escalator",
+   "header": "Spadina: Escalator 2B5E out of service from Spadina Rd east side entrance to south concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
   }
  ]
 }
