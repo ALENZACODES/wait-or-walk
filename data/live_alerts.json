@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796891785,
- "checkedAt": 1796937920,
- "feedTimestamp": 1796891785,
+ "fetchedAt": 1796939443,
+ "checkedAt": 1796939443,
+ "feedTimestamp": 1796939443,
  "alerts": [
   {
    "id": "81864",
@@ -28,6 +28,18 @@
    "description": "",
    "start": 1796570661,
    "end": 1797051540
+  },
+  {
+   "id": "82207",
+   "lines": [
+    "YU"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE",
+   "header": "Line 1 Yonge-University: Trains are not stopping at Finch West station due to a security incident. Thank you for your patience.",
+   "description": "Bus routes have been redirected away from station.",
+   "start": 1796938784,
+   "end": 0
   }
  ]
 }

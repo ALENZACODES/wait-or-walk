@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796937920,
- "checkedAt": 1796937920,
- "feedTimestamp": 1796937920,
+ "fetchedAt": 1796939443,
+ "checkedAt": 1796939443,
+ "feedTimestamp": 1796939443,
  "alerts": [
   {
    "id": "71415",
@@ -82,12 +82,6 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem."
-  },
-  {
-   "id": "82206",
-   "station": "Don Mills",
-   "kind": "escalator",
-   "header": "Don Mills: Escalator 61P5E out of service from concourse to Line 4 platform due to an investigation."
   }
  ]
 }
