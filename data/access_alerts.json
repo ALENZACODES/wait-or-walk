@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796853662,
- "checkedAt": 1796859757,
- "feedTimestamp": 1796853662,
+ "fetchedAt": 1796861281,
+ "checkedAt": 1796861281,
+ "feedTimestamp": 1796861281,
  "alerts": [
   {
    "id": "71415",
@@ -58,12 +58,6 @@
    "station": "Pioneer Village",
    "kind": "escalator",
    "header": "Pioneer Village: Escalator 13S2E out of service from Steeles Ave W north side entrance to north concourse while we perform maintenance."
-  },
-  {
-   "id": "82049",
-   "station": "Victoria Park",
-   "kind": "elevator",
-   "header": "Victoria Park: Elevator 14D2L out of service between concourse and Line 2 westbound platform due to a technical problem."
   },
   {
    "id": "82094",
