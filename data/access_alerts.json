@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796878076,
- "checkedAt": 1796878076,
- "feedTimestamp": 1796878077,
+ "fetchedAt": 1796879598,
+ "checkedAt": 1796879598,
+ "feedTimestamp": 1796879599,
  "alerts": [
   {
    "id": "71415",
@@ -112,6 +112,18 @@
    "station": "Leslie",
    "kind": "escalator",
    "header": "Leslie: Escalator 59P4E out of service from concourse to Line 4 platform due to a technical problem."
+  },
+  {
+   "id": "82159",
+   "station": "Dundas West",
+   "kind": "elevator",
+   "header": "Dundas West: Elevator 8B2L out of service between concourse and Line 2 westbound platform due to a technical problem."
+  },
+  {
+   "id": "82160",
+   "station": "Finch West",
+   "kind": "escalator",
+   "header": "Finch West: Escalator 11S8E out of service from Keele St east side entrance and bus platform to concourse while we perform maintenance."
   }
  ]
 }

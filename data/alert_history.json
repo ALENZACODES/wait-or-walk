@@ -916,7 +916,7 @@
   },
   "81864": {
    "firstSeen": 1796570720,
-   "lastSeen": 1796806250,
+   "lastSeen": 1796879598,
    "header": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, December 7 to Thursday, December 10, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -926,7 +926,7 @@
   },
   "81870": {
    "firstSeen": 1796570720,
-   "lastSeen": 1796806250,
+   "lastSeen": 1796879598,
    "header": "Line 1 Yonge-University: There will be no subway service between College and Osgoode stations, starting 11:59 p.m., on Friday, December 11, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -1032,6 +1032,26 @@
    "cause": "POLICE_ACTIVITY",
    "effect": "SIGNIFICANT_DELAYS",
    "goneBy": 1796797097
+  },
+  "81867": {
+   "firstSeen": 1796879598,
+   "lastSeen": 1796879598,
+   "header": "Line 1 Yonge-University: There is no subway service between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "NO_SERVICE"
+  },
+  "82161": {
+   "firstSeen": 1796879598,
+   "lastSeen": 1796879598,
+   "header": "Line 2 Bloor-Danforth: Delays eastbound at Castle Frank station due to a security incident Thank you for your patience.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "SIGNIFICANT_DELAYS"
   }
  }
 }
