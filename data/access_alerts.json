@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796916168,
- "checkedAt": 1796916168,
- "feedTimestamp": 1796916168,
+ "fetchedAt": 1796930271,
+ "checkedAt": 1796930271,
+ "feedTimestamp": 1796930271,
  "alerts": [
   {
    "id": "71415",
@@ -84,16 +84,10 @@
    "header": "Spadina: Escalator 1S5E out of service from Line 1 Finch via Union platform to south concourse while we perform maintenance. Escalator is expected to be back in service April 2, 2027."
   },
   {
-   "id": "82134",
+   "id": "82135",
    "station": "Finch West",
    "kind": "escalator",
-   "header": "Finch West: Escalator 11S5E out of service from Keele St west side entrance to concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
-  },
-  {
-   "id": "82136",
-   "station": "Highway 407",
-   "kind": "escalator",
-   "header": "Highway 407: Escalator 14S4E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
+   "header": "Finch West: Escalator 11S6E out of service from concourse to Keele St west side entrance while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
   },
   {
    "id": "82156",
@@ -112,12 +106,6 @@
    "station": "Leslie",
    "kind": "escalator",
    "header": "Leslie: Escalator 59P4E out of service from concourse to Line 4 platform due to a technical problem."
-  },
-  {
-   "id": "82159",
-   "station": "Dundas West",
-   "kind": "elevator",
-   "header": "Dundas West: Elevator 8B2L out of service between concourse and Line 2 westbound platform due to a technical problem."
   },
   {
    "id": "82167",
@@ -168,16 +156,16 @@
    "header": "Finch West: Escalator 3 out of service between concourse and line 6 platform while we perform maintenance."
   },
   {
-   "id": "82180",
+   "id": "82181",
    "station": "Don Mills",
    "kind": "escalator",
-   "header": "Don Mills: Escalator 61P1E out of service from concourse to Sheppard Ave E north side entrance while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
+   "header": "Don Mills: Escalator 61P4E out of service from Line 4 platform to concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
   },
   {
-   "id": "82183",
+   "id": "82184",
    "station": "Lawrence",
    "kind": "escalator",
-   "header": "Lawrence: Escalator 19Y6E out of service from Line 1 platform to bus platform while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
+   "header": "Lawrence: Escalator 19Y7E out of service from north concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
   },
   {
    "id": "82185",
@@ -198,10 +186,10 @@
    "header": "Sherbourne: Escalator 4D2E out of service from Line 2 Kipling platform to concourse while we perform maintenance. Escalator is expected to be back in service December 10, 2026."
   },
   {
-   "id": "82190",
-   "station": "Lansdowne",
-   "kind": "elevator",
-   "header": "Lansdowne: Elevator 7B3L out of service between concourse and Line 2 (Kennedy) eastbound platform while we perform maintenance."
+   "id": "82197",
+   "station": "Royal York",
+   "kind": "escalator",
+   "header": "Royal York: Escalator 14B3E out of service from Line 2 Kipling platform to west concourse due to a technical problem."
   }
  ]
 }
