@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797020350,
- "checkedAt": 1797020350,
- "feedTimestamp": 1797020351,
+ "fetchedAt": 1797021882,
+ "checkedAt": 1797021882,
+ "feedTimestamp": 1797021882,
  "alerts": [
   {
    "id": "71415",
@@ -84,12 +84,6 @@
    "header": "Finch West: Escalator 4 out of service between concourse and line 6 platform while we perform maintenance."
   },
   {
-   "id": "82283",
-   "station": "Sheppard West",
-   "kind": "elevator",
-   "header": "Sheppard West: Elevator 9S2L out of service between bus platform, concourse and Line 1 platform while we perform maintenance."
-  },
-  {
    "id": "82284",
    "station": "Pioneer Village",
    "kind": "escalator",
@@ -106,6 +100,12 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse while we perform maintenance."
+  },
+  {
+   "id": "82291",
+   "station": "St Clair",
+   "kind": "escalator",
+   "header": "St Clair: Escalator 16Y6E out of service from Line 1 Vaughan via Union platform to south concourse while we perform maintenance."
   }
  ]
 }
