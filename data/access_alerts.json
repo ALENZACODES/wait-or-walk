@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796989740,
- "checkedAt": 1796989740,
- "feedTimestamp": 1796989741,
+ "fetchedAt": 1796991276,
+ "checkedAt": 1796991276,
+ "feedTimestamp": 1796991277,
  "alerts": [
   {
    "id": "71415",
@@ -60,12 +60,6 @@
    "header": "Spadina: Escalator 1S5E out of service from Line 1 Finch via Union platform to south concourse while we perform maintenance. Escalator is expected to be back in service April 2, 2027."
   },
   {
-   "id": "82236",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 19 out of service between main entrance, grade and subway concourse connection level due to a technical problem."
-  },
-  {
    "id": "82237",
    "station": "High Park",
    "kind": "escalator",
@@ -76,6 +70,12 @@
    "station": "Kennedy",
    "kind": "escalator",
    "header": "Kennedy: Escalator 2 out of service between platform and concourse due to a technical problem."
+  },
+  {
+   "id": "82239",
+   "station": "St Clair West",
+   "kind": "elevator",
+   "header": "St Clair West: Elevator 3S4L out of service between St Clair Ave W north side entrance and bus and streetcar platform while we perform maintenance."
   }
  ]
 }
