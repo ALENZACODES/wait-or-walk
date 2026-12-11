@@ -1,21 +1,21 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796962293,
- "checkedAt": 1796963817,
- "feedTimestamp": 1796962293,
+ "fetchedAt": 1796965344,
+ "checkedAt": 1796965344,
+ "feedTimestamp": 1796965344,
  "alerts": [
   {
-   "id": "81864",
+   "id": "81868",
    "lines": [
     "YU"
    ],
    "cause": "MAINTENANCE",
-   "effect": "REDUCED_SERVICE",
-   "header": "Line 1 Yonge-University: There will be no subway service between Bloor-Yonge and Osgoode stations, starting 11:59 p.m., nightly Monday, December 7 to Thursday, December 10, due to planned track work. Shuttle buses will operate.",
+   "effect": "NO_SERVICE",
+   "header": "Line 1 Yonge-University: There is no subway service between Bloor-Yonge and Osgoode stations due to planned track work. Shuttle buses are running.",
    "description": "",
-   "start": 1796570166,
-   "end": 1796965140
+   "start": 1796965140,
+   "end": 1796977800
   },
   {
    "id": "81870",
