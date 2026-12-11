@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796986698,
- "checkedAt": 1796986698,
- "feedTimestamp": 1796986699,
+ "fetchedAt": 1796988220,
+ "checkedAt": 1796988220,
+ "feedTimestamp": 1796988221,
  "alerts": [
   {
    "id": "71415",
@@ -60,16 +60,16 @@
    "header": "Spadina: Escalator 1S5E out of service from Line 1 Finch via Union platform to south concourse while we perform maintenance. Escalator is expected to be back in service April 2, 2027."
   },
   {
-   "id": "82235",
-   "station": "Queen",
-   "kind": "escalator",
-   "header": "Queen: Escalator 9Y5E out of service from Line 1 Vaughan via Union platform to south concourse while we perform maintenance."
-  },
-  {
    "id": "82236",
    "station": "Eglinton",
    "kind": "escalator",
    "header": "Eglinton: Escalator 19 out of service between main entrance, grade and subway concourse connection level due to a technical problem."
+  },
+  {
+   "id": "82237",
+   "station": "High Park",
+   "kind": "escalator",
+   "header": "High Park: Escalator 10B3E out of service from west concourse to Line 2 Kipling platform due to a technical problem."
   }
  ]
 }
