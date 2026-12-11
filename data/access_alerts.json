@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1796947071,
- "checkedAt": 1796950114,
- "feedTimestamp": 1796947072,
+ "fetchedAt": 1796951635,
+ "checkedAt": 1796951635,
+ "feedTimestamp": 1796951636,
  "alerts": [
   {
    "id": "71415",
@@ -82,12 +82,6 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem."
-  },
-  {
-   "id": "82211",
-   "station": "Finch",
-   "kind": "elevator",
-   "header": "Finch: Elevator 22Y1L out of service between fares concourse and Line 1 centre platform due to a technical problem."
   },
   {
    "id": "82212",
