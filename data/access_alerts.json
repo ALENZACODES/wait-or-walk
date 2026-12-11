@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797006546,
- "checkedAt": 1797008071,
- "feedTimestamp": 1797006547,
+ "fetchedAt": 1797009594,
+ "checkedAt": 1797009594,
+ "feedTimestamp": 1797009594,
  "alerts": [
   {
    "id": "71415",
@@ -76,12 +76,6 @@
    "station": "Oakwood",
    "kind": "escalator",
    "header": "Oakwood: Escalator 6 out of service between mid-level and grade (main entrance) while we perform maintenance. Escalator is expected to be back in service December 11, 2026."
-  },
-  {
-   "id": "82250",
-   "station": "Spadina",
-   "kind": "elevator",
-   "header": "Spadina: Elevator 2B2L out of service between south concourse and Line 2 westbound platform while we perform maintenance."
   },
   {
    "id": "82252",
