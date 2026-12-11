@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797000422,
- "checkedAt": 1797003470,
- "feedTimestamp": 1797000422,
+ "fetchedAt": 1797004993,
+ "checkedAt": 1797004993,
+ "feedTimestamp": 1797004994,
  "alerts": [
   {
    "id": "81870",
@@ -16,6 +16,18 @@
    "description": "",
    "start": 1796570661,
    "end": 1797051540
+  },
+  {
+   "id": "82277",
+   "lines": [
+    "BD"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE",
+   "header": "Line 2 Bloor-Danforth: No service between Kennedy and Warden stations due to a security incident at Kennedy station. Thank you for your patience.",
+   "description": "",
+   "start": 1797003653,
+   "end": 0
   }
  ]
 }
