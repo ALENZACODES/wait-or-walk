@@ -927,7 +927,7 @@
   },
   "81870": {
    "firstSeen": 1796570720,
-   "lastSeen": 1796979071,
+   "lastSeen": 1796994324,
    "header": "Line 1 Yonge-University: There will be no subway service between College and Osgoode stations, starting 11:59 p.m., on Friday, December 11, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -1099,6 +1099,16 @@
    "cause": "MAINTENANCE",
    "effect": "NO_SERVICE",
    "goneBy": 1796979071
+  },
+  "82244": {
+   "firstSeen": 1796994324,
+   "lastSeen": 1796994324,
+   "header": "Line 1 Yonge-University: No service between Finch and Sheppard-Yonge stations due to a medical emergency at North York Centre station. Shuttle buses are on the way. Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "NO_SERVICE"
   }
  }
 }
