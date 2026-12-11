@@ -927,7 +927,7 @@
   },
   "81870": {
    "firstSeen": 1796570720,
-   "lastSeen": 1796995845,
+   "lastSeen": 1796998896,
    "header": "Line 1 Yonge-University: There will be no subway service between College and Osgoode stations, starting 11:59 p.m., on Friday, December 11, due to planned track work. Shuttle buses will operate.",
    "lines": [
     "YU"
@@ -1110,6 +1110,16 @@
    "cause": "MEDICAL_EMERGENCY",
    "effect": "NO_SERVICE",
    "goneBy": 1796995845
+  },
+  "82251": {
+   "firstSeen": 1796998896,
+   "lastSeen": 1796998896,
+   "header": "Line 1 Yonge-University: Delays southbound at TMU station due to a medical emergency Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "SIGNIFICANT_DELAYS"
   }
  }
 }
