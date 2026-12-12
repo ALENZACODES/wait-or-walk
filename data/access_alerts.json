@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797113338,
- "checkedAt": 1797114859,
- "feedTimestamp": 1797113339,
+ "fetchedAt": 1797116380,
+ "checkedAt": 1797116380,
+ "feedTimestamp": 1797116380,
  "alerts": [
   {
    "id": "71415",
@@ -100,6 +100,12 @@
    "station": "Jane",
    "kind": "elevator",
    "header": "Jane: Elevator 12B1L out of service between Jane St entrance and concourse while we perform maintenance."
+  },
+  {
+   "id": "82346",
+   "station": "Highway 407",
+   "kind": "escalator",
+   "header": "Highway 407: Escalator 14S3E out of service from Line 1 platform to concourse while we perform maintenance."
   }
  ]
 }
