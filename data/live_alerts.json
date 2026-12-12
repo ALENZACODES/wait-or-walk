@@ -1,21 +1,33 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797006546,
- "checkedAt": 1797050846,
- "feedTimestamp": 1797006546,
+ "fetchedAt": 1797052368,
+ "checkedAt": 1797052368,
+ "feedTimestamp": 1797052369,
  "alerts": [
   {
-   "id": "81870",
+   "id": "81871",
    "lines": [
     "YU"
    ],
    "cause": "MAINTENANCE",
-   "effect": "REDUCED_SERVICE",
-   "header": "Line 1 Yonge-University: There will be no subway service between College and Osgoode stations, starting 11:59 p.m., on Friday, December 11, due to planned track work. Shuttle buses will operate.",
+   "effect": "NO_SERVICE",
+   "header": "Line 1 Yonge-University: There is no subway service between College and Osgoode stations due to planned track work. Shuttle buses are running.",
    "description": "",
-   "start": 1796570661,
-   "end": 1797051540
+   "start": 1797051540,
+   "end": 1797064200
+  },
+  {
+   "id": "82313",
+   "lines": [
+    "BD"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE",
+   "header": "Line 2 Bloor-Danforth: There will be no subway service between Warden and Kennedy stations on Saturday, December 12 until 9 p.m. on Sunday, December 13 for planned track work. Shuttle buses will operate.",
+   "description": "",
+   "start": 1797051450,
+   "end": 1797069600
   }
  ]
 }
