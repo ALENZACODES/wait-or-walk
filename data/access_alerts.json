@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797142274,
- "checkedAt": 1797162110,
- "feedTimestamp": 1797142275,
+ "fetchedAt": 1797163632,
+ "checkedAt": 1797163632,
+ "feedTimestamp": 1797163632,
  "alerts": [
   {
    "id": "71415",
@@ -76,6 +76,12 @@
    "station": "Kipling",
    "kind": "escalator",
    "header": "Kipling: Escalator 16B5E out of service from concourse to Line 2 platform while we perform maintenance."
+  },
+  {
+   "id": "82373",
+   "station": "Eglinton",
+   "kind": "escalator",
+   "header": "Eglinton: Escalator 4 out of service between LRT platform and LRT lower concourse due to a technical problem."
   }
  ]
 }
