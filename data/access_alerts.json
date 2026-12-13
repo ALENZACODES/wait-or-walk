@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797120963,
- "checkedAt": 1797127049,
- "feedTimestamp": 1797120963,
+ "fetchedAt": 1797127617,
+ "checkedAt": 1797127617,
+ "feedTimestamp": 1797127617,
  "alerts": [
   {
    "id": "71415",
@@ -78,22 +78,10 @@
    "header": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner due to an investigation."
   },
   {
-   "id": "82331",
-   "station": "Kennedy",
-   "kind": "escalator",
-   "header": "Kennedy: Escalator 4 out of service between concourse and grade (main entrance) while we perform maintenance."
-  },
-  {
    "id": "82336",
    "station": "Warden",
    "kind": "escalator",
    "header": "Warden: Escalator 15D1E out of service from concourse to Line 2 platform while we perform maintenance."
-  },
-  {
-   "id": "82344",
-   "station": "Cedarvale",
-   "kind": "escalator",
-   "header": "Cedarvale: Escalator 5 out of service between lower concourse and upper concourse due to a technical problem."
   },
   {
    "id": "82346",
