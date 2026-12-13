@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797180382,
- "checkedAt": 1797180382,
- "feedTimestamp": 1797180383,
+ "fetchedAt": 1797181906,
+ "checkedAt": 1797181906,
+ "feedTimestamp": 1797181906,
  "alerts": [
   {
    "id": "71415",
@@ -84,10 +84,10 @@
    "header": "St Clair West: Escalator 3S9E out of service from Line 1 Vaughan platform to south concourse due to a technical problem."
   },
   {
-   "id": "82390",
+   "id": "82391",
    "station": "Leslie",
-   "kind": "elevator",
-   "header": "Leslie: Elevator 59P2L out of service between Leslie St entrance and Line 4 centre platform while we perform maintenance."
+   "kind": "escalator",
+   "header": "Leslie: Escalator 59P2E out of service from bus platform to concourse while we perform maintenance."
   }
  ]
 }
