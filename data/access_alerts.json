@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797134652,
- "checkedAt": 1797140747,
- "feedTimestamp": 1797134653,
+ "fetchedAt": 1797142274,
+ "checkedAt": 1797142274,
+ "feedTimestamp": 1797142275,
  "alerts": [
   {
    "id": "71415",
@@ -64,6 +64,18 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner due to an investigation."
+  },
+  {
+   "id": "82364",
+   "station": "Kipling",
+   "kind": "escalator",
+   "header": "Kipling: Escalator 16B4E out of service from Line 2 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "82365",
+   "station": "Kipling",
+   "kind": "escalator",
+   "header": "Kipling: Escalator 16B5E out of service from concourse to Line 2 platform while we perform maintenance."
   }
  ]
 }
