@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797181906,
- "checkedAt": 1797185926,
- "feedTimestamp": 1797181906,
+ "fetchedAt": 1797188010,
+ "checkedAt": 1797188010,
+ "feedTimestamp": 1797188010,
  "alerts": [
   {
    "id": "71415",
@@ -88,6 +88,12 @@
    "station": "Leslie",
    "kind": "escalator",
    "header": "Leslie: Escalator 59P2E out of service from bus platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "82393",
+   "station": "St Andrew",
+   "kind": "escalator",
+   "header": "St Andrew: Escalator 6Y2E out of service from concourse to Line 1 platform while we perform maintenance."
   }
  ]
 }
