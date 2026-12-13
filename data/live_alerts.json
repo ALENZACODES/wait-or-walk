@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797070648,
- "checkedAt": 1797119442,
- "feedTimestamp": 1797070648,
+ "fetchedAt": 1797120963,
+ "checkedAt": 1797120963,
+ "feedTimestamp": 1797120963,
  "alerts": [
   {
    "id": "82314",
@@ -16,6 +16,18 @@
    "description": "",
    "start": 1797069600,
    "end": 1797213600
+  },
+  {
+   "id": "82350",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE",
+   "header": "Line 1 Yonge-University: There will be limited nightly service starting 11 p.m., between Pioneer Village and Sheppard West stations on Monday, December 14 to Thursday, December 17, due to structural maintenance.",
+   "description": "",
+   "start": 1797119769,
+   "end": 1797566400
   }
  ]
 }
