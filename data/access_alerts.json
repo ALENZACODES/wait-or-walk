@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797169721,
- "checkedAt": 1797169721,
- "feedTimestamp": 1797169721,
+ "fetchedAt": 1797171244,
+ "checkedAt": 1797171244,
+ "feedTimestamp": 1797171244,
  "alerts": [
   {
    "id": "71415",
@@ -78,12 +78,6 @@
    "header": "Kipling: Escalator 16B5E out of service from concourse to Line 2 platform while we perform maintenance."
   },
   {
-   "id": "82373",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 4 out of service between LRT platform and LRT lower concourse due to a technical problem."
-  },
-  {
    "id": "82374",
    "station": "Mount Pleasant",
    "kind": "escalator",
@@ -94,18 +88,6 @@
    "station": "St Clair West",
    "kind": "escalator",
    "header": "St Clair West: Escalator 3S9E out of service from Line 1 Vaughan platform to south concourse due to a technical problem."
-  },
-  {
-   "id": "82376",
-   "station": "Fairbank",
-   "kind": "escalator",
-   "header": "Fairbank: Escalator 6 out of service between below grade level and grade (main entrance) while we perform maintenance."
-  },
-  {
-   "id": "82387",
-   "station": "Bay",
-   "kind": "escalator",
-   "header": "Bay: Escalator 2D4E out of service from west concourse to Bay St west side entrance while we perform maintenance."
   }
  ]
 }
