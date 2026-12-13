@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797194102,
- "checkedAt": 1797194102,
- "feedTimestamp": 1797194103,
+ "fetchedAt": 1797195632,
+ "checkedAt": 1797195632,
+ "feedTimestamp": 1797195633,
  "alerts": [
   {
    "id": "71415",
@@ -64,6 +64,12 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner due to an investigation."
+  },
+  {
+   "id": "82399",
+   "station": "St George",
+   "kind": "escalator",
+   "header": "St George: Escalator 1B2E out of service from Line 1 platform to St George St entrance while we perform maintenance."
   }
  ]
 }
