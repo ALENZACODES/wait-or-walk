@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797213913,
- "checkedAt": 1797245908,
- "feedTimestamp": 1797213914,
+ "fetchedAt": 1797247428,
+ "checkedAt": 1797247428,
+ "feedTimestamp": 1797247428,
  "alerts": [
   {
    "id": "82350",
@@ -16,6 +16,18 @@
    "description": "",
    "start": 1797119769,
    "end": 1797566400
+  },
+  {
+   "id": "82432",
+   "lines": [
+    "BD"
+   ],
+   "cause": "OTHER_CAUSE",
+   "effect": "NO_SERVICE",
+   "header": "Line 2 Bloor-Danforth: No service between Woodbine and Warden stations due to switch issue at Victoria Park station. Thank you for your patience.",
+   "description": "",
+   "start": 1797247196,
+   "end": 0
   }
  ]
 }
