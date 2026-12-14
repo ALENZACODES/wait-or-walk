@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797258105,
- "checkedAt": 1797258105,
- "feedTimestamp": 1797258105,
+ "fetchedAt": 1797259636,
+ "checkedAt": 1797259636,
+ "feedTimestamp": 1797259637,
  "alerts": [
   {
    "id": "71415",
@@ -94,12 +94,6 @@
    "station": "Wilson",
    "kind": "escalator",
    "header": "Wilson: Escalator 8S1E out of service from Wilson Ave north side entrance and concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 14, 2026."
-  },
-  {
-   "id": "82436",
-   "station": "Dundas West",
-   "kind": "elevator",
-   "header": "Dundas West: Elevator 8B2L out of service between concourse and Line 2 westbound platform while we perform maintenance."
   },
   {
    "id": "82437",
