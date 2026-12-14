@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797255052,
- "checkedAt": 1797256582,
- "feedTimestamp": 1797255052,
+ "fetchedAt": 1797258105,
+ "checkedAt": 1797258105,
+ "feedTimestamp": 1797258105,
  "alerts": [
   {
    "id": "71415",
@@ -76,6 +76,36 @@
    "station": "Bloor-Yonge",
    "kind": "escalator",
    "header": "Bloor-Yonge: Escalator 3D10E out of service from Line 1 Vaughan via Union platform to south concourse due to a technical problem."
+  },
+  {
+   "id": "82433",
+   "station": "Highway 407",
+   "kind": "escalator",
+   "header": "Highway 407: Escalator 14S8E out of service from concourse to Parking Lot entrance while we perform maintenance. Escalator is expected to be back in service December 14, 2026."
+  },
+  {
+   "id": "82434",
+   "station": "Pioneer Village",
+   "kind": "escalator",
+   "header": "Pioneer Village: Escalator 13S7E out of service from lower south concourse to upper south concourse while we perform maintenance. Escalator is expected to be back in service December 14, 2026."
+  },
+  {
+   "id": "82435",
+   "station": "Wilson",
+   "kind": "escalator",
+   "header": "Wilson: Escalator 8S1E out of service from Wilson Ave north side entrance and concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 14, 2026."
+  },
+  {
+   "id": "82436",
+   "station": "Dundas West",
+   "kind": "elevator",
+   "header": "Dundas West: Elevator 8B2L out of service between concourse and Line 2 westbound platform while we perform maintenance."
+  },
+  {
+   "id": "82437",
+   "station": "Wilson",
+   "kind": "elevator",
+   "header": "Wilson: Elevator 8S1L out of service between Line 1 platform and street while we perform maintenance."
   }
  ]
 }
