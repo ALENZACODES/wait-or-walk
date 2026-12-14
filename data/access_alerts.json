@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797218479,
- "checkedAt": 1797220015,
- "feedTimestamp": 1797218480,
+ "fetchedAt": 1797221535,
+ "checkedAt": 1797221535,
+ "feedTimestamp": 1797221536,
  "alerts": [
   {
    "id": "71415",
@@ -64,36 +64,6 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner due to an investigation."
-  },
-  {
-   "id": "82399",
-   "station": "St George",
-   "kind": "escalator",
-   "header": "St George: Escalator 1B2E out of service from Line 1 platform to St George St entrance while we perform maintenance."
-  },
-  {
-   "id": "82411",
-   "station": "Don Mills",
-   "kind": "escalator",
-   "header": "Don Mills: Escalator 61P4E out of service from Line 4 platform to concourse due to an investigation."
-  },
-  {
-   "id": "82412",
-   "station": "Bayview",
-   "kind": "escalator",
-   "header": "Bayview: Escalator 55P3E out of service from Line 4 platform to west concourse while we perform maintenance."
-  },
-  {
-   "id": "82414",
-   "station": "Finch",
-   "kind": "escalator",
-   "header": "Finch: Escalator 22Y11E out of service from Fares concourse to GO and YRT bus platform due to a technical problem."
-  },
-  {
-   "id": "82420",
-   "station": "Lawrence",
-   "kind": "escalator",
-   "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse while we perform maintenance."
   },
   {
    "id": "82423",
