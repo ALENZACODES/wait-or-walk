@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797274892,
- "checkedAt": 1797276415,
- "feedTimestamp": 1797274893,
+ "fetchedAt": 1797277937,
+ "checkedAt": 1797277937,
+ "feedTimestamp": 1797277938,
  "alerts": [
   {
    "id": "71415",
@@ -96,16 +96,22 @@
    "header": "Wilson: Elevator 8S1L out of service between Line 1 platform and street while we perform maintenance."
   },
   {
-   "id": "82438",
-   "station": "Bloor-Yonge",
-   "kind": "escalator",
-   "header": "Bloor-Yonge: Escalator 3D10E out of service from Line 1 Vaughan via Union platform to south concourse due to a technical problem."
-  },
-  {
    "id": "82446",
    "station": "Cedarvale",
    "kind": "escalator",
    "header": "Cedarvale: Escalator 1 out of service between platform and lower concourse while we perform maintenance. Escalator is expected to be back in service December 14, 2026."
+  },
+  {
+   "id": "82451",
+   "station": "Bloor-Yonge",
+   "kind": "elevator",
+   "header": "Bloor-Yonge: Elevator 13Y2L out of service between north concourse and Line 1 northbound platform due to a technical problem."
+  },
+  {
+   "id": "82452",
+   "station": "Spadina",
+   "kind": "escalator",
+   "header": "Spadina: Escalator 2B2E out of service from Line 2 Kennedy platform to south concourse due to a technical problem."
   }
  ]
 }

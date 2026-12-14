@@ -1169,7 +1169,7 @@
   },
   "82350": {
    "firstSeen": 1797120963,
-   "lastSeen": 1797276415,
+   "lastSeen": 1797277937,
    "header": "Line 1 Yonge-University: There will be limited nightly service starting 11 p.m., between Pioneer Village and Sheppard West stations on Monday, December 14 to Thursday, December 17, due to structural maintenance.",
    "lines": [
     "YU"
@@ -1218,7 +1218,8 @@
     "BD"
    ],
    "cause": "MEDICAL_EMERGENCY",
-   "effect": "NO_SERVICE"
+   "effect": "NO_SERVICE",
+   "goneBy": 1797277937
   }
  }
 }
