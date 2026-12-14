@@ -1169,7 +1169,7 @@
   },
   "82350": {
    "firstSeen": 1797120963,
-   "lastSeen": 1797248955,
+   "lastSeen": 1797276415,
    "header": "Line 1 Yonge-University: There will be limited nightly service starting 11 p.m., between Pioneer Village and Sheppard West stations on Monday, December 14 to Thursday, December 17, due to structural maintenance.",
    "lines": [
     "YU"
@@ -1209,6 +1209,16 @@
    "cause": "OTHER_CAUSE",
    "effect": "NO_SERVICE",
    "goneBy": 1797248955
+  },
+  "82450": {
+   "firstSeen": 1797276415,
+   "lastSeen": 1797276415,
+   "header": "Line 2 Bloor-Danforth: No service between St George and Broadview stations due to a medical emergency at Sherbourne station. Thank you for your patience.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "NO_SERVICE"
   }
  }
 }
