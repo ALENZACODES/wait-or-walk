@@ -1158,7 +1158,7 @@
   },
   "82314": {
    "firstSeen": 1797070648,
-   "lastSeen": 1797200202,
+   "lastSeen": 1797207817,
    "header": "Line 2 Bloor-Danforth: There is no subway service between Warden and Kennedy stations due to planned track work. Shuttle buses are running.",
    "lines": [
     "BD"
@@ -1168,7 +1168,7 @@
   },
   "82350": {
    "firstSeen": 1797120963,
-   "lastSeen": 1797200202,
+   "lastSeen": 1797207817,
    "header": "Line 1 Yonge-University: There will be limited nightly service starting 11 p.m., between Pioneer Village and Sheppard West stations on Monday, December 14 to Thursday, December 17, due to structural maintenance.",
    "lines": [
     "YU"
@@ -1184,7 +1184,8 @@
     "BD"
    ],
    "cause": "TECHNICAL_PROBLEM",
-   "effect": "SIGNIFICANT_DELAYS"
+   "effect": "SIGNIFICANT_DELAYS",
+   "goneBy": 1797207817
   }
  }
 }
