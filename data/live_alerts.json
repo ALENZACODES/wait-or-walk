@@ -1,22 +1,10 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797207817,
- "checkedAt": 1797210859,
- "feedTimestamp": 1797207817,
+ "fetchedAt": 1797212388,
+ "checkedAt": 1797212388,
+ "feedTimestamp": 1797212389,
  "alerts": [
-  {
-   "id": "82314",
-   "lines": [
-    "BD"
-   ],
-   "cause": "MAINTENANCE",
-   "effect": "NO_SERVICE",
-   "header": "Line 2 Bloor-Danforth: There is no subway service between Warden and Kennedy stations due to planned track work. Shuttle buses are running.",
-   "description": "",
-   "start": 1797069600,
-   "end": 1797213600
-  },
   {
    "id": "82350",
    "lines": [
@@ -28,6 +16,18 @@
    "description": "",
    "start": 1797119769,
    "end": 1797566400
+  },
+  {
+   "id": "82421",
+   "lines": [
+    "BD"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE",
+   "header": "Line 2 Bloor-Danforth: Trains are not stopping westbound at Broadview station due to a security incident. Thank you for your patience.",
+   "description": "",
+   "start": 1797212147,
+   "end": 0
   }
  ]
 }
