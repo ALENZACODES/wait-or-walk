@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797366426,
- "checkedAt": 1797366426,
- "feedTimestamp": 1797366426,
+ "fetchedAt": 1797367959,
+ "checkedAt": 1797367959,
+ "feedTimestamp": 1797367960,
  "alerts": [
   {
    "id": "71415",
@@ -94,12 +94,6 @@
    "station": "Broadview",
    "kind": "escalator",
    "header": "Broadview: Escalator 6D1E out of service from Line 2 Kennedy platform to concourse due to an investigation."
-  },
-  {
-   "id": "82503",
-   "station": "Oakwood",
-   "kind": "elevator",
-   "header": "Oakwood: Elevator ELV01-A out of service between concourse and Line 5 centre platform while we perform maintenance."
   }
  ]
 }
