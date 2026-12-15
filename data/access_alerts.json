@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797352680,
- "checkedAt": 1797352680,
- "feedTimestamp": 1797352680,
+ "fetchedAt": 1797354208,
+ "checkedAt": 1797354208,
+ "feedTimestamp": 1797354208,
  "alerts": [
   {
    "id": "71415",
@@ -148,6 +148,12 @@
    "station": "Don Mills",
    "kind": "elevator",
    "header": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform while we perform maintenance."
+  },
+  {
+   "id": "82493",
+   "station": "Broadview",
+   "kind": "elevator",
+   "header": "Broadview: Elevator 6D2L out of service between concourse and Line 2 eastbound platform while we perform maintenance."
   }
  ]
 }
