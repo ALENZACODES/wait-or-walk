@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797305399,
- "checkedAt": 1797305399,
- "feedTimestamp": 1797305400,
+ "fetchedAt": 1797306924,
+ "checkedAt": 1797306924,
+ "feedTimestamp": 1797306925,
  "alerts": [
   {
    "id": "71415",
@@ -64,18 +64,6 @@
    "station": "King",
    "kind": "escalator",
    "header": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner due to an investigation."
-  },
-  {
-   "id": "82423",
-   "station": "Leslie",
-   "kind": "escalator",
-   "header": "Leslie: Escalator 59P2E out of service from bus platform to concourse due to a technical problem."
-  },
-  {
-   "id": "82452",
-   "station": "Spadina",
-   "kind": "escalator",
-   "header": "Spadina: Escalator 2B2E out of service from Line 2 Kennedy platform to south concourse due to a technical problem."
   },
   {
    "id": "82454",
