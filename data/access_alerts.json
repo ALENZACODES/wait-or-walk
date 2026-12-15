@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797346564,
- "checkedAt": 1797346564,
- "feedTimestamp": 1797346564,
+ "fetchedAt": 1797348097,
+ "checkedAt": 1797348097,
+ "feedTimestamp": 1797348098,
  "alerts": [
   {
    "id": "71415",
@@ -112,6 +112,18 @@
    "station": "Fairbank",
    "kind": "escalator",
    "header": "Fairbank: Escalator 3 out of service between concourse and below grade level due to a technical problem."
+  },
+  {
+   "id": "82485",
+   "station": "Christie",
+   "kind": "elevator",
+   "header": "Christie: Elevator 4B1L out of service between Christie Street entrance, concourse and Line 2 Kipling (westbound) platform while we perform maintenance."
+  },
+  {
+   "id": "82486",
+   "station": "Wilson",
+   "kind": "elevator",
+   "header": "Wilson: Elevator 8S2L out of service between street and concourse while we perform maintenance."
   }
  ]
 }
