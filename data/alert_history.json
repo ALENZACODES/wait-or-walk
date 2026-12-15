@@ -1169,7 +1169,7 @@
   },
   "82350": {
    "firstSeen": 1797120963,
-   "lastSeen": 1797297789,
+   "lastSeen": 1797300833,
    "header": "Line 1 Yonge-University: There will be limited nightly service starting 11 p.m., between Pioneer Village and Sheppard West stations on Monday, December 14 to Thursday, December 17, due to structural maintenance.",
    "lines": [
     "YU"
@@ -1223,8 +1223,8 @@
   },
   "82462": {
    "firstSeen": 1797296268,
-   "lastSeen": 1797297789,
-   "header": "Line 1 Yonge-University: No service between Lawrence and Sheppard-Yonge stations due to a mechanical issue at York Mills station. Shuttle buses are running between Lawrence and Sheppard-Yonge. Thank you for your patience.",
+   "lastSeen": 1797300833,
+   "header": "Line 1 Yonge-University: No service between Lawrence and Sheppard-Yonge stations due to a mechanical issue Shuttle buses are running between Lawrence and Sheppard-Yonge. Thank you for your patience.",
    "lines": [
     "YU"
    ],
