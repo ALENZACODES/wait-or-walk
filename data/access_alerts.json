@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797367959,
- "checkedAt": 1797371002,
- "feedTimestamp": 1797367960,
+ "fetchedAt": 1797372536,
+ "checkedAt": 1797372536,
+ "feedTimestamp": 1797372536,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,24 @@
    "station": "Broadview",
    "kind": "escalator",
    "header": "Broadview: Escalator 6D1E out of service from Line 2 Kennedy platform to concourse due to an investigation."
+  },
+  {
+   "id": "82509",
+   "station": "York University",
+   "kind": "elevator",
+   "header": "York University: Elevator 12S1L out of service between concourse and Line 1 centre platform while we perform maintenance."
+  },
+  {
+   "id": "82510",
+   "station": "Bayview",
+   "kind": "escalator",
+   "header": "Bayview: Escalator 55P2E out of service from west concourse to Bayview Ave east side entrance due to an investigation."
+  },
+  {
+   "id": "82512",
+   "station": "St Andrew",
+   "kind": "escalator",
+   "header": "St Andrew: Escalator 6Y2E out of service from concourse to Line 1 platform while we perform maintenance."
   }
  ]
 }
