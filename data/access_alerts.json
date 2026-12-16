@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797375596,
- "checkedAt": 1797378638,
- "feedTimestamp": 1797375596,
+ "fetchedAt": 1797384537,
+ "checkedAt": 1797384537,
+ "feedTimestamp": 1797384537,
  "alerts": [
   {
    "id": "71415",
@@ -96,12 +96,6 @@
    "header": "Broadview: Escalator 6D1E out of service from Line 2 Kennedy platform to concourse due to an investigation."
   },
   {
-   "id": "82509",
-   "station": "York University",
-   "kind": "elevator",
-   "header": "York University: Elevator 12S1L out of service between concourse and Line 1 centre platform while we perform maintenance."
-  },
-  {
    "id": "82510",
    "station": "Bayview",
    "kind": "escalator",
@@ -118,6 +112,24 @@
    "station": "Royal York",
    "kind": "escalator",
    "header": "Royal York: Escalator 14B5E out of service from Line 2 Kennedy platform to west concourse while we perform maintenance."
+  },
+  {
+   "id": "82521",
+   "station": "Bay",
+   "kind": "escalator",
+   "header": "Bay: Escalator 2D1E out of service from east concourse to Line 2 platform while we perform maintenance."
+  },
+  {
+   "id": "82523",
+   "station": "Bayview",
+   "kind": "elevator",
+   "header": "Bayview: Elevator 55P3L out of service between east concourse and Line 4 centre platform while we perform maintenance."
+  },
+  {
+   "id": "82524",
+   "station": "St George",
+   "kind": "escalator",
+   "header": "St George: Escalator 1B2E out of service from Line 1 platform to St George St entrance while we perform maintenance."
   }
  ]
 }
