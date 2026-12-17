@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797493752,
- "checkedAt": 1797497206,
- "feedTimestamp": 1797493752,
+ "fetchedAt": 1797518576,
+ "checkedAt": 1797518576,
+ "feedTimestamp": 1797518576,
  "alerts": [
   {
    "id": "71415",
@@ -60,18 +60,6 @@
    "header": "Spadina: Escalator 1S5E out of service from Line 1 Finch via Union platform to south concourse while we perform maintenance. Escalator is expected to be back in service April 2, 2027."
   },
   {
-   "id": "82548",
-   "station": "Don Valley",
-   "kind": "escalator",
-   "header": "Don Valley: Escalator 2 out of service between platform and concourse while we perform maintenance. Escalator is expected to be back in service December 17, 2026."
-  },
-  {
-   "id": "82550",
-   "station": "Leaside",
-   "kind": "elevator",
-   "header": "Leaside: Elevator ELV03-C out of service between Eglinton Avenue south side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 17, 2026."
-  },
-  {
    "id": "82573",
    "station": "TMU",
    "kind": "elevator",
@@ -124,6 +112,42 @@
    "station": "Spadina",
    "kind": "escalator",
    "header": "Spadina: Escalator 2B4E out of service from south concourse to Spadina Rd east side entrance while we perform maintenance."
+  },
+  {
+   "id": "82605",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S1E out of service from Line 1 platform to concourse while we perform maintenance."
+  },
+  {
+   "id": "82606",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S3E out of service from concourse to Vitti St east side entrance while we perform maintenance."
+  },
+  {
+   "id": "82607",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S5E out of service from GO entrance to concourse while we perform maintenance."
+  },
+  {
+   "id": "82608",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S6E out of service from concourse to GO entrance while we perform maintenance."
+  },
+  {
+   "id": "82609",
+   "station": "Avenue",
+   "kind": "escalator",
+   "header": "Avenue: Escalator 6 out of service between upper concourse and mechanical/electrical concourse while we perform maintenance."
+  },
+  {
+   "id": "82616",
+   "station": "Spadina",
+   "kind": "escalator",
+   "header": "Spadina: Escalator 2B5E out of service from Spadina Rd east side entrance to south concourse due to a technical problem."
   }
  ]
 }
