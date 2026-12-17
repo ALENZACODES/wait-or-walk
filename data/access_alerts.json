@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797518576,
- "checkedAt": 1797518576,
- "feedTimestamp": 1797518576,
+ "fetchedAt": 1797522157,
+ "checkedAt": 1797522157,
+ "feedTimestamp": 1797522157,
  "alerts": [
   {
    "id": "71415",
@@ -148,6 +148,18 @@
    "station": "Spadina",
    "kind": "escalator",
    "header": "Spadina: Escalator 2B5E out of service from Spadina Rd east side entrance to south concourse due to a technical problem."
+  },
+  {
+   "id": "82623",
+   "station": "Warden",
+   "kind": "elevator",
+   "header": "Warden: Elevator 15D1L out of service between concourse and Line 2 platform while we perform maintenance."
+  },
+  {
+   "id": "82625",
+   "station": "Caledonia",
+   "kind": "elevator",
+   "header": "Caledonia: Elevator ELV02-B out of service between Eglinton Avenue north side entrance and concourse while we perform maintenance."
   }
  ]
 }
