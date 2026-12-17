@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797539188,
- "checkedAt": 1797539188,
- "feedTimestamp": 1797539189,
+ "fetchedAt": 1797549023,
+ "checkedAt": 1797549023,
+ "feedTimestamp": 1797549024,
  "alerts": [
   {
    "id": "71415",
@@ -120,12 +120,6 @@
    "header": "Downsview Park: Escalator 10S6E out of service from concourse to GO entrance while we perform maintenance."
   },
   {
-   "id": "82609",
-   "station": "Avenue",
-   "kind": "escalator",
-   "header": "Avenue: Escalator 6 out of service between upper concourse and mechanical/electrical concourse while we perform maintenance."
-  },
-  {
    "id": "82623",
    "station": "Warden",
    "kind": "elevator",
@@ -136,6 +130,18 @@
    "station": "Finch",
    "kind": "elevator",
    "header": "Finch: Elevator 22Y3L out of service between bus platform and bus concourse while we perform maintenance."
+  },
+  {
+   "id": "82646",
+   "station": "Keelesdale",
+   "kind": "escalator",
+   "header": "Keelesdale: Escalator 5 out of service between mid-level and grade (main entrance) while we perform maintenance."
+  },
+  {
+   "id": "82648",
+   "station": "Donlands",
+   "kind": "elevator",
+   "header": "Donlands: Elevator 9D2L out of service between concourse and Line 2 westbound platform while we perform maintenance."
   }
  ]
 }

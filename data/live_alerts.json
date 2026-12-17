@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797539188,
- "checkedAt": 1797539188,
- "feedTimestamp": 1797539188,
+ "fetchedAt": 1797549023,
+ "checkedAt": 1797549023,
+ "feedTimestamp": 1797549024,
  "alerts": [
   {
    "id": "82350",
@@ -16,18 +16,6 @@
    "description": "",
    "start": 1797119769,
    "end": 1797566400
-  },
-  {
-   "id": "82637",
-   "lines": [
-    "BD"
-   ],
-   "cause": "OTHER_CAUSE",
-   "effect": "SIGNIFICANT_DELAYS",
-   "header": "Line 2 Bloor-Danforth: Delays westbound from Kennedy to Woodbine stations due to emergency signal work Thank you for your patience.",
-   "description": "Longer than normal travel time of up to 10 minutes.",
-   "start": 1797537779,
-   "end": 0
   }
  ]
 }
