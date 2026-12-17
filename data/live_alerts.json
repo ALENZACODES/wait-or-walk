@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797470890,
- "checkedAt": 1797473388,
- "feedTimestamp": 1797470890,
+ "fetchedAt": 1797493752,
+ "checkedAt": 1797493752,
+ "feedTimestamp": 1797493752,
  "alerts": [
   {
    "id": "82350",
@@ -18,16 +18,16 @@
    "end": 1797566400
   },
   {
-   "id": "82586",
+   "id": "82353",
    "lines": [
-    "BD"
+    "YU"
    ],
-   "cause": "MEDICAL_EMERGENCY",
-   "effect": "SIGNIFICANT_DELAYS",
-   "header": "Line 2 Bloor-Danforth: Delays eastbound at Greenwood station due to an emergency alarm on board a train Thank you for your patience.",
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE",
+   "header": "Line 1 Yonge-University: There is limited subway service between Pioneer Village and Sheppard West stations due to structural maintenance Thank you for your patience.",
    "description": "",
-   "start": 1797470406,
-   "end": 0
+   "start": 1797480000,
+   "end": 1797496200
   }
  ]
 }
