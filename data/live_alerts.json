@@ -1,21 +1,8 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797569777,
- "checkedAt": 1797569777,
- "feedTimestamp": 1797569777,
- "alerts": [
-  {
-   "id": "82354",
-   "lines": [
-    "YU"
-   ],
-   "cause": "MAINTENANCE",
-   "effect": "REDUCED_SERVICE",
-   "header": "Line 1 Yonge-University: There is limited subway service between Pioneer Village and Sheppard West stations due to structural maintenance Thank you for your patience.",
-   "description": "",
-   "start": 1797566400,
-   "end": 1797582600
-  }
- ]
+ "fetchedAt": 1797584063,
+ "checkedAt": 1797584063,
+ "feedTimestamp": 1797584064,
+ "alerts": []
 }

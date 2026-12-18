@@ -1307,7 +1307,8 @@
     "YU"
    ],
    "cause": "MAINTENANCE",
-   "effect": "REDUCED_SERVICE"
+   "effect": "REDUCED_SERVICE",
+   "goneBy": 1797584063
   }
  }
 }
