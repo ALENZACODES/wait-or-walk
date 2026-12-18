@@ -2,7 +2,7 @@
  "tag": "slay-hacks-submission",
  "frozenAt": "2026-11-16T04:02:00Z",
  "parserMatchesFreeze": true,
- "alertsSinceFreeze": 114,
+ "alertsSinceFreeze": 115,
  "labelled": 0,
  "firstSeen": [
   {
@@ -460,6 +460,10 @@
   {
    "id": "82655",
    "firstSeen": "2026-12-17T23:47:16.000Z"
+  },
+  {
+   "id": "82354",
+   "firstSeen": "2026-12-18T04:56:17.000Z"
   }
  ],
  "score": null,

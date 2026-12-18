@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797561096,
- "checkedAt": 1797561096,
- "feedTimestamp": 1797561096,
+ "fetchedAt": 1797569777,
+ "checkedAt": 1797569777,
+ "feedTimestamp": 1797569777,
  "alerts": [
   {
    "id": "71415",
@@ -66,12 +66,6 @@
    "header": "TMU: Elevator out of service between Toronto Eaton Centre entrance, Line 1 Vaughan via Union platform, and underpass while we perform maintenance."
   },
   {
-   "id": "82587",
-   "station": "Leslie",
-   "kind": "escalator",
-   "header": "Leslie: Escalator 59P2E out of service from bus platform to concourse due to a technical problem."
-  },
-  {
    "id": "82589",
    "station": "St Clair West",
    "kind": "escalator",
@@ -88,30 +82,6 @@
    "station": "Finch West",
    "kind": "escalator",
    "header": "Finch West: Escalator 11S8E out of service from Keele St east side entrance and bus platform to concourse while we perform maintenance."
-  },
-  {
-   "id": "82593",
-   "station": "Dupont",
-   "kind": "escalator",
-   "header": "Dupont: Escalator 2S7E out of service from Dupont St north side entrance to concourse while we perform maintenance."
-  },
-  {
-   "id": "82605",
-   "station": "Downsview Park",
-   "kind": "escalator",
-   "header": "Downsview Park: Escalator 10S1E out of service from Line 1 platform to concourse while we perform maintenance."
-  },
-  {
-   "id": "82606",
-   "station": "Downsview Park",
-   "kind": "escalator",
-   "header": "Downsview Park: Escalator 10S3E out of service from concourse to Vitti St east side entrance while we perform maintenance."
-  },
-  {
-   "id": "82607",
-   "station": "Downsview Park",
-   "kind": "escalator",
-   "header": "Downsview Park: Escalator 10S5E out of service from GO entrance to concourse while we perform maintenance."
   },
   {
    "id": "82608",
@@ -156,18 +126,6 @@
    "header": "Pioneer Village: Escalator 13S9E out of service from upper south concourse to bus platform while we perform maintenance."
   },
   {
-   "id": "82656",
-   "station": "Fairbank",
-   "kind": "escalator",
-   "header": "Fairbank: Escalator 6 out of service between below grade level and grade (main entrance) while we perform maintenance."
-  },
-  {
-   "id": "82657",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 14 out of service between LRT upper concourse and TTC subway platform due to a technical problem."
-  },
-  {
    "id": "82661",
    "station": "Leslie",
    "kind": "escalator",
@@ -178,6 +136,24 @@
    "station": "Finch West",
    "kind": "escalator",
    "header": "Finch West: Escalator 4 out of service between concourse and line 6 platform due to a technical problem."
+  },
+  {
+   "id": "82665",
+   "station": "Finch",
+   "kind": "escalator",
+   "header": "Finch: Escalator 22Y9E out of service from bus concourse to bus platform while we perform maintenance."
+  },
+  {
+   "id": "82666",
+   "station": "Sheppard West",
+   "kind": "escalator",
+   "header": "Sheppard West: Escalator 9S1E out of service from Line 1 platform to concourse due to a technical problem."
+  },
+  {
+   "id": "82667",
+   "station": "Fairbank",
+   "kind": "escalator",
+   "header": "Fairbank: Escalator 1 out of service between platform and concourse due to a technical problem."
   }
  ]
 }

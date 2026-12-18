@@ -1175,7 +1175,8 @@
     "YU"
    ],
    "cause": "MAINTENANCE",
-   "effect": "REDUCED_SERVICE"
+   "effect": "REDUCED_SERVICE",
+   "goneBy": 1797569777
   },
   "82403": {
    "firstSeen": 1797200202,
@@ -1297,6 +1298,16 @@
    "cause": "POLICE_ACTIVITY",
    "effect": "NO_SERVICE",
    "goneBy": 1797561096
+  },
+  "82354": {
+   "firstSeen": 1797569777,
+   "lastSeen": 1797569777,
+   "header": "Line 1 Yonge-University: There is limited subway service between Pioneer Village and Sheppard West stations due to structural maintenance Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MAINTENANCE",
+   "effect": "REDUCED_SERVICE"
   }
  }
 }
