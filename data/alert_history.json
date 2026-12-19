@@ -1318,17 +1318,28 @@
     "BD"
    ],
    "cause": "OTHER_CAUSE",
-   "effect": "REDUCED_SERVICE"
+   "effect": "REDUCED_SERVICE",
+   "goneBy": 1797680887
   },
   "82690": {
    "firstSeen": 1797609110,
-   "lastSeen": 1797609110,
+   "lastSeen": 1797680887,
    "header": "Line 2 Bloor-Danforth: On Sunday, December 20, there will be no subway service between Warden and Kennedy stations, due to planned signal maintenance. Shuttle buses will operate.",
    "lines": [
     "BD"
    ],
    "cause": "OTHER_CAUSE",
    "effect": "REDUCED_SERVICE"
+  },
+  "82689": {
+   "firstSeen": 1797680887,
+   "lastSeen": 1797680887,
+   "header": "Line 2 Bloor-Danforth: There is no subway service between Victoria Park and Kennedy stations due to infrastructure upgrades. Shuttle buses are running.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "OTHER_CAUSE",
+   "effect": "NO_SERVICE"
   }
  }
 }

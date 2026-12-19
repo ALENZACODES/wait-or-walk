@@ -1,21 +1,21 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797609110,
- "checkedAt": 1797669750,
- "feedTimestamp": 1797609110,
+ "fetchedAt": 1797680887,
+ "checkedAt": 1797680887,
+ "feedTimestamp": 1797680887,
  "alerts": [
   {
-   "id": "82688",
+   "id": "82689",
    "lines": [
     "BD"
    ],
    "cause": "OTHER_CAUSE",
-   "effect": "REDUCED_SERVICE",
-   "header": "Line 2 Bloor-Danforth: On Saturday, December 19, there will be no subway service between Victoria Park and Kennedy stations, due to infrastructure upgrades. Shuttle buses will operate.",
+   "effect": "NO_SERVICE",
+   "header": "Line 2 Bloor-Danforth: There is no subway service between Victoria Park and Kennedy stations due to infrastructure upgrades. Shuttle buses are running.",
    "description": "",
-   "start": 1797604540,
-   "end": 1797674400
+   "start": 1797674400,
+   "end": 1797755400
   },
   {
    "id": "82690",
