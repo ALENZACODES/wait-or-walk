@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797680887,
- "checkedAt": 1797680887,
- "feedTimestamp": 1797680887,
+ "fetchedAt": 1797691522,
+ "checkedAt": 1797691522,
+ "feedTimestamp": 1797691523,
  "alerts": [
   {
    "id": "71415",
@@ -102,40 +102,10 @@
    "header": "Sheppard West: Escalator 9S5E out of service from bus platform to concourse due to a technical problem."
   },
   {
-   "id": "82769",
-   "station": "Eglinton",
+   "id": "82781",
+   "station": "Victoria Park",
    "kind": "escalator",
-   "header": "Eglinton: Escalator 7 out of service between LRT lower concourse and LRT upper concourse while we perform maintenance."
-  },
-  {
-   "id": "82770",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 8 out of service between LRT lower concourse and LRT upper concourse while we perform maintenance."
-  },
-  {
-   "id": "82771",
-   "station": "Avenue",
-   "kind": "escalator",
-   "header": "Avenue: Escalator 7 out of service between mechanical/electrical concourse and mezzanine level while we perform maintenance."
-  },
-  {
-   "id": "82772",
-   "station": "Mount Dennis",
-   "kind": "escalator",
-   "header": "Mount Dennis: Escalator 4 out of service between concourse and mid-level while we perform maintenance."
-  },
-  {
-   "id": "82773",
-   "station": "Fairbank",
-   "kind": "escalator",
-   "header": "Fairbank: Escalator 2 out of service between platform and concourse while we perform maintenance."
-  },
-  {
-   "id": "82775",
-   "station": "Kennedy",
-   "kind": "escalator",
-   "header": "Kennedy: Escalator 2 out of service between platform and concourse while we perform maintenance."
+   "header": "Victoria Park: Escalator 14D1E out of service from concourse to Line 2 Kipling platform while we perform maintenance."
   }
  ]
 }
