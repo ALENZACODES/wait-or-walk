@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797648301,
- "checkedAt": 1797648301,
- "feedTimestamp": 1797648302,
+ "fetchedAt": 1797658751,
+ "checkedAt": 1797658751,
+ "feedTimestamp": 1797658752,
  "alerts": [
   {
    "id": "71415",
@@ -90,30 +90,6 @@
    "header": "TMU: Elevator out of service between Sankofa Square entrance, Line 1 Finch platform, and underpass while we perform maintenance."
   },
   {
-   "id": "82721",
-   "station": "Union",
-   "kind": "escalator",
-   "header": "Union: Escalator 7Y2E out of service from concourse to Line 1 Vaughan platform due to a technical problem."
-  },
-  {
-   "id": "82722",
-   "station": "Union",
-   "kind": "escalator",
-   "header": "Union: Escalator 7Y3E out of service from concourse to Line 1 Finch platform due to a technical problem."
-  },
-  {
-   "id": "82723",
-   "station": "Union",
-   "kind": "escalator",
-   "header": "Union: Escalator 7Y4E out of service from Line 1 Finch platform to concourse due to a technical problem."
-  },
-  {
-   "id": "82749",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S2E out of service from Steeles Ave W north side entrance to north concourse due to a technical problem."
-  },
-  {
    "id": "82751",
    "station": "Mount Dennis",
    "kind": "escalator",
@@ -142,6 +118,12 @@
    "station": "Finch",
    "kind": "escalator",
    "header": "Finch: Escalator 22Y10E out of service from GO and YRT bus platform to Fares concourse while we perform maintenance."
+  },
+  {
+   "id": "82758",
+   "station": "St Clair West",
+   "kind": "escalator",
+   "header": "St Clair West: Escalator 3S12E out of service from Line 1 Finch via Union platform to north concourse while we perform maintenance."
   }
  ]
 }
