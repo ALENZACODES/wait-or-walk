@@ -1329,7 +1329,8 @@
     "BD"
    ],
    "cause": "OTHER_CAUSE",
-   "effect": "REDUCED_SERVICE"
+   "effect": "REDUCED_SERVICE",
+   "goneBy": 1797771325
   },
   "82689": {
    "firstSeen": 1797680887,
@@ -1341,6 +1342,16 @@
    "cause": "OTHER_CAUSE",
    "effect": "NO_SERVICE",
    "goneBy": 1797756009
+  },
+  "82691": {
+   "firstSeen": 1797771325,
+   "lastSeen": 1797771325,
+   "header": "Line 2 Bloor-Danforth: There is no subway service between Warden and Kennedy stations due to planned signal maintenance. Shuttle buses are running.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "OTHER_CAUSE",
+   "effect": "NO_SERVICE"
   }
  }
 }
