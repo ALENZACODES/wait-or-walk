@@ -1323,7 +1323,7 @@
   },
   "82690": {
    "firstSeen": 1797609110,
-   "lastSeen": 1797680887,
+   "lastSeen": 1797756009,
    "header": "Line 2 Bloor-Danforth: On Sunday, December 20, there will be no subway service between Warden and Kennedy stations, due to planned signal maintenance. Shuttle buses will operate.",
    "lines": [
     "BD"
@@ -1339,7 +1339,8 @@
     "BD"
    ],
    "cause": "OTHER_CAUSE",
-   "effect": "NO_SERVICE"
+   "effect": "NO_SERVICE",
+   "goneBy": 1797756009
   }
  }
 }
