@@ -1351,7 +1351,8 @@
     "BD"
    ],
    "cause": "OTHER_CAUSE",
-   "effect": "NO_SERVICE"
+   "effect": "NO_SERVICE",
+   "goneBy": 1797842514
   }
  }
 }

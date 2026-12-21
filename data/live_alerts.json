@@ -1,21 +1,8 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797771325,
- "checkedAt": 1797834612,
- "feedTimestamp": 1797771325,
- "alerts": [
-  {
-   "id": "82691",
-   "lines": [
-    "BD"
-   ],
-   "cause": "OTHER_CAUSE",
-   "effect": "NO_SERVICE",
-   "header": "Line 2 Bloor-Danforth: There is no subway service between Warden and Kennedy stations due to planned signal maintenance. Shuttle buses are running.",
-   "description": "",
-   "start": 1797760800,
-   "end": 1797841800
-  }
- ]
+ "fetchedAt": 1797842514,
+ "checkedAt": 1797842514,
+ "feedTimestamp": 1797842514,
+ "alerts": []
 }
