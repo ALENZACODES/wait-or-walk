@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797878920,
- "checkedAt": 1797878920,
- "feedTimestamp": 1797878920,
+ "fetchedAt": 1797894600,
+ "checkedAt": 1797894600,
+ "feedTimestamp": 1797894600,
  "alerts": [
   {
    "id": "71415",
@@ -72,72 +72,6 @@
    "header": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform due to a technical problem."
   },
   {
-   "id": "82870",
-   "station": "Bloor-Yonge",
-   "kind": "escalator",
-   "header": "Bloor-Yonge: Escalator 3D8E out of service from Line 2 platform to west concourse while we perform maintenance."
-  },
-  {
-   "id": "82873",
-   "station": "Bay",
-   "kind": "escalator",
-   "header": "Bay: Escalator 2D2E out of service from Line 2 platform to east concourse due to a technical problem."
-  },
-  {
-   "id": "82874",
-   "station": "Bay",
-   "kind": "escalator",
-   "header": "Bay: Escalator 2D1E out of service from east concourse to Line 2 platform due to a technical problem."
-  },
-  {
-   "id": "82887",
-   "station": "Leslie",
-   "kind": "escalator",
-   "header": "Leslie: Escalator 59P1E out of service from concourse to bus platform due to a technical problem."
-  },
-  {
-   "id": "82888",
-   "station": "Leslie",
-   "kind": "escalator",
-   "header": "Leslie: Escalator 59P2E out of service from bus platform to concourse due to a technical problem."
-  },
-  {
-   "id": "82889",
-   "station": "Leslie",
-   "kind": "escalator",
-   "header": "Leslie: Escalator 59P3E out of service from Line 4 platform to concourse due to a technical problem."
-  },
-  {
-   "id": "82890",
-   "station": "Leslie",
-   "kind": "escalator",
-   "header": "Leslie: Escalator 59P4E out of service from concourse to Line 4 platform due to a technical problem."
-  },
-  {
-   "id": "82891",
-   "station": "Coxwell",
-   "kind": "escalator",
-   "header": "Coxwell: Escalator 11D3E out of service from Line 2 Kipling platform to concourse due to a technical problem."
-  },
-  {
-   "id": "82892",
-   "station": "Coxwell",
-   "kind": "escalator",
-   "header": "Coxwell: Escalator 11D3E out of service from Line 2 Kipling platform to concourse due to a technical problem."
-  },
-  {
-   "id": "82904",
-   "station": "Bloor-Yonge",
-   "kind": "escalator",
-   "header": "Bloor-Yonge: Escalator 3D4E out of service from Line 2 platform to Line 1 Vaughan via Union platform due to a technical problem."
-  },
-  {
-   "id": "82906",
-   "station": "Cedarvale",
-   "kind": "escalator",
-   "header": "Cedarvale: Escalator 6 out of service between lower concourse and upper concourse while we perform maintenance. Escalator is expected to be back in service December 21, 2026."
-  },
-  {
    "id": "82910",
    "station": "Castle Frank",
    "kind": "elevator",
@@ -156,46 +90,28 @@
    "header": "Humber College: Elevator ELV01-A out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 22, 2026."
   },
   {
-   "id": "82916",
+   "id": "82924",
+   "station": "Islington",
+   "kind": "escalator",
+   "header": "Islington: Escalator 15B5E out of service from concourse to Islington Ave east side entrance while we perform maintenance."
+  },
+  {
+   "id": "82929",
+   "station": "Union",
+   "kind": "escalator",
+   "header": "Union: Escalator 7Y1E out of service from Line 1 Vaughan platform to concourse due to an investigation."
+  },
+  {
+   "id": "82930",
    "station": "Bloor-Yonge",
    "kind": "escalator",
-   "header": "Bloor-Yonge: Escalator 3D9E out of service from Line 1 Finch platform to south concourse due to a technical problem."
+   "header": "Bloor-Yonge: Escalator 3D4E out of service from Line 2 platform to Line 1 Vaughan via Union platform while we perform maintenance."
   },
   {
-   "id": "82917",
-   "station": "Bloor-Yonge",
+   "id": "82933",
+   "station": "King",
    "kind": "escalator",
-   "header": "Bloor-Yonge: Escalator 3D9E out of service from Line 1 Finch platform to south concourse due to a technical problem."
-  },
-  {
-   "id": "82918",
-   "station": "Kipling",
-   "kind": "escalator",
-   "header": "Kipling: Escalator 16B4E out of service from Line 2 platform to concourse while we perform maintenance."
-  },
-  {
-   "id": "82920",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S2E out of service from Steeles Ave W north side entrance to north concourse due to a technical problem."
-  },
-  {
-   "id": "82921",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S10E out of service from bus platform to upper south concourse due to a technical problem."
-  },
-  {
-   "id": "82922",
-   "station": "Ossington",
-   "kind": "escalator",
-   "header": "Ossington: Escalator 5B2E out of service from Line 2 Kipling platform to concourse due to an investigation."
-  },
-  {
-   "id": "82923",
-   "station": "Sheppard-Yonge",
-   "kind": "elevator",
-   "header": "Sheppard-Yonge: Elevator 51P5L out of service between Line 4 eastbound platform and Line 1 centre platform due to a technical problem."
+   "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse while we perform maintenance."
   }
  ]
 }
