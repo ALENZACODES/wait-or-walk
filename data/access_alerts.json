@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797925993,
- "checkedAt": 1797925993,
- "feedTimestamp": 1797925993,
+ "fetchedAt": 1797940222,
+ "checkedAt": 1797940222,
+ "feedTimestamp": 1797940222,
  "alerts": [
   {
    "id": "71415",
@@ -72,18 +72,6 @@
    "header": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform due to a technical problem."
   },
   {
-   "id": "82907",
-   "station": "Laird",
-   "kind": "escalator",
-   "header": "Laird: Escalator 2 out of service between platform and concourse while we perform maintenance. Escalator is expected to be back in service December 22, 2026."
-  },
-  {
-   "id": "82909",
-   "station": "Keelesdale",
-   "kind": "elevator",
-   "header": "Keelesdale: Elevator ELV02-B out of service between Keele Street north east side entrance and concourse while we perform maintenance. Elevator is expected to be back in service December 22, 2026."
-  },
-  {
    "id": "82913",
    "station": "Humber College",
    "kind": "elevator",
@@ -100,6 +88,36 @@
    "station": "Vaughan Metropolitan Centre",
    "kind": "escalator",
    "header": "Vaughan Metropolitan Centre: Escalator 15S3E out of service from concourse to Line 1 platform due to a technical problem."
+  },
+  {
+   "id": "82967",
+   "station": "York University",
+   "kind": "escalator",
+   "header": "York University: Escalator 12S2E out of service from concourse to Line 1 platform due to a technical problem."
+  },
+  {
+   "id": "82968",
+   "station": "Dundas West",
+   "kind": "escalator",
+   "header": "Dundas West: Escalator 8B1E out of service from Line 2 Kipling platform to concourse due to a technical problem."
+  },
+  {
+   "id": "82969",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S2E out of service from concourse to Line 1 platform while we perform maintenance."
+  },
+  {
+   "id": "82971",
+   "station": "Downsview Park",
+   "kind": "escalator",
+   "header": "Downsview Park: Escalator 10S5E out of service from GO entrance to concourse while we perform maintenance."
+  },
+  {
+   "id": "82972",
+   "station": "Kennedy",
+   "kind": "escalator",
+   "header": "Kennedy: Escalator 1 out of service between platform and concourse due to a technical problem."
   }
  ]
 }
