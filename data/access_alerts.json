@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797974467,
- "checkedAt": 1797974467,
- "feedTimestamp": 1797974467,
+ "fetchedAt": 1797982553,
+ "checkedAt": 1797982553,
+ "feedTimestamp": 1797982554,
  "alerts": [
   {
    "id": "71415",
@@ -94,6 +94,18 @@
    "station": "Kipling",
    "kind": "escalator",
    "header": "Kipling: Escalator 16B4E out of service from Line 2 platform to concourse due to a technical problem."
+  },
+  {
+   "id": "83004",
+   "station": "Sheppard West",
+   "kind": "escalator",
+   "header": "Sheppard West: Escalator 9S1E out of service from Line 1 platform to concourse due to an investigation."
+  },
+  {
+   "id": "83009",
+   "station": "York University",
+   "kind": "escalator",
+   "header": "York University: Escalator 12S1E out of service from Line 1 platform to concourse due to a technical problem."
   }
  ]
 }
