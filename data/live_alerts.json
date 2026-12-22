@@ -1,8 +1,21 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797842514,
- "checkedAt": 1797964276,
- "feedTimestamp": 1797842514,
- "alerts": []
+ "fetchedAt": 1797974467,
+ "checkedAt": 1797974467,
+ "feedTimestamp": 1797974467,
+ "alerts": [
+  {
+   "id": "83002",
+   "lines": [
+    "YU"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE",
+   "header": "Line 1 Yonge-University: Trains are not stopping northbound at York University station due to a security incident. Thank you for your patience.",
+   "description": "",
+   "start": 1797974206,
+   "end": 0
+  }
+ ]
 }
