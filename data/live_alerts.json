@@ -1,8 +1,21 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797997324,
- "checkedAt": 1798060301,
- "feedTimestamp": 1797997324,
- "alerts": []
+ "fetchedAt": 1798067851,
+ "checkedAt": 1798067851,
+ "feedTimestamp": 1798067851,
+ "alerts": [
+  {
+   "id": "83055",
+   "lines": [
+    "BD"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE",
+   "header": "Line 2 Bloor-Danforth: No service between Kipling and Islington stations due to a security incident at Kipling station. Thank you for your patience.",
+   "description": "",
+   "start": 1798067165,
+   "end": 0
+  }
+ ]
 }

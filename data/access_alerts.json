@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798060301,
- "checkedAt": 1798060301,
- "feedTimestamp": 1798060302,
+ "fetchedAt": 1798067851,
+ "checkedAt": 1798067851,
+ "feedTimestamp": 1798067851,
  "alerts": [
   {
    "id": "71415",
@@ -78,10 +78,10 @@
    "header": "Bathurst: Elevator 3B2L out of service between concourse and Line 2 eastbound platform while we perform maintenance."
   },
   {
-   "id": "83045",
-   "station": "Don Mills",
+   "id": "83052",
+   "station": "St George",
    "kind": "elevator",
-   "header": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform while we perform maintenance."
+   "header": "St George: Elevator 1Y2L out of service between Bedford Rd west side entrance and concourse while we perform maintenance."
   }
  ]
 }

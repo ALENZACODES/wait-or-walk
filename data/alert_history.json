@@ -1375,6 +1375,16 @@
    "cause": "TECHNICAL_PROBLEM",
    "effect": "SIGNIFICANT_DELAYS",
    "goneBy": 1797997324
+  },
+  "83055": {
+   "firstSeen": 1798067851,
+   "lastSeen": 1798067851,
+   "header": "Line 2 Bloor-Danforth: No service between Kipling and Islington stations due to a security incident at Kipling station. Thank you for your patience.",
+   "lines": [
+    "BD"
+   ],
+   "cause": "POLICE_ACTIVITY",
+   "effect": "NO_SERVICE"
   }
  }
 }
