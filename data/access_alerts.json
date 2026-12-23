@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797997324,
- "checkedAt": 1797997324,
- "feedTimestamp": 1797997324,
+ "fetchedAt": 1798015033,
+ "checkedAt": 1798015033,
+ "feedTimestamp": 1798015033,
  "alerts": [
   {
    "id": "71415",
@@ -58,42 +58,6 @@
    "station": "Humber College",
    "kind": "elevator",
    "header": "Humber College: Elevator ELV01-A out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 24, 2026."
-  },
-  {
-   "id": "82987",
-   "station": "Sheppard-Yonge",
-   "kind": "escalator",
-   "header": "Sheppard-Yonge: Escalator 21Y3E out of service from north concourse to Line 1 platform due to a technical problem."
-  },
-  {
-   "id": "82989",
-   "station": "Finch West",
-   "kind": "escalator",
-   "header": "Finch West: Escalator 1 out of service between street and concourse due to a technical problem."
-  },
-  {
-   "id": "82990",
-   "station": "Wilson",
-   "kind": "escalator",
-   "header": "Wilson: Escalator 8S5E out of service from underpass (to bus platform) to Wilson Ave north side entrance and concourse due to an investigation."
-  },
-  {
-   "id": "82994",
-   "station": "Greenwood",
-   "kind": "escalator",
-   "header": "Greenwood: Escalator 10D1E out of service from concourse to Greenwood Ave entrance due to an investigation."
-  },
-  {
-   "id": "82999",
-   "station": "Kipling",
-   "kind": "escalator",
-   "header": "Kipling: Escalator 16B4E out of service from Line 2 platform to concourse due to a technical problem."
-  },
-  {
-   "id": "83004",
-   "station": "Sheppard West",
-   "kind": "escalator",
-   "header": "Sheppard West: Escalator 9S1E out of service from Line 1 platform to concourse due to an investigation."
   },
   {
    "id": "83009",
