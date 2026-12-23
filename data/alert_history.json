@@ -1373,7 +1373,8 @@
     "YU"
    ],
    "cause": "TECHNICAL_PROBLEM",
-   "effect": "SIGNIFICANT_DELAYS"
+   "effect": "SIGNIFICANT_DELAYS",
+   "goneBy": 1797997324
   }
  }
 }

@@ -1,21 +1,8 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1797989933,
- "checkedAt": 1797989933,
- "feedTimestamp": 1797989933,
- "alerts": [
-  {
-   "id": "83012",
-   "lines": [
-    "YU"
-   ],
-   "cause": "TECHNICAL_PROBLEM",
-   "effect": "SIGNIFICANT_DELAYS",
-   "header": "Line 1 Yonge-University: Delays between Bloor-Yonge and St Clair West stations due to an earlier mechanical problem Thank you for your patience.",
-   "description": "",
-   "start": 1797988020,
-   "end": 1797990300
-  }
- ]
+ "fetchedAt": 1797997324,
+ "checkedAt": 1797997324,
+ "feedTimestamp": 1797997324,
+ "alerts": []
 }
