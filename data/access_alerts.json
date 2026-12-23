@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798023565,
- "checkedAt": 1798023565,
- "feedTimestamp": 1798023566,
+ "fetchedAt": 1798041510,
+ "checkedAt": 1798041510,
+ "feedTimestamp": 1798041511,
  "alerts": [
   {
    "id": "71415",
@@ -60,12 +60,6 @@
    "header": "Humber College: Elevator ELV01-A out of service between Humber College North Entrance and Line 6 Centre Platform while we perform maintenance. Elevator is expected to be back in service December 24, 2026."
   },
   {
-   "id": "83009",
-   "station": "York University",
-   "kind": "escalator",
-   "header": "York University: Escalator 12S1E out of service from Line 1 platform to concourse due to a technical problem."
-  },
-  {
    "id": "83013",
    "station": "Lawrence",
    "kind": "escalator",
@@ -94,6 +88,30 @@
    "station": "Bessarion",
    "kind": "escalator",
    "header": "Bessarion: Escalator 57P3E out of service from concourse to Line 4 platform due to a technical problem."
+  },
+  {
+   "id": "83031",
+   "station": "Coxwell",
+   "kind": "escalator",
+   "header": "Coxwell: Escalator 11D2E out of service from Line 2 Kennedy platform to concourse due to a technical problem."
+  },
+  {
+   "id": "83035",
+   "station": "Royal York",
+   "kind": "escalator",
+   "header": "Royal York: Escalator 14B5E out of service from Line 2 Kennedy platform to west concourse due to an investigation."
+  },
+  {
+   "id": "83036",
+   "station": "Sheppard-Yonge",
+   "kind": "elevator",
+   "header": "Sheppard-Yonge: Elevator 51P5L out of service between Line 4 eastbound platform and Line 1 centre platform due to a technical problem."
+  },
+  {
+   "id": "83038",
+   "station": "Bathurst",
+   "kind": "elevator",
+   "header": "Bathurst: Elevator 3B2L out of service between concourse and Line 2 eastbound platform while we perform maintenance."
   }
  ]
 }
