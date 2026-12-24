@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798129050,
- "checkedAt": 1798129050,
- "feedTimestamp": 1798129050,
+ "fetchedAt": 1798134606,
+ "checkedAt": 1798134606,
+ "feedTimestamp": 1798134606,
  "alerts": [
   {
    "id": "71415",
@@ -72,28 +72,10 @@
    "header": "Oakwood: Escalator 3 out of service between concourse and mid-level due to a technical problem."
   },
   {
-   "id": "83078",
-   "station": "Finch West",
-   "kind": "elevator",
-   "header": "Finch West: Elevator ELV01-A out of service between Finch Avenue South Side Entrance and Line 6 Concourse while we perform maintenance."
-  },
-  {
    "id": "83080",
    "station": "Sherbourne",
    "kind": "elevator",
    "header": "Sherbourne: Elevator 4D2L out of service between concourse and Line 2 Kipling (westbound) while we perform maintenance."
-  },
-  {
-   "id": "83084",
-   "station": "North York Centre",
-   "kind": "elevator",
-   "header": "North York Centre: Elevator 23Y1L out of service between concourse and Line 1 northbound platform due to a technical problem."
-  },
-  {
-   "id": "83085",
-   "station": "Rosedale",
-   "kind": "elevator",
-   "header": "Rosedale: Elevator 14Y2L out of service between Cresent Road and Line 1 northbound platform due to a technical problem."
   },
   {
    "id": "83086",
@@ -106,6 +88,12 @@
    "station": "Keelesdale",
    "kind": "elevator",
    "header": "Keelesdale: Elevator ELV01-A out of service between concourse and Line 5 centre platform while we perform maintenance."
+  },
+  {
+   "id": "83089",
+   "station": "Don Mills",
+   "kind": "elevator",
+   "header": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform while we perform maintenance."
   }
  ]
 }
