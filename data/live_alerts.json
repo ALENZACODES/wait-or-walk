@@ -1,21 +1,8 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798134606,
- "checkedAt": 1798134606,
- "feedTimestamp": 1798134606,
- "alerts": [
-  {
-   "id": "83090",
-   "lines": [
-    "BD"
-   ],
-   "cause": "POLICE_ACTIVITY",
-   "effect": "NO_SERVICE",
-   "header": "",
-   "description": "",
-   "start": 1798134197,
-   "end": 0
-  }
- ]
+ "fetchedAt": 1798147499,
+ "checkedAt": 1798147499,
+ "feedTimestamp": 1798147499,
+ "alerts": []
 }

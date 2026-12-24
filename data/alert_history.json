@@ -1395,7 +1395,8 @@
     "BD"
    ],
    "cause": "POLICE_ACTIVITY",
-   "effect": "NO_SERVICE"
+   "effect": "NO_SERVICE",
+   "goneBy": 1798147499
   }
  }
 }
