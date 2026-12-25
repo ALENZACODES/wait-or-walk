@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798147499,
- "checkedAt": 1798150860,
- "feedTimestamp": 1798147500,
+ "fetchedAt": 1798162799,
+ "checkedAt": 1798162799,
+ "feedTimestamp": 1798162800,
  "alerts": [
   {
    "id": "71415",
@@ -60,22 +60,16 @@
    "header": "Oakwood: Escalator 3 out of service between concourse and mid-level due to a technical problem."
   },
   {
-   "id": "83089",
-   "station": "Don Mills",
-   "kind": "elevator",
-   "header": "Don Mills: Elevator 61P6L out of service between Fairview Mall entrance and bus platform while we perform maintenance."
-  },
-  {
-   "id": "83093",
-   "station": "Runnymede",
-   "kind": "elevator",
-   "header": "Runnymede: Elevator 11B3L out of service between concourse and Line 2 eastbound platform while we perform maintenance."
-  },
-  {
    "id": "83098",
    "station": "Spadina",
    "kind": "escalator",
    "header": "Spadina: Escalator 2B2E out of service from Line 2 Kennedy platform to south concourse due to an investigation."
+  },
+  {
+   "id": "83105",
+   "station": "Don Mills",
+   "kind": "escalator",
+   "header": "Don Mills: Escalator 61P5E out of service from concourse to Line 4 platform due to a technical problem."
   }
  ]
 }
