@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798252008,
- "checkedAt": 1798276142,
- "feedTimestamp": 1798252009,
+ "fetchedAt": 1798296533,
+ "checkedAt": 1798296533,
+ "feedTimestamp": 1798296533,
  "alerts": [
   {
    "id": "71415",
@@ -60,16 +60,28 @@
    "header": "Oakwood: Escalator 3 out of service between concourse and mid-level due to a technical problem."
   },
   {
-   "id": "83117",
-   "station": "Finch West",
-   "kind": "escalator",
-   "header": "Finch West: Escalator 11S8E out of service from Keele St east side entrance and bus platform to concourse due to a technical problem."
-  },
-  {
    "id": "83126",
    "station": "Pioneer Village",
    "kind": "escalator",
    "header": "Pioneer Village: Escalator 13S5E out of service from lower south concourse to Line 1 platform while we perform maintenance."
+  },
+  {
+   "id": "83133",
+   "station": "King",
+   "kind": "escalator",
+   "header": "King: Escalator 8Y4E out of service from Line 1 Vaughan via Union platform to north concourse due to a technical problem."
+  },
+  {
+   "id": "83134",
+   "station": "King",
+   "kind": "escalator",
+   "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem."
+  },
+  {
+   "id": "83135",
+   "station": "King",
+   "kind": "escalator",
+   "header": "King: Escalator 8Y3E out of service from Line 1 Finch platform to north concourse due to a technical problem."
   }
  ]
 }
