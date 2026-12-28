@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798421008,
- "checkedAt": 1798421008,
- "feedTimestamp": 1798421008,
+ "fetchedAt": 1798444539,
+ "checkedAt": 1798444539,
+ "feedTimestamp": 1798444539,
  "alerts": [
   {
    "id": "71415",
@@ -54,18 +54,6 @@
    "header": "Oakwood: Escalator 3 out of service between concourse and mid-level due to a technical problem."
   },
   {
-   "id": "83126",
-   "station": "Pioneer Village",
-   "kind": "escalator",
-   "header": "Pioneer Village: Escalator 13S5E out of service from lower south concourse to Line 1 platform while we perform maintenance."
-  },
-  {
-   "id": "83155",
-   "station": "King",
-   "kind": "escalator",
-   "header": "King: Escalator 8Y5E out of service from Line 1 Vaughan via Union platform to Yonge St at Melinda St (exit only) while we perform maintenance."
-  },
-  {
    "id": "83171",
    "station": "Spadina",
    "kind": "escalator",
@@ -84,10 +72,16 @@
    "header": "Pioneer Village: Escalator 13S3E out of service from Line 1 platform to north concourse due to a technical problem."
   },
   {
-   "id": "83190",
-   "station": "St George",
+   "id": "83209",
+   "station": "Bloor-Yonge",
    "kind": "escalator",
-   "header": "St George: Escalator 1B2E out of service from Line 1 platform to St George St entrance due to a technical problem."
+   "header": "Bloor-Yonge: Escalator 3D5E out of service from Line 1 Finch platform to Line 2 platform due to an investigation."
+  },
+  {
+   "id": "83212",
+   "station": "Finch West",
+   "kind": "escalator",
+   "header": "Finch West: Escalator 1 out of service between street and concourse due to a technical problem."
   }
  ]
 }
