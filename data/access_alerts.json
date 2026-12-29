@@ -1,21 +1,21 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798566614,
- "checkedAt": 1798566614,
- "feedTimestamp": 1798566614,
+ "fetchedAt": 1798570740,
+ "checkedAt": 1798570740,
+ "feedTimestamp": 1798570740,
  "alerts": [
   {
    "id": "71415",
    "station": "Museum",
    "kind": "escalator",
-   "header": "Museum: Escalator 2Y1E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service December 31, 2026."
+   "header": "Museum: Escalator 2Y1E out of service from concourse to Line 1 platform while we perform maintenance. Escalator is expected to be back in service January 31, 2027."
   },
   {
    "id": "71416",
    "station": "Broadview",
    "kind": "escalator",
-   "header": "Broadview: Escalator 6D3E out of service from concourse to Broadview Ave entrance while we perform maintenance. Escalator is expected to be back in service December 31, 2026."
+   "header": "Broadview: Escalator 6D3E out of service from concourse to Broadview Ave entrance while we perform maintenance. Escalator is expected to be back in service February 19, 2027."
   },
   {
    "id": "80325",
@@ -76,18 +76,6 @@
    "station": "Lawrence",
    "kind": "escalator",
    "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse due to a technical problem."
-  },
-  {
-   "id": "83276",
-   "station": "Sherbourne",
-   "kind": "elevator",
-   "header": "Sherbourne: Elevator 4D1L out of service between Sherbourne Street entrance, concourse and Line 2 Kennedy (eastbound) while we perform maintenance."
-  },
-  {
-   "id": "83282",
-   "station": "Keele",
-   "kind": "elevator",
-   "header": "Keele: Elevator 9B1L out of service between Keele St entrance and bus platform to Line 2 Kipling (Westbound) while we perform maintenance."
   },
   {
    "id": "83296",
