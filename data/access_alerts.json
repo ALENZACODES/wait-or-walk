@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798543313,
- "checkedAt": 1798543313,
- "feedTimestamp": 1798543313,
+ "fetchedAt": 1798566614,
+ "checkedAt": 1798566614,
+ "feedTimestamp": 1798566614,
  "alerts": [
   {
    "id": "71415",
@@ -72,28 +72,28 @@
    "header": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner while we perform maintenance."
   },
   {
-   "id": "83271",
-   "station": "Mount Dennis",
-   "kind": "escalator",
-   "header": "Mount Dennis: Escalator 6 out of service between Kodak lower level and bus terminal due to a technical problem."
-  },
-  {
-   "id": "83272",
-   "station": "Fairbank",
-   "kind": "escalator",
-   "header": "Fairbank: Escalator 6 out of service between below grade level and grade (main entrance) due to a technical problem."
-  },
-  {
-   "id": "83273",
-   "station": "Keelesdale",
-   "kind": "escalator",
-   "header": "Keelesdale: Escalator 2 out of service between platform and concourse due to a technical problem."
-  },
-  {
    "id": "83274",
    "station": "Lawrence",
    "kind": "escalator",
    "header": "Lawrence: Escalator 19Y2E out of service from Yonge St east side entrance to south concourse due to a technical problem."
+  },
+  {
+   "id": "83276",
+   "station": "Sherbourne",
+   "kind": "elevator",
+   "header": "Sherbourne: Elevator 4D1L out of service between Sherbourne Street entrance, concourse and Line 2 Kennedy (eastbound) while we perform maintenance."
+  },
+  {
+   "id": "83282",
+   "station": "Keele",
+   "kind": "elevator",
+   "header": "Keele: Elevator 9B1L out of service between Keele St entrance and bus platform to Line 2 Kipling (Westbound) while we perform maintenance."
+  },
+  {
+   "id": "83296",
+   "station": "Finch West",
+   "kind": "escalator",
+   "header": "Finch West: Escalator 11S3E out of service from concourse to Line 1 platform while we perform maintenance."
   }
  ]
 }
