@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798805077,
- "checkedAt": 1798805077,
- "feedTimestamp": 1798805077,
+ "fetchedAt": 1798827991,
+ "checkedAt": 1798827991,
+ "feedTimestamp": 1798827991,
  "alerts": [
   {
    "id": "71415",
@@ -58,6 +58,30 @@
    "station": "Highway 407",
    "kind": "escalator",
    "header": "Highway 407: Escalator 14S2E out of service from concourse to Line 1 platform due to a technical problem."
+  },
+  {
+   "id": "83453",
+   "station": "Cedarvale",
+   "kind": "elevator",
+   "header": "Cedarvale: Elevator ELV02-B out of service between Line 5 platform, Line 1 northbound platform/east concourse, and upper concourse while we perform maintenance."
+  },
+  {
+   "id": "83454",
+   "station": "Bloor-Yonge",
+   "kind": "escalator",
+   "header": "Bloor-Yonge: Escalator 3D7E out of service from west concourse to Yonge St east side entrance due to a technical problem."
+  },
+  {
+   "id": "83455",
+   "station": "King",
+   "kind": "escalator",
+   "header": "King: Escalator 8Y8E out of service from Scotia Plaza entrance to Yonge and King west entrance, northwest Corner due to a technical problem."
+  },
+  {
+   "id": "83457",
+   "station": "Finch",
+   "kind": "escalator",
+   "header": "Finch: Escalator 22Y3E out of service from Fares concourse to Line 1 platform while we perform maintenance."
   }
  ]
 }
