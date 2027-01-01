@@ -1,33 +1,8 @@
 {
  "source": "TTC GTFS Realtime alerts, subway feed (https://gtfsrt.ttc.ca/alerts/subway)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798770898,
- "checkedAt": 1798770898,
- "feedTimestamp": 1798770898,
- "alerts": [
-  {
-   "id": "83435",
-   "lines": [
-    "YU"
-   ],
-   "cause": "MEDICAL_EMERGENCY",
-   "effect": "SIGNIFICANT_DELAYS",
-   "header": "Line 1 Yonge-University: Delays northbound at Queen's Park station due to a medical emergency Thank you for your patience.",
-   "description": "",
-   "start": 1798770422,
-   "end": 0
-  },
-  {
-   "id": "83436",
-   "lines": [
-    "YU"
-   ],
-   "cause": "MEDICAL_EMERGENCY",
-   "effect": "NO_SERVICE",
-   "header": "Line 1 Yonge-University: No service between St Andrew and St George stations due to a medical emergency at Queen's Park station. Thank you for your patience.",
-   "description": "",
-   "start": 1798770423,
-   "end": 0
-  }
- ]
+ "fetchedAt": 1798775489,
+ "checkedAt": 1798775489,
+ "feedTimestamp": 1798775490,
+ "alerts": []
 }
