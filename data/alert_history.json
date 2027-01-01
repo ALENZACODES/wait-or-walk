@@ -1397,6 +1397,26 @@
    "cause": "POLICE_ACTIVITY",
    "effect": "NO_SERVICE",
    "goneBy": 1798147499
+  },
+  "83435": {
+   "firstSeen": 1798770898,
+   "lastSeen": 1798770898,
+   "header": "Line 1 Yonge-University: Delays northbound at Queen's Park station due to a medical emergency Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "SIGNIFICANT_DELAYS"
+  },
+  "83436": {
+   "firstSeen": 1798770898,
+   "lastSeen": 1798770898,
+   "header": "Line 1 Yonge-University: No service between St Andrew and St George stations due to a medical emergency at Queen's Park station. Thank you for your patience.",
+   "lines": [
+    "YU"
+   ],
+   "cause": "MEDICAL_EMERGENCY",
+   "effect": "NO_SERVICE"
   }
  }
 }
