@@ -1,9 +1,9 @@
 {
  "source": "TTC GTFS Realtime alerts, accessibility feed (https://gtfsrt.ttc.ca/alerts/accessibility)",
  "licence": "Open Government Licence Toronto",
- "fetchedAt": 1798852878,
- "checkedAt": 1798852878,
- "feedTimestamp": 1798852879,
+ "fetchedAt": 1798868718,
+ "checkedAt": 1798868718,
+ "feedTimestamp": 1798868719,
  "alerts": [
   {
    "id": "71415",
@@ -60,34 +60,16 @@
    "header": "Cedarvale: Elevator ELV02-B out of service between Line 5 platform, Line 1 northbound platform/east concourse, and upper concourse while we perform maintenance."
   },
   {
-   "id": "83457",
-   "station": "Finch",
-   "kind": "escalator",
-   "header": "Finch: Escalator 22Y3E out of service from Fares concourse to Line 1 platform while we perform maintenance."
-  },
-  {
-   "id": "83458",
-   "station": "Eglinton",
-   "kind": "escalator",
-   "header": "Eglinton: Escalator 18Y1E out of service from concourse to Eglinton Ave south side entrance due to an investigation."
-  },
-  {
-   "id": "83462",
-   "station": "Bloor-Yonge",
-   "kind": "escalator",
-   "header": "Bloor-Yonge: Escalator 3D4E out of service from Line 2 platform to Line 1 Vaughan via Union platform while we perform maintenance."
-  },
-  {
    "id": "83465",
    "station": "Yorkdale",
    "kind": "escalator",
    "header": "Yorkdale: Escalator 7S3E out of service from Yorkdale Service Rd entrance to Line 1 Centre platform while we perform maintenance."
   },
   {
-   "id": "83468",
-   "station": "Highway 407",
+   "id": "83478",
+   "station": "Bloor-Yonge",
    "kind": "escalator",
-   "header": "Highway 407: Escalator 14S2E out of service from concourse to Line 1 platform due to a technical problem."
+   "header": "Bloor-Yonge: Escalator 3D4E out of service from Line 2 platform to Line 1 Vaughan via Union platform due to an investigation."
   }
  ]
 }
